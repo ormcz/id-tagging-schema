@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:snowplow": "CZ-D1:zastavte_praci_pluhu",
+        "railway:signal:snowplow:type": "up",
+        "railway:signal:snowplow:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "stop snowplow"
+    ],
+    "name": "Zastavte práci pluhu",
+    "matchScore": 4
+}

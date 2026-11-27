@@ -1,0 +1,6 @@
+{
+    "key": "railway:signal:slope:incline",
+    "type": "number",
+    "label": "Incline (‰)",
+    "placeholder": "e.g. -20, 2.5, 0"
+}

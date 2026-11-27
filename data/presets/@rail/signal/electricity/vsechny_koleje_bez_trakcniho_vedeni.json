@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:vsechny_koleje_bez_trakcniho_vedeni",
+        "railway:signal:electricity:type": "end_of_catenary",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "all tracks no catenary"
+    ],
+    "name": "Všechny koleje bez trakčního vedení",
+    "matchScore": 4
+}

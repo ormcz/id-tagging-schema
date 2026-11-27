@@ -1,0 +1,25 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy_15_kv",
+        "railway:signal:electricity:type": "system_change",
+        "railway:signal:electricity:voltage": "15000",
+        "railway:signal:electricity:frequency": "16.7",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "AC traction system start"
+    ],
+    "name": "Začátek jednofázové trakční soustavy (15 kV)",
+    "matchScore": 4
+}

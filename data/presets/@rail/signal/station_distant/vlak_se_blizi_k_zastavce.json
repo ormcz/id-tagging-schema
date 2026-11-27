@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:station_distant": "CZ-D1:vlak_se_blizi_k_zastavce",
+        "railway:signal:station_distant:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/station_distant/shortened",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "train approaching halt"
+    ],
+    "name": "Vlak se blíží k zastávce",
+    "matchScore": 4
+}

@@ -1,0 +1,5 @@
+{
+    "key": "railway:milestone:emergency_brake_override",
+    "type": "check",
+    "label": "Emergency Brake Override Stripes"
+}

@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:pripravte_se_ke_stazeni_sberace",
+        "railway:signal:electricity:type": "pantograph_down_advance",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "pantograph down advance warning"
+    ],
+    "name": "Připravte se ke stažení sběrače",
+    "matchScore": 4
+}

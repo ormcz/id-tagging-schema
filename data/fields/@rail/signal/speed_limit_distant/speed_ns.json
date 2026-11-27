@@ -1,0 +1,7 @@
+{
+    "key": "railway:signal:speed_limit_distant:speed:ns",
+    "type": "combo",
+    "label": "Speed (NS)",
+    "placeholder": "e.g. 120, or \"end\"",
+    "customValues": true
+}

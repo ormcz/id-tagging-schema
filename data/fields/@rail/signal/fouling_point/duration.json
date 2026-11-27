@@ -1,0 +1,6 @@
+{
+    "key": "railway:signal:fouling_point:duration",
+    "type": "text",
+    "label": "Duration",
+    "placeholder": "e.g. 1.5 minutes"
+}

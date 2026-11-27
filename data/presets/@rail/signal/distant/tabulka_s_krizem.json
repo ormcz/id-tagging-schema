@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:distant": "CZ-D1:tabulka_s_krizem",
+        "railway:signal:distant:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "distant sign",
+        "cross board"
+    ],
+    "name": "Tabulka s křížem",
+    "matchScore": 4
+}

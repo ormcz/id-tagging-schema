@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:vypnete_proud",
+        "railway:signal:electricity:type": "power_off",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "power off"
+    ],
+    "name": "Vypněte proud",
+    "matchScore": 4
+}

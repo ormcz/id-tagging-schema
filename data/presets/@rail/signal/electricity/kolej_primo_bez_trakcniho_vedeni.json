@@ -1,0 +1,24 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:kolej_primo_bez_trakcniho_vedeni",
+        "railway:signal:electricity:type": "end_of_catenary",
+        "railway:signal:electricity:turn_direction": "through",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "track straight no catenary"
+    ],
+    "name": "Kolej v přímém směru bez trakčního vedení",
+    "matchScore": 4
+}

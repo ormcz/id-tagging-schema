@@ -1,0 +1,9 @@
+{
+    "key": "railway:signal:speed_limit:speed:r",
+    "type": "roadspeed",
+    "minValue": 5,
+    "increment": 5,
+    "label": "Speed (R)",
+    "autoSuggestions": false,
+    "customValues": true
+}

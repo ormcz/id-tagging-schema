@@ -1,0 +1,25 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:whistle": "CZ-D1:piskejte",
+        "railway:signal:whistle:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/whistle/shape",
+        "@rail/signal/whistle/crossing_position",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "whistle",
+        "sound horn"
+    ],
+    "name": "Pískejte",
+    "matchScore": 4
+}

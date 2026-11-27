@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:minor_distant": "CZ-D1:vystraha",
+        "railway:signal:minor_distant:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "warning",
+        "caution"
+    ],
+    "name": "Návěst výstraha",
+    "matchScore": 4
+}

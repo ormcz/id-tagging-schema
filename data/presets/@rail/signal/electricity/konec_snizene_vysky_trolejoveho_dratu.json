@@ -1,0 +1,22 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "reduced catenary height end"
+    ],
+    "name": "Konec snížené výšky trolejového drátu",
+    "matchScore": 4
+}

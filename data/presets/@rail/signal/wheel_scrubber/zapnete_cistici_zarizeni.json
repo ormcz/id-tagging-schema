@@ -1,0 +1,24 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:wheel_scrubber": "CZ-D1:zapnete_cistici_zarizeni",
+        "railway:signal:wheel_scrubber:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/wheel_scrubber/shape",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "wheel scrubber on",
+        "flange lubricator on"
+    ],
+    "name": "Zapněte čistící zařízení",
+    "matchScore": 4
+}

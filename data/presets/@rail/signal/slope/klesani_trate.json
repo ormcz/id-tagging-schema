@@ -1,0 +1,27 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:slope": "CZ-D1:klesani_trate",
+        "railway:signal:slope:form": "sign"
+    },
+    "fields": [
+        "@rail/signal/slope/length",
+        "@rail/signal/slope/incline"
+    ],
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "gradient",
+        "descending grade"
+    ],
+    "name": "Klesání tratě",
+    "matchScore": 4
+}

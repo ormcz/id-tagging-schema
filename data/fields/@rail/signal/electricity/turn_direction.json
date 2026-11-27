@@ -1,0 +1,14 @@
+{
+    "key": "railway:signal:electricity:turn_direction",
+    "type": "semiCombo",
+    "label": "Turn Direction",
+    "strings": {
+        "options": {
+            "left": "Left",
+            "right": "Right",
+            "through": "Through"
+        }
+    },
+    "autoSuggestions": false,
+    "customValues": false
+}

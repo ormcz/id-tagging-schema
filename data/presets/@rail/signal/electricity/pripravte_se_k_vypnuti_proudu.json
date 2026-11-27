@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:pripravte_se_k_vypnuti_proudu",
+        "railway:signal:electricity:type": "power_off_advance",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "power off advance warning"
+    ],
+    "name": "Připravte se k vypnutí proudu",
+    "matchScore": 4
+}

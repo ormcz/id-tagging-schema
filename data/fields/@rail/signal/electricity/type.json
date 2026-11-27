@@ -1,0 +1,25 @@
+{
+    "key": "railway:signal:electricity:type",
+    "type": "combo",
+    "label": "Electricity Signal Type",
+    "strings": {
+        "options": {
+            "power_off_advance": "Prepare to Power Off",
+            "power_off": "Power Off",
+            "power_on": "Power On",
+            "pantograph_down_advance": "Prepare to Lower Pantograph",
+            "pantograph_down": "Lower Pantograph",
+            "pantograph_up": "Raise Pantograph",
+            "pantograph_down_shortly": "Lower Pantograph Briefly",
+            "regenerative_breaking_off": "Regenerative Braking Off",
+            "regenerative_breaking_on": "Regenerative Braking On",
+            "system_change": "Traction System Change",
+            "charging_on": "Charging Section Start",
+            "charging_off": "Charging Section End",
+            "charging_point": "Charging Point",
+            "end_of_catenary": "End of Catenary"
+        }
+    },
+    "autoSuggestions": false,
+    "customValues": false
+}

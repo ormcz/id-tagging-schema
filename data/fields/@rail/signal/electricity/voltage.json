@@ -1,0 +1,5 @@
+{
+    "key": "railway:signal:electricity:voltage",
+    "type": "number",
+    "label": "Voltage (V)"
+}

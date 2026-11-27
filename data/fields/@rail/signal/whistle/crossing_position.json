@@ -1,0 +1,6 @@
+{
+    "key": "railway:signal:whistle:crossing_position",
+    "type": "text",
+    "label": "Nearby Crossing Position(s)",
+    "placeholder": "213.123;213.217"
+}

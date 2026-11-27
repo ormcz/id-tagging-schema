@@ -1,0 +1,24 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:delicnik",
+        "railway:signal:electricity:type": "pantograph_down_shortly",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "section divider",
+        "neutral section"
+    ],
+    "name": "Děličník (úsekový dělič)",
+    "matchScore": 4
+}

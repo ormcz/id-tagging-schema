@@ -1,0 +1,5 @@
+{
+    "key": "railway:signal:station_distant:shortened",
+    "type": "check",
+    "label": "Shortened Braking Sign"
+}

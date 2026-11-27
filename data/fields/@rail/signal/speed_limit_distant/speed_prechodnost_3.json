@@ -1,0 +1,9 @@
+{
+    "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
+    "type": "roadspeed",
+    "minValue": 5,
+    "increment": 5,
+    "label": "Speed (Class 3 vehicles)",
+    "autoSuggestions": false,
+    "customValues": true
+}

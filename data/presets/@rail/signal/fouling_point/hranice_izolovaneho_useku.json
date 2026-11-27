@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:fouling_point": "CZ-D1:hranice_izolovaneho_useku",
+        "railway:signal:fouling_point:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/fouling_point/shape",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "insulated section boundary"
+    ],
+    "name": "Hranice izolovaného úseku",
+    "matchScore": 4
+}

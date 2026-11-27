@@ -1,0 +1,14 @@
+{
+    "key": "railway:milestone:crossing_hint:direction",
+    "type": "combo",
+    "label": "Direction",
+    "strings": {
+        "options": {
+            "forward": "Forward",
+            "backward": "Backward",
+            "both": "Both / All"
+        }
+    },
+    "autoSuggestions": false,
+    "customValues": false
+}

@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:rack": "CZ-D1:zacatek_ozubnice",
+        "railway:signal:rack:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "rack railway start",
+        "cog railway"
+    ],
+    "name": "Začátek ozubnice",
+    "matchScore": 4
+}

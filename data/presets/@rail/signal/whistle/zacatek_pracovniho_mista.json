@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:whistle": "CZ-D1:zacatek_pracovniho_mista",
+        "railway:signal:whistle:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "work site start",
+        "whistle repeatedly"
+    ],
+    "name": "Začátek pracovního místa (pískejte opakovaně)",
+    "matchScore": 4
+}

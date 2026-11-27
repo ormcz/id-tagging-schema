@@ -1,0 +1,9 @@
+{
+    "key": "railway:signal:speed_limit:speed:horni_n",
+    "type": "roadspeed",
+    "minValue": 5,
+    "increment": 5,
+    "label": "Speed (Horní N)",
+    "autoSuggestions": false,
+    "customValues": true
+}

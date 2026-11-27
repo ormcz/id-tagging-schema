@@ -1,0 +1,25 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+        "railway:signal:electricity:type": "pantograph_down",
+        "railway:signal:electricity:states": "on;off",
+        "railway:signal:electricity:form": "light"
+    },
+    "moreFields": [
+        "@rail/signal/electricity/for",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "lower pantograph variable sign"
+    ],
+    "name": "Stáhněte sběrač (proměnné)",
+    "matchScore": 4
+}

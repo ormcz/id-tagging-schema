@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:shunting": "CZ-D1:posun_zakazan",
+        "railway:signal:shunting:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "shunting prohibited",
+        "no shunting"
+    ],
+    "name": "Návěst posun zakázán",
+    "matchScore": 4
+}

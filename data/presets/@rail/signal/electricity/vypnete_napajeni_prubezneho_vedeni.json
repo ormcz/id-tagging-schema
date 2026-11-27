@@ -1,0 +1,24 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:vypnete_napajeni_prubezneho_vedeni",
+        "railway:signal:electricity:type": "power_off",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/electricity/frequency",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "power off through line"
+    ],
+    "name": "Vypněte napájení průběžného vedení",
+    "matchScore": 4
+}

@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": ["point", "vertex"],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik",
+        "railway:signal:speed_limit_distant:form": "sign"
+    },
+    "fields": ["@rail/signal/speed_limit_distant/speed"],
+    "moreFields": [
+        "@rail/signal/speed_limit_distant/speed_horni_n",
+        "@rail/signal/speed_limit_distant/speed_r",
+        "@rail/signal/speed_limit_distant/speed_prechodnost_3",
+        "@rail/signal/speed_limit_distant/speed_ns",
+        "@rail/signal/speed_limit_distant/shortened",
+        "@rail/signal/speed_limit_distant/turn_direction",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "name": "Předvěstník",
+    "matchScore": 4
+}

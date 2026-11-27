@@ -1,0 +1,22 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:train_protection": "CZ-D1:bez_prenosu_kodu_vz",
+        "railway:signal:train_protection:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "no code transmission"
+    ],
+    "name": "Bez přenosu kódu VZ",
+    "matchScore": 4
+}

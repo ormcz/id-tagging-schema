@@ -1,0 +1,22 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:stop": "CZ-D1:konec_nastupiste",
+        "railway:signal:stop:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "end of platform"
+    ],
+    "name": "Konec nástupiště",
+    "matchScore": 4
+}

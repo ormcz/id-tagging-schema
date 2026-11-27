@@ -1,0 +1,25 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:stop": "CZ-D1:misto_zastaveni",
+        "railway:signal:stop:for": "passenger",
+        "railway:signal:stop:shape": "rectangle_vertical",
+        "railway:signal:stop:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/stop/shape",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "passenger stopping point"
+    ],
+    "name": "Místo zastavení Os",
+    "matchScore": 4
+}

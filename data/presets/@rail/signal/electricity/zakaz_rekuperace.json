@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:zakaz_rekuperace",
+        "railway:signal:electricity:type": "regenerative_breaking_off",
+        "railway:signal:electricity:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "regenerative braking prohibited"
+    ],
+    "name": "Zákaz rekuperace",
+    "matchScore": 4
+}

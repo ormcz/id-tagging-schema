@@ -1,0 +1,23 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:helper_engine": "CZ-D1:zacatek_prace_postrku",
+        "railway:signal:helper_engine:form": "sign"
+    },
+    "moreFields": [
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "helper engine start",
+        "banking engine"
+    ],
+    "name": "Začátek práce postrku",
+    "matchScore": 4
+}

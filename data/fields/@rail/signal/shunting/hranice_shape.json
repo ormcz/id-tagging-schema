@@ -1,0 +1,15 @@
+{
+    "key": "railway:signal:shunting:shape",
+    "type": "combo",
+    "label": "Orientation",
+    "placeholder": "Horizontal (typical)",
+    "strings": {
+        "options": {
+            "rectangle_horizontal": "Horizontal",
+            "rectangle_vertical": "Vertical"
+        }
+    },
+    "default": "rectangle_horizontal",
+    "autoSuggestions": false,
+    "customValues": false
+}

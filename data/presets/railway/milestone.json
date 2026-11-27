@@ -9,7 +9,13 @@
         "direction_vertex"
     ],
     "moreFields": [
-        "ref"
+        "ref",
+        "@rail/exact_position",
+        "@rail/milestone/emergency_brake_override",
+        "@rail/milestone/emergency_brake_override_direction",
+        "@rail/milestone/crossing_hint",
+        "@rail/milestone/crossing_hint_direction",
+        "@rail/milestone/catenary_mast"
     ],
     "tags": {
         "railway": "milestone"

@@ -1,0 +1,5 @@
+{
+    "key": "railway:signal:slope:length",
+    "type": "number",
+    "label": "Length (m)"
+}

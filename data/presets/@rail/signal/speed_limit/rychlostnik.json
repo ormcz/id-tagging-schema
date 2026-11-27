@@ -1,0 +1,24 @@
+{
+    "icon": "temaki-railway_signals",
+    "geometry": ["point", "vertex"],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+        "railway:signal:speed_limit:form": "sign"
+    },
+    "fields": ["@rail/signal/speed_limit/speed"],
+    "moreFields": [
+        "@rail/signal/speed_limit/speed_horni_n",
+        "@rail/signal/speed_limit/speed_n_s_pruhy",
+        "@rail/signal/speed_limit/speed_r",
+        "@rail/signal/speed_limit/speed_prechodnost_3",
+        "@rail/signal/speed_limit/speed_ns",
+        "@rail/signal/speed_limit/immediate",
+        "@rail/signal/speed_limit/turn_direction",
+        "@rail/signal/position",
+        "@rail/signal/direction",
+        "@rail/signal/catenary_mast"
+    ],
+    "name": "Rychlostník",
+    "matchScore": 4
+}

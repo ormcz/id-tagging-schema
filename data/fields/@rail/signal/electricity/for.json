@@ -1,0 +1,12 @@
+{
+    "key": "railway:signal:electricity:for",
+    "type": "combo",
+    "label": "Restricted To",
+    "strings": {
+        "options": {
+            "shunting": "Shunting Only"
+        }
+    },
+    "autoSuggestions": false,
+    "customValues": false
+}
