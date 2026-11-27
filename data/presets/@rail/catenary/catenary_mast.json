@@ -1,7 +1,5 @@
 {
     "icon": "temaki-power_pole",
-    "fields": [],
-    "moreFields": [],
     "geometry": [
         "point",
         "vertex"

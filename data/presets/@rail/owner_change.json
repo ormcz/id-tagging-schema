@@ -3,7 +3,6 @@
     "geometry": [
         "vertex"
     ],
-    "fields": [],
     "moreFields": [
         "{@rail/@position}"
     ],
