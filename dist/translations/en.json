@@ -6860,6 +6860,403 @@
                         "odd": "Odd",
                         "alphabetic": "Alphabetic"
                     }
+                },
+                "@rail/exact_position": {
+                    "label": "Exact Milestone Position",
+                    "placeholder": "Distance to three decimals (123.456)"
+                },
+                "@rail/local_operated": {
+                    "label": "Local operated"
+                },
+                "@rail/position": {
+                    "label": "Milestone Position",
+                    "placeholder": "Distance to one decimal (123.4)"
+                },
+                "@rail/position_exact": {
+                    "label": "Milestone Position (Exact)",
+                    "placeholder": "Distance to three decimal (123.456)"
+                },
+                "@rail/railway_ref": {
+                    "label": "Operator reference"
+                },
+                "@rail/railway_ref_parent": {
+                    "label": "Parent site operator reference"
+                },
+                "@rail/ref": {
+                    "label": "Reference number"
+                },
+                "@rail/signal_direction": {
+                    "label": "Direction Affected",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@rail/switch": {
+                    "label": "Switch Type",
+                    "options": {
+                        "default": "Normal Switch",
+                        "double_slip": "Double-slip Switch",
+                        "single_slip": "Single-slip Switch",
+                        "wye": "Wye Switch",
+                        "three_way": "Three-way Switch",
+                        "abt": "Abt Switch"
+                    }
+                },
+                "@rail/switch_electric": {
+                    "label": "Electrically set"
+                },
+                "@rail/switch_local_operated": {
+                    "label": "Local operated"
+                },
+                "@rail/track_ref": {
+                    "label": "Track Number"
+                },
+                "@rail/uic_ref": {
+                    "label": "UIC reference number"
+                },
+                "@rail/switch/electric": {
+                    "label": "Electrically operated"
+                },
+                "@rail/switch/movable_frog": {
+                    "label": "Movable frog"
+                },
+                "@rail/switch/resetting": {
+                    "label": "Resetting"
+                },
+                "@rail/switch/type": {
+                    "label": "Switch Type",
+                    "options": {
+                        "default": "Normal Switch",
+                        "double_slip": "Double-slip Switch",
+                        "single_slip": "Single-slip Switch",
+                        "wye": "Wye Switch",
+                        "three_way": "Three-way Switch",
+                        "abt": "Abt Switch"
+                    }
+                },
+                "@rail/signal/catenary_mast": {
+                    "label": "Attached to a catenary mast"
+                },
+                "@rail/signal/direction": {
+                    "label": "Direction Affected",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@rail/signal/position": {
+                    "label": "Position (in respect to the osm way)",
+                    "options": {
+                        "right": "Right",
+                        "left": "Left",
+                        "bridge": "Bridge / Gantry",
+                        "overhead": "Attached to catenary",
+                        "in_track": "In the track"
+                    }
+                },
+                "@rail/signal/whistle/crossing_position": {
+                    "label": "Nearby Crossing Position(s)",
+                    "placeholder": "213.123;213.217"
+                },
+                "@rail/signal/whistle/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/wheel_scrubber/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/stop/caption": {
+                    "label": "Track Number"
+                },
+                "@rail/signal/stop/shape": {
+                    "label": "Orientation",
+                    "options": {
+                        "rectangle_horizontal": "Horizontal",
+                        "rectangle_vertical": "Vertical"
+                    }
+                },
+                "@rail/signal/station_distant/shortened": {
+                    "label": "Shortened Braking Sign"
+                },
+                "@rail/signal/station/caption": {
+                    "label": "Station Number"
+                },
+                "@rail/signal/speed_limit_distant/shortened": {
+                    "label": "Shortened Braking Distance"
+                },
+                "@rail/signal/speed_limit_distant/speed": {
+                    "label": "Speed"
+                },
+                "@rail/signal/speed_limit_distant/speed_horni_n": {
+                    "label": "Speed (Horní N)"
+                },
+                "@rail/signal/speed_limit_distant/speed_ns": {
+                    "label": "Speed (NS)",
+                    "placeholder": "e.g. 120, or \"end\""
+                },
+                "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
+                    "label": "Speed (Class 3 vehicles)"
+                },
+                "@rail/signal/speed_limit_distant/speed_r": {
+                    "label": "Speed (R)"
+                },
+                "@rail/signal/speed_limit_distant/turn_direction": {
+                    "label": "Turn Direction",
+                    "options": {
+                        "left": "Left",
+                        "right": "Right",
+                        "through": "Through"
+                    }
+                },
+                "@rail/signal/speed_limit/immediate": {
+                    "label": "Applies Immediately (Locomotive Plate)"
+                },
+                "@rail/signal/speed_limit/speed": {
+                    "label": "Speed"
+                },
+                "@rail/signal/speed_limit/speed_horni_n": {
+                    "label": "Speed (Horní N)"
+                },
+                "@rail/signal/speed_limit/speed_n_s_pruhy": {
+                    "label": "Speed (N with stripes)"
+                },
+                "@rail/signal/speed_limit/speed_ns": {
+                    "label": "Speed (NS)",
+                    "placeholder": "e.g. 120, or \"end\""
+                },
+                "@rail/signal/speed_limit/speed_prechodnost_3": {
+                    "label": "Speed (Class 3 vehicles)"
+                },
+                "@rail/signal/speed_limit/speed_r": {
+                    "label": "Speed (R)"
+                },
+                "@rail/signal/speed_limit/turn_direction": {
+                    "label": "Turn Direction",
+                    "options": {
+                        "left": "Left",
+                        "right": "Right",
+                        "through": "Through"
+                    }
+                },
+                "@rail/signal/slope/incline": {
+                    "label": "Incline (‰)",
+                    "placeholder": "e.g. -20, 2.5, 0"
+                },
+                "@rail/signal/slope/length": {
+                    "label": "Length (m)"
+                },
+                "@rail/signal/shunting/form": {
+                    "label": "Signal form",
+                    "options": {
+                        "light": "Light",
+                        "sign": "Sign",
+                        "semaphore": "Semaphore"
+                    }
+                },
+                "@rail/signal/shunting/height": {
+                    "label": "Signal height",
+                    "options": {
+                        "normal": "Normal",
+                        "dwarf": "Dwarf"
+                    }
+                },
+                "@rail/signal/shunting/hranice_shape": {
+                    "label": "Orientation",
+                    "placeholder": "Horizontal (typical)",
+                    "options": {
+                        "rectangle_horizontal": "Horizontal",
+                        "rectangle_vertical": "Vertical"
+                    }
+                },
+                "@rail/signal/shunting/oznacnik_shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/main/form": {
+                    "label": "Signal form",
+                    "options": {
+                        "light": "Light",
+                        "sign": "Sign",
+                        "semaphore": "Semaphore"
+                    }
+                },
+                "@rail/signal/main/function": {
+                    "label": "Signal function",
+                    "options": {
+                        "entry": "Entry",
+                        "exit": "Exit",
+                        "intermediate": "Intermediate",
+                        "block": "Block"
+                    }
+                },
+                "@rail/signal/main/height": {
+                    "label": "Signal height",
+                    "options": {
+                        "normal": "Normal",
+                        "dwarf": "Dwarf"
+                    }
+                },
+                "@rail/signal/main/substitute": {
+                    "label": "Substitute signal"
+                },
+                "@rail/signal/fouling_point/duration": {
+                    "label": "Duration",
+                    "placeholder": "e.g. 1.5 minutes"
+                },
+                "@rail/signal/fouling_point/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/electricity/caption": {
+                    "label": "Label"
+                },
+                "@rail/signal/electricity/catenary_height": {
+                    "label": "Catenary Height (m)"
+                },
+                "@rail/signal/electricity/for": {
+                    "label": "Restricted To",
+                    "options": {
+                        "shunting": "Shunting Only"
+                    }
+                },
+                "@rail/signal/electricity/frequency": {
+                    "label": "Frequency (Hz)",
+                    "placeholder": "50, 16.7, or 0 for DC; separate multiple with ;"
+                },
+                "@rail/signal/electricity/turn_direction": {
+                    "label": "Turn Direction",
+                    "options": {
+                        "left": "Left",
+                        "right": "Right",
+                        "through": "Through"
+                    }
+                },
+                "@rail/signal/electricity/type": {
+                    "label": "Electricity Signal Type",
+                    "options": {
+                        "power_off_advance": "Prepare to Power Off",
+                        "power_off": "Power Off",
+                        "power_on": "Power On",
+                        "pantograph_down_advance": "Prepare to Lower Pantograph",
+                        "pantograph_down": "Lower Pantograph",
+                        "pantograph_up": "Raise Pantograph",
+                        "pantograph_down_shortly": "Lower Pantograph Briefly",
+                        "regenerative_breaking_off": "Regenerative Braking Off",
+                        "regenerative_breaking_on": "Regenerative Braking On",
+                        "system_change": "Traction System Change",
+                        "charging_on": "Charging Section Start",
+                        "charging_off": "Charging Section End",
+                        "charging_point": "Charging Point",
+                        "end_of_catenary": "End of Catenary"
+                    }
+                },
+                "@rail/signal/electricity/voltage": {
+                    "label": "Voltage (V)"
+                },
+                "@rail/signal/distant/form": {
+                    "label": "Signal form",
+                    "options": {
+                        "light": "Light",
+                        "sign": "Sign",
+                        "semaphore": "Semaphore"
+                    }
+                },
+                "@rail/signal/distant/height": {
+                    "label": "Signal height",
+                    "options": {
+                        "normal": "Normal",
+                        "dwarf": "Dwarf"
+                    }
+                },
+                "@rail/signal/distant/repeated": {
+                    "label": "Repeater signal"
+                },
+                "@rail/signal/combined/form": {
+                    "label": "Signal form",
+                    "options": {
+                        "light": "Light",
+                        "sign": "Sign",
+                        "semaphore": "Semaphore"
+                    }
+                },
+                "@rail/signal/combined/function": {
+                    "label": "Signal function",
+                    "options": {
+                        "entry": "Entry",
+                        "exit": "Exit",
+                        "intermediate": "Intermediate",
+                        "block": "Block"
+                    }
+                },
+                "@rail/signal/combined/height": {
+                    "label": "Signal height",
+                    "options": {
+                        "normal": "Normal",
+                        "dwarf": "Dwarf"
+                    }
+                },
+                "@rail/signal/combined/substitute": {
+                    "label": "Substitute signal"
+                },
+                "@rail/milestone/catenary_mast": {
+                    "label": "On Catenary Mast"
+                },
+                "@rail/milestone/crossing_hint": {
+                    "label": "Crossing Hint (Yellow Background)"
+                },
+                "@rail/milestone/crossing_hint_direction": {
+                    "label": "Direction",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@rail/milestone/emergency_brake_override": {
+                    "label": "Emergency Brake Override Stripes"
+                },
+                "@rail/milestone/emergency_brake_override_direction": {
+                    "label": "Direction",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@rail/derail/direction": {
+                    "label": "Direction Affected",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@rail/derail/electric": {
+                    "label": "Electrically operated"
+                },
+                "@rail/derail/type": {
+                    "label": "Derailer Type",
+                    "options": {
+                        "wedge": "Wedge",
+                        "trap_point": "Trap point",
+                        "catch_point": "Catch point"
+                    }
                 }
             },
             "presets": {
@@ -22476,6 +22873,488 @@
                         "other",
                         "vertex",
                         "vertices"
+                    ]
+                },
+                "@rail/@position": {
+                    "name": "Point",
+                    "terms": [
+                        "node",
+                        "other",
+                        "vertex",
+                        "vertices"
+                    ]
+                },
+                "@rail/derail": {
+                    "name": "@Derailer"
+                },
+                "@rail/owner_change": {
+                    "name": "@Owner Change"
+                },
+                "@rail/platform": {
+                    "name": "@Platform"
+                },
+                "@rail/platform_edge": {
+                    "name": "@Platform edge"
+                },
+                "@rail/rail": {
+                    "name": "@Track"
+                },
+                "@rail/stop_position": {
+                    "name": "@Stop Position"
+                },
+                "@rail/switch": {
+                    "name": "@Switch"
+                },
+                "@rail/transit_shelter": {
+                    "name": "@Shelter",
+                    "terms": [
+                        "bus stop",
+                        "metro stop",
+                        "public transit shelter",
+                        "public transport shelter",
+                        "tram stop shelter",
+                        "waiting"
+                    ]
+                },
+                "@rail/signal/whistle/konec_pracovniho_mista": {
+                    "name": "Konec pracovního místa",
+                    "terms": [
+                        "work site end"
+                    ]
+                },
+                "@rail/signal/whistle/piskejte": {
+                    "name": "Pískejte",
+                    "terms": [
+                        "whistle",
+                        "sound horn"
+                    ]
+                },
+                "@rail/signal/whistle/zacatek_pracovniho_mista": {
+                    "name": "Začátek pracovního místa (pískejte opakovaně)",
+                    "terms": [
+                        "work site start",
+                        "whistle repeatedly"
+                    ]
+                },
+                "@rail/signal/wheel_scrubber/vypnete_cistici_zarizeni": {
+                    "name": "Vypněte čistící zařízení",
+                    "terms": [
+                        "wheel scrubber off",
+                        "flange lubricator off"
+                    ]
+                },
+                "@rail/signal/wheel_scrubber/zapnete_cistici_zarizeni": {
+                    "name": "Zapněte čistící zařízení",
+                    "terms": [
+                        "wheel scrubber on",
+                        "flange lubricator on"
+                    ]
+                },
+                "@rail/signal/train_protection/bez_prenosu_kodu_vz": {
+                    "name": "Bez přenosu kódu VZ",
+                    "terms": [
+                        "no code transmission"
+                    ]
+                },
+                "@rail/signal/train_protection/kod_vz_podle_hlavniho_navestidla": {
+                    "name": "Začátek úseku s přenosem kódu VZ dle hlavního návěstidla",
+                    "terms": [
+                        "train protection code start"
+                    ]
+                },
+                "@rail/signal/train_protection/kod_vz_podle_samostatne_predvesti": {
+                    "name": "Začátek úseku s přenosem kódu VZ dle samostatné předvěsti",
+                    "terms": [
+                        "train protection code start"
+                    ]
+                },
+                "@rail/signal/train_protection/prepnete_vz_na_kmitocet_50_hz": {
+                    "name": "Přepněte VZ na kmitočet 50 Hz",
+                    "terms": [
+                        "train protection",
+                        "switch frequency"
+                    ]
+                },
+                "@rail/signal/train_protection/prepnete_vz_na_kmitocet_75_hz": {
+                    "name": "Přepněte VZ na kmitočet 75 Hz",
+                    "terms": [
+                        "train protection",
+                        "switch frequency"
+                    ]
+                },
+                "@rail/signal/stop/konec_nastupiste": {
+                    "name": "Konec nástupiště",
+                    "terms": [
+                        "end of platform"
+                    ]
+                },
+                "@rail/signal/stop/lichobeznikova_tabulka": {
+                    "name": "Lichoběžníková tabulka",
+                    "terms": [
+                        "trapezoid sign",
+                        "stop board"
+                    ]
+                },
+                "@rail/signal/stop/misto_zastaveni": {
+                    "name": "Místo zastavení",
+                    "terms": [
+                        "stopping point"
+                    ]
+                },
+                "@rail/signal/stop/misto_zastaveni_os": {
+                    "name": "Místo zastavení Os",
+                    "terms": [
+                        "passenger stopping point"
+                    ]
+                },
+                "@rail/signal/station_distant/vlak_se_blizi_k_zastavce": {
+                    "name": "Vlak se blíží k zastávce",
+                    "terms": [
+                        "train approaching halt"
+                    ]
+                },
+                "@rail/signal/station/cislo_dopravny": {
+                    "name": "Číslo dopravny",
+                    "terms": [
+                        "station number"
+                    ]
+                },
+                "@rail/signal/speed_limit_distant/predvestnik": {
+                    "name": "Předvěstník"
+                },
+                "@rail/signal/speed_limit/rychlostnik": {
+                    "name": "Rychlostník"
+                },
+                "@rail/signal/snowplow/zacnete_praci_pluhu": {
+                    "name": "Začněte práci pluhu",
+                    "terms": [
+                        "start snowplow"
+                    ]
+                },
+                "@rail/signal/snowplow/zastavte_praci_pluhu": {
+                    "name": "Zastavte práci pluhu",
+                    "terms": [
+                        "stop snowplow"
+                    ]
+                },
+                "@rail/signal/slope/klesani_trate": {
+                    "name": "Klesání tratě",
+                    "terms": [
+                        "gradient",
+                        "descending grade"
+                    ]
+                },
+                "@rail/signal/slope/rovina": {
+                    "name": "Rovina",
+                    "terms": [
+                        "level grade",
+                        "flat track"
+                    ]
+                },
+                "@rail/signal/slope/stoupani_trate": {
+                    "name": "Stoupání tratě",
+                    "terms": [
+                        "gradient",
+                        "ascending grade"
+                    ]
+                },
+                "@rail/signal/shunting/hranice_obvodu_nakladiste_nebo_vlecky": {
+                    "name": "Hranice obvodu nákladiště nebo vlečky",
+                    "terms": [
+                        "siding boundary",
+                        "loading area boundary"
+                    ]
+                },
+                "@rail/signal/shunting/oznacnik": {
+                    "name": "Označník",
+                    "terms": [
+                        "shunting limit marker"
+                    ]
+                },
+                "@rail/signal/shunting/posun_zakazan": {
+                    "name": "Návěst posun zakázán",
+                    "terms": [
+                        "shunting prohibited",
+                        "no shunting"
+                    ]
+                },
+                "@rail/signal/rack/konec_ozubnice": {
+                    "name": "Konec ozubnice",
+                    "terms": [
+                        "rack railway end",
+                        "cog railway"
+                    ]
+                },
+                "@rail/signal/rack/zacatek_ozubnice": {
+                    "name": "Začátek ozubnice",
+                    "terms": [
+                        "rack railway start",
+                        "cog railway"
+                    ]
+                },
+                "@rail/signal/minor_distant/vystraha": {
+                    "name": "Návěst výstraha",
+                    "terms": [
+                        "warning",
+                        "caution"
+                    ]
+                },
+                "@rail/signal/minor/stuj": {
+                    "name": "Návěst stůj",
+                    "terms": [
+                        "stop",
+                        "halt"
+                    ]
+                },
+                "@rail/signal/helper_engine/konec_prace_postrku": {
+                    "name": "Konec práce postrku",
+                    "terms": [
+                        "helper engine end",
+                        "banking engine"
+                    ]
+                },
+                "@rail/signal/helper_engine/zacatek_prace_postrku": {
+                    "name": "Začátek práce postrku",
+                    "terms": [
+                        "helper engine start",
+                        "banking engine"
+                    ]
+                },
+                "@rail/signal/fouling_point/hranice_izolovaneho_useku": {
+                    "name": "Hranice izolovaného úseku",
+                    "terms": [
+                        "insulated section boundary"
+                    ]
+                },
+                "@rail/signal/fouling_point/hranice_pro_navrat_ze_sire_trati": {
+                    "name": "Hranice pro návrat vozidel ze širé trati",
+                    "terms": [
+                        "fouling point",
+                        "clearance point"
+                    ]
+                },
+                "@rail/signal/electricity/delicnik": {
+                    "name": "Děličník (úsekový dělič)",
+                    "terms": [
+                        "section divider",
+                        "neutral section"
+                    ]
+                },
+                "@rail/signal/electricity/kolej_doleva_bez_trakcniho_vedeni": {
+                    "name": "Kolej ve směru doleva bez trakčního vedení",
+                    "terms": [
+                        "track left no catenary"
+                    ]
+                },
+                "@rail/signal/electricity/kolej_doprava_bez_trakcniho_vedeni": {
+                    "name": "Kolej ve směru doprava bez trakčního vedení",
+                    "terms": [
+                        "track right no catenary"
+                    ]
+                },
+                "@rail/signal/electricity/kolej_primo_bez_trakcniho_vedeni": {
+                    "name": "Kolej v přímém směru bez trakčního vedení",
+                    "terms": [
+                        "track straight no catenary"
+                    ]
+                },
+                "@rail/signal/electricity/konec_nabijeciho_useku": {
+                    "name": "Konec nabíjecího úseku",
+                    "terms": [
+                        "charging section end"
+                    ]
+                },
+                "@rail/signal/electricity/konec_snizene_vysky_trolejoveho_dratu": {
+                    "name": "Konec snížené výšky trolejového drátu",
+                    "terms": [
+                        "reduced catenary height end"
+                    ]
+                },
+                "@rail/signal/electricity/nabijeci_bod": {
+                    "name": "Nabíjecí bod",
+                    "terms": [
+                        "charging point"
+                    ]
+                },
+                "@rail/signal/electricity/pripravte_se_k_vypnuti_proudu": {
+                    "name": "Připravte se k vypnutí proudu",
+                    "terms": [
+                        "power off advance warning"
+                    ]
+                },
+                "@rail/signal/electricity/pripravte_se_ke_stazeni_sberace": {
+                    "name": "Připravte se ke stažení sběrače",
+                    "terms": [
+                        "pantograph down advance warning"
+                    ]
+                },
+                "@rail/signal/electricity/rekuperace_povolena": {
+                    "name": "Rekuperace povolena",
+                    "terms": [
+                        "regenerative braking allowed"
+                    ]
+                },
+                "@rail/signal/electricity/stahnete_sberac": {
+                    "name": "Stáhněte sběrač",
+                    "terms": [
+                        "lower pantograph"
+                    ]
+                },
+                "@rail/signal/electricity/stahnete_sberac_variabilni": {
+                    "name": "Stáhněte sběrač (proměnné)",
+                    "terms": [
+                        "lower pantograph variable sign"
+                    ]
+                },
+                "@rail/signal/electricity/vsechny_koleje_bez_trakcniho_vedeni": {
+                    "name": "Všechny koleje bez trakčního vedení",
+                    "terms": [
+                        "all tracks no catenary"
+                    ]
+                },
+                "@rail/signal/electricity/vypnete_napajeni_prubezneho_vedeni": {
+                    "name": "Vypněte napájení průběžného vedení",
+                    "terms": [
+                        "power off through line"
+                    ]
+                },
+                "@rail/signal/electricity/vypnete_proud": {
+                    "name": "Vypněte proud",
+                    "terms": [
+                        "power off"
+                    ]
+                },
+                "@rail/signal/electricity/vypnete_trakcni_odber": {
+                    "name": "Vypněte trakční odběr",
+                    "terms": [
+                        "power off traction draw"
+                    ]
+                },
+                "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy": {
+                    "name": "Začátek jednofázové trakční soustavy (25 kV)",
+                    "terms": [
+                        "ac traction system start"
+                    ]
+                },
+                "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy_15_kv": {
+                    "name": "Začátek jednofázové trakční soustavy (15 kV)",
+                    "terms": [
+                        "ac traction system start"
+                    ]
+                },
+                "@rail/signal/electricity/zacatek_nabijeciho_useku": {
+                    "name": "Začátek nabíjecího úseku",
+                    "terms": [
+                        "charging section start"
+                    ]
+                },
+                "@rail/signal/electricity/zacatek_snizene_vysky_trolejoveho_dratu": {
+                    "name": "Začátek snížené výšky trolejového drátu",
+                    "terms": [
+                        "reduced catenary height start"
+                    ]
+                },
+                "@rail/signal/electricity/zacatek_stejnosmerne_trakcni_soustavy": {
+                    "name": "Začátek stejnosměrné trakční soustavy",
+                    "terms": [
+                        "dc traction system start"
+                    ]
+                },
+                "@rail/signal/electricity/zakaz_rekuperace": {
+                    "name": "Zákaz rekuperace",
+                    "terms": [
+                        "regenerative braking prohibited"
+                    ]
+                },
+                "@rail/signal/electricity/zapnete_proud": {
+                    "name": "Zapněte proud",
+                    "terms": [
+                        "power on"
+                    ]
+                },
+                "@rail/signal/electricity/zdvihnete_sberac": {
+                    "name": "Zdvihněte sběrač",
+                    "terms": [
+                        "raise pantograph"
+                    ]
+                },
+                "@rail/signal/distant/tabulka_s_krizem": {
+                    "name": "Tabulka s křížem",
+                    "terms": [
+                        "distant sign",
+                        "cross board"
+                    ]
+                },
+                "@rail/ptv2/crossover_sz": {
+                    "name": "@Crossover (SZ)"
+                },
+                "@rail/ptv2/halt_sz_idpk": {
+                    "name": "@Halt (SZ+IDPK)"
+                },
+                "@rail/ptv2/halt_sz_idpk_pid": {
+                    "name": "@Halt (SZ+IDPK+PID)"
+                },
+                "@rail/ptv2/halt_sz_pid": {
+                    "name": "@Halt (SZ+PID)"
+                },
+                "@rail/ptv2/junction_sz": {
+                    "name": "@Junction (SZ)"
+                },
+                "@rail/ptv2/site_sz": {
+                    "name": "@Site (SZ)"
+                },
+                "@rail/ptv2/spur_sz": {
+                    "name": "@Spur (SZ)"
+                },
+                "@rail/ptv2/station_sz": {
+                    "name": "@Station (SZ)"
+                },
+                "@rail/ptv2/station_sz_idpk": {
+                    "name": "@Station (SZ+IDPK)"
+                },
+                "@rail/ptv2/station_sz_idpk_pid": {
+                    "name": "@Station (SZ+IDPK+PID)"
+                },
+                "@rail/ptv2/station_sz_pid": {
+                    "name": "@Station (SZ+PID)"
+                },
+                "@rail/ptv2/stoparea_pmdp_idpk": {
+                    "name": "@Stoparea (PMDP+IDPK)"
+                },
+                "@rail/ptv2/stoparea_sz_idpk": {
+                    "name": "@Stoparea (SZ+IDPK)"
+                },
+                "@rail/ptv2/stoparea_sz_idpk_pid": {
+                    "name": "@Stoparea (SZ+IDPK+PID)"
+                },
+                "@rail/ptv2/stoparea_sz_pid": {
+                    "name": "@Stoparea (SZ+PID)"
+                },
+                "@rail/ptv2/yard_sz": {
+                    "name": "@Yard (SZ)"
+                },
+                "@rail/combinations/buffer_stop_with_signal": {
+                    "name": "Buffer Stop With @Signal",
+                    "terms": [
+                        "buffer",
+                        "halt",
+                        "stop"
+                    ]
+                },
+                "@rail/combinations/derail_with_signal": {
+                    "name": "@Derailer With @Signal"
+                },
+                "@rail/catenary/catenary_mast": {
+                    "name": "@Catenary Mast",
+                    "terms": [
+                        "catenary mast",
+                        "catenary pylon"
+                    ]
+                },
+                "@rail/catenary/catenary_portal": {
+                    "name": "@Catenary Portal",
+                    "terms": [
+                        "catenary portal"
                     ]
                 }
             }

@@ -1,4 +1,1723 @@
 {
+    "@rail/@position": {
+        "moreFields": [
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "geometry": [
+            "vertex",
+            "point"
+        ],
+        "tags": {
+            "@rail": "position"
+        },
+        "searchable": false
+    },
+    "@rail/catenary/catenary_mast": {
+        "icon": "temaki-power_pole",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "power": "catenary_mast"
+        },
+        "matchScore": 2
+    },
+    "@rail/catenary/catenary_portal": {
+        "geometry": [
+            "line"
+        ],
+        "tags": {
+            "power": "catenary_portal"
+        },
+        "matchScore": 2
+    },
+    "@rail/combinations/buffer_stop_with_signal": {
+        "icon": "temaki-buffer_stop",
+        "geometry": [
+            "vertex"
+        ],
+        "fields": [
+            "@rail/signal/direction"
+        ],
+        "tags": {
+            "railway": "buffer_stop",
+            "railway:signal:shunting": "CZ-D1:posun_zakazan",
+            "railway:signal:shunting:form": "sign",
+            "railway:signal:position": "in_track"
+        },
+        "matchScore": 4
+    },
+    "@rail/combinations/derail_with_signal": {
+        "icon": "maki-roadblock",
+        "geometry": [
+            "vertex"
+        ],
+        "fields": [
+            "@rail/ref",
+            "@rail/derail/type",
+            "@rail/derail/direction",
+            "@rail/derail/electric",
+            "@rail/local_operated",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "tags": {
+            "railway": "derail",
+            "railway:signal:shunting": "CZ-D1:navestidlo_vykolejky",
+            "railway:signal:shunting:states": "CZ-D1:posun_zakazan;CZ-D1:jizda_primym_smerem",
+            "railway:signal:shunting:form": "semaphore",
+            "railway:signal:shunting:height": "short",
+            "railway:signal:direction": "both"
+        },
+        "matchScore": 4
+    },
+    "@rail/derail": {
+        "icon": "maki-roadblock",
+        "geometry": [
+            "vertex"
+        ],
+        "fields": [
+            "@rail/ref",
+            "@rail/derail/type",
+            "@rail/derail/direction",
+            "@rail/derail/electric",
+            "@rail/local_operated"
+        ],
+        "moreFields": [
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "tags": {
+            "railway": "derail"
+        },
+        "matchScore": 2
+    },
+    "@rail/owner_change": {
+        "icon": "temaki-milestone",
+        "geometry": [
+            "vertex"
+        ],
+        "moreFields": [
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "tags": {
+            "railway": "owner_change"
+        },
+        "matchScore": 2
+    },
+    "@rail/platform": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "area",
+            "line"
+        ],
+        "fields": [
+            "@rail/ref"
+        ],
+        "tags": {
+            "railway": "platform",
+            "train": "yes",
+            "public_transport": "platform"
+        },
+        "matchScore": 2
+    },
+    "@rail/platform_edge": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "line"
+        ],
+        "fields": [
+            "@rail/ref"
+        ],
+        "tags": {
+            "railway": "platform_edge",
+            "train": "yes",
+            "public_transport": "platform"
+        },
+        "matchScore": 2
+    },
+    "@rail/ptv2/crossover_sz": {
+        "icon": "temaki-x_oblique",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "crossover",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/halt_sz_idpk": {
+        "icon": "temaki-rail_flag",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "halt",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/halt_sz_idpk_pid": {
+        "icon": "temaki-rail_flag",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "halt",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje;Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/halt_sz_pid": {
+        "icon": "temaki-rail_flag",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "halt",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/junction_sz": {
+        "icon": "temaki-junction",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "junction",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/site_sz": {
+        "icon": "temaki-pin",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "site",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/spur_sz": {
+        "icon": "temaki-railway_track_partial",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "spur_junction",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/station_sz": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "station",
+            "public_transport": "no",
+            "train": "yes",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/station_sz_idpk": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "station",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/station_sz_idpk_pid": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "station",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje;Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/station_sz_pid": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "station",
+            "public_transport": "station",
+            "train": "yes",
+            "network": "Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/stoparea_pmdp_idpk": {
+        "icon": "temaki-board_bus",
+        "geometry": [
+            "relation"
+        ],
+        "fields": [
+            "name",
+            "vehicles"
+        ],
+        "tags": {
+            "type": "public_transport",
+            "public_transport": "stop_area",
+            "network": "Integrovaná doprava Plzeňského kraje",
+            "operator": "Plzeňské městské dopravní podniky"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/stoparea_sz_idpk": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "relation"
+        ],
+        "fields": [
+            "name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "tags": {
+            "type": "public_transport",
+            "public_transport": "stop_area",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/stoparea_sz_idpk_pid": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "relation"
+        ],
+        "fields": [
+            "name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "tags": {
+            "type": "public_transport",
+            "public_transport": "stop_area",
+            "train": "yes",
+            "network": "Integrovaná doprava Plzeňského kraje;Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/stoparea_sz_pid": {
+        "icon": "temaki-board_train",
+        "geometry": [
+            "relation"
+        ],
+        "fields": [
+            "name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "tags": {
+            "type": "public_transport",
+            "public_transport": "stop_area",
+            "train": "yes",
+            "network": "Pražská integrovaná doprava",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/ptv2/yard_sz": {
+        "icon": "temaki-freight_car",
+        "geometry": [
+            "point"
+        ],
+        "fields": [
+            "name",
+            "official_name",
+            "@rail/railway_ref",
+            "@rail/uic_ref"
+        ],
+        "moreFields": [
+            "@rail/railway_ref_parent"
+        ],
+        "tags": {
+            "railway": "yard",
+            "operator": "Správa železnic"
+        },
+        "matchScore": 2.1
+    },
+    "@rail/rail": {
+        "icon": "temaki-railway_track",
+        "fields": [
+            "name",
+            "operator",
+            "structure",
+            "tunnel/name",
+            "gauge",
+            "electrified",
+            "service_rail",
+            "usage_rail",
+            "railway/track_ref"
+        ],
+        "moreFields": [
+            "bridge/name",
+            "bridge/ref",
+            "covered_no",
+            "frequency_electrified",
+            "incline",
+            "maxspeed",
+            "voltage_electrified",
+            "ref_rail"
+        ],
+        "geometry": [
+            "line"
+        ],
+        "tags": {
+            "railway": "rail"
+        },
+        "matchScore": 1.5
+    },
+    "@rail/signal/distant/tabulka_s_krizem": {
+        "icon": "iD-ormcz-signal-distant-cross",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:distant": "CZ-D1:tabulka_s_krizem",
+            "railway:signal:distant:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/delicnik": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:delicnik",
+            "railway:signal:electricity:type": "pantograph_down_shortly",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/kolej_doleva_bez_trakcniho_vedeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:kolej_doleva_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "left",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/kolej_doprava_bez_trakcniho_vedeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:kolej_doprava_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "right",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/kolej_primo_bez_trakcniho_vedeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:kolej_primo_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "through",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/konec_nabijeciho_useku": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:konec_nabijeciho_useku",
+            "railway:signal:electricity:type": "charging_off",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/konec_snizene_vysky_trolejoveho_dratu": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/nabijeci_bod": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:nabijeci_bod",
+            "railway:signal:electricity:type": "charging_point",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/electricity/caption",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/pripravte_se_k_vypnuti_proudu": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:pripravte_se_k_vypnuti_proudu",
+            "railway:signal:electricity:type": "power_off_advance",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/pripravte_se_ke_stazeni_sberace": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:pripravte_se_ke_stazeni_sberace",
+            "railway:signal:electricity:type": "pantograph_down_advance",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/rekuperace_povolena": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:rekuperace_povolena",
+            "railway:signal:electricity:type": "regenerative_breaking_on",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/stahnete_sberac": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+            "railway:signal:electricity:type": "pantograph_down",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/stahnete_sberac_variabilni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+            "railway:signal:electricity:type": "pantograph_down",
+            "railway:signal:electricity:states": "on;off",
+            "railway:signal:electricity:form": "light"
+        },
+        "moreFields": [
+            "@rail/signal/electricity/for",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/vsechny_koleje_bez_trakcniho_vedeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:vsechny_koleje_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/vypnete_napajeni_prubezneho_vedeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:vypnete_napajeni_prubezneho_vedeni",
+            "railway:signal:electricity:type": "power_off",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/electricity/frequency",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/vypnete_proud": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:vypnete_proud",
+            "railway:signal:electricity:type": "power_off",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/vypnete_trakcni_odber": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:vypnete_trakcni_odber",
+            "railway:signal:electricity:type": "power_off",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "25000",
+            "railway:signal:electricity:frequency": "50",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy_15_kv": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy_15_kv",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "15000",
+            "railway:signal:electricity:frequency": "16.7",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zacatek_nabijeciho_useku": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zacatek_nabijeciho_useku",
+            "railway:signal:electricity:type": "charging_on",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zacatek_snizene_vysky_trolejoveho_dratu": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zacatek_snizene_vysky_trolejoveho_dratu",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/electricity/catenary_height",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zacatek_stejnosmerne_trakcni_soustavy": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zacatek_stejnosmerne_trakcni_soustavy",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "3000",
+            "railway:signal:electricity:frequency": "0",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zakaz_rekuperace": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zakaz_rekuperace",
+            "railway:signal:electricity:type": "regenerative_breaking_off",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zapnete_proud": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zapnete_proud",
+            "railway:signal:electricity:type": "power_on",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/electricity/zdvihnete_sberac": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:electricity": "CZ-D1:zdvihnete_sberac",
+            "railway:signal:electricity:type": "pantograph_up",
+            "railway:signal:electricity:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/fouling_point/hranice_izolovaneho_useku": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:fouling_point": "CZ-D1:hranice_izolovaneho_useku",
+            "railway:signal:fouling_point:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/fouling_point/shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/fouling_point/hranice_pro_navrat_ze_sire_trati": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:fouling_point": "CZ-D1:hranice_pro_navrat_ze_sire_trati",
+            "railway:signal:fouling_point:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/fouling_point/duration",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/helper_engine/konec_prace_postrku": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:helper_engine": "CZ-D1:konec_prace_postrku",
+            "railway:signal:helper_engine:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/helper_engine/zacatek_prace_postrku": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:helper_engine": "CZ-D1:zacatek_prace_postrku",
+            "railway:signal:helper_engine:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/minor/stuj": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:minor": "CZ-D1:stuj",
+            "railway:signal:minor:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/minor_distant/vystraha": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:minor_distant": "CZ-D1:vystraha",
+            "railway:signal:minor_distant:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/rack/konec_ozubnice": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:rack": "CZ-D1:konec_ozubnice",
+            "railway:signal:rack:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/rack/zacatek_ozubnice": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:rack": "CZ-D1:zacatek_ozubnice",
+            "railway:signal:rack:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/shunting/hranice_obvodu_nakladiste_nebo_vlecky": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:shunting": "CZ-D1:hranice_obvodu_nakladiste_nebo_vlecky",
+            "railway:signal:shunting:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/shunting/hranice_shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/shunting/oznacnik": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:shunting": "CZ-D1:oznacnik",
+            "railway:signal:shunting:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/shunting/oznacnik_shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/shunting/posun_zakazan": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:shunting": "CZ-D1:posun_zakazan",
+            "railway:signal:shunting:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/slope/klesani_trate": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:slope": "CZ-D1:klesani_trate",
+            "railway:signal:slope:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/slope/length",
+            "@rail/signal/slope/incline"
+        ],
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/slope/rovina": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:slope": "CZ-D1:rovina",
+            "railway:signal:slope:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/slope/length",
+            "@rail/signal/slope/incline"
+        ],
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/slope/stoupani_trate": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:slope": "CZ-D1:stoupani_trate",
+            "railway:signal:slope:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/slope/length",
+            "@rail/signal/slope/incline"
+        ],
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/snowplow/zacnete_praci_pluhu": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:snowplow": "CZ-D1:zacnete_praci_pluhu",
+            "railway:signal:snowplow:type": "down",
+            "railway:signal:snowplow:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/snowplow/zastavte_praci_pluhu": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:snowplow": "CZ-D1:zastavte_praci_pluhu",
+            "railway:signal:snowplow:type": "up",
+            "railway:signal:snowplow:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/speed_limit/rychlostnik": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+            "railway:signal:speed_limit:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/speed_limit/speed"
+        ],
+        "moreFields": [
+            "@rail/signal/speed_limit/speed_horni_n",
+            "@rail/signal/speed_limit/speed_n_s_pruhy",
+            "@rail/signal/speed_limit/speed_r",
+            "@rail/signal/speed_limit/speed_prechodnost_3",
+            "@rail/signal/speed_limit/speed_ns",
+            "@rail/signal/speed_limit/immediate",
+            "@rail/signal/speed_limit/turn_direction",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/speed_limit_distant/predvestnik": {
+        "icon": "iD-ormcz-signal-speed-limit-distant-triangle",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik",
+            "railway:signal:speed_limit_distant:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/speed_limit_distant/speed"
+        ],
+        "moreFields": [
+            "@rail/signal/speed_limit_distant/speed_horni_n",
+            "@rail/signal/speed_limit_distant/speed_r",
+            "@rail/signal/speed_limit_distant/speed_prechodnost_3",
+            "@rail/signal/speed_limit_distant/speed_ns",
+            "@rail/signal/speed_limit_distant/shortened",
+            "@rail/signal/speed_limit_distant/turn_direction",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/station/cislo_dopravny": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:station": "CZ-D1:cislo_dopravny",
+            "railway:signal:station:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/station/caption",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/station_distant/vlak_se_blizi_k_zastavce": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:station_distant": "CZ-D1:vlak_se_blizi_k_zastavce",
+            "railway:signal:station_distant:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/station_distant/shortened",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/stop/konec_nastupiste": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:stop": "CZ-D1:konec_nastupiste",
+            "railway:signal:stop:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/stop/lichobeznikova_tabulka": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:stop": "CZ-D1:lichobeznikova_tabulka",
+            "railway:signal:stop:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/stop/caption",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/stop/misto_zastaveni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:stop": "CZ-D1:misto_zastaveni",
+            "railway:signal:stop:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/stop/shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/stop/misto_zastaveni_os": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:stop": "CZ-D1:misto_zastaveni",
+            "railway:signal:stop:for": "passenger",
+            "railway:signal:stop:shape": "rectangle_vertical",
+            "railway:signal:stop:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/stop/shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/bez_prenosu_kodu_vz": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "CZ-D1:bez_prenosu_kodu_vz",
+            "railway:signal:train_protection:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/kod_vz_podle_hlavniho_navestidla": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "CZ-D1:kod_vz_podle_hlavniho_navestidla",
+            "railway:signal:train_protection:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/kod_vz_podle_samostatne_predvesti": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "CZ-D1:kod_vz_podle_samostatne_predvesti",
+            "railway:signal:train_protection:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/prepnete_vz_na_kmitocet_50_hz": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "CZ-D1:prepnete_vz_na_kmitocet_50_hz",
+            "railway:signal:train_protection:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/prepnete_vz_na_kmitocet_75_hz": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "CZ-D1:prepnete_vz_na_kmitocet_75_hz",
+            "railway:signal:train_protection:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/wheel_scrubber/vypnete_cistici_zarizeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:wheel_scrubber": "CZ-D1:vypnete_cistici_zarizeni",
+            "railway:signal:wheel_scrubber:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/wheel_scrubber/shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/wheel_scrubber/zapnete_cistici_zarizeni": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:wheel_scrubber": "CZ-D1:zapnete_cistici_zarizeni",
+            "railway:signal:wheel_scrubber:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/wheel_scrubber/shape",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/whistle/konec_pracovniho_mista": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:whistle": "CZ-D1:konec_pracovniho_mista",
+            "railway:signal:whistle:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/whistle/piskejte": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:whistle": "CZ-D1:piskejte",
+            "railway:signal:whistle:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/whistle/shape",
+            "@rail/signal/whistle/crossing_position",
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/whistle/zacatek_pracovniho_mista": {
+        "icon": "temaki-railway_signals",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:whistle": "CZ-D1:zacatek_pracovniho_mista",
+            "railway:signal:whistle:form": "sign"
+        },
+        "moreFields": [
+            "@rail/signal/position",
+            "@rail/signal/direction",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/stop_position": {
+        "icon": "temaki-train",
+        "geometry": [
+            "vertex"
+        ],
+        "fields": [
+            "name",
+            "@rail/ref"
+        ],
+        "tags": {
+            "railway": "stop",
+            "train": "yes",
+            "public_transport": "stop_position"
+        },
+        "matchScore": 2
+    },
+    "@rail/switch": {
+        "icon": "temaki-junction",
+        "geometry": [
+            "vertex"
+        ],
+        "fields": [
+            "@rail/ref",
+            "@rail/switch/type",
+            "@rail/switch/electric",
+            "@rail/local_operated"
+        ],
+        "moreFields": [
+            "@rail/switch/resetting",
+            "@rail/switch/movable_frog",
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "tags": {
+            "railway": "switch"
+        },
+        "matchScore": 2
+    },
+    "@rail/transit_shelter": {
+        "icon": "temaki-transit_shelter",
+        "fields": [
+            "name",
+            "operator",
+            "bench",
+            "lit",
+            "bin",
+            "building_area_yes"
+        ],
+        "geometry": [
+            "point",
+            "area"
+        ],
+        "tags": {
+            "amenity": "shelter",
+            "shelter_type": "public_transport"
+        },
+        "addTags": {
+            "building": "transportation"
+        },
+        "reference": {
+            "key": "shelter_type",
+            "value": "public_transport"
+        },
+        "matchScore": 2.1
+    },
     "@templates/contact": {
         "moreFields": [
             "email",
@@ -42445,7 +44164,13 @@
             "direction_vertex"
         ],
         "moreFields": [
-            "ref"
+            "ref",
+            "@rail/exact_position",
+            "@rail/milestone/emergency_brake_override",
+            "@rail/milestone/emergency_brake_override_direction",
+            "@rail/milestone/crossing_hint",
+            "@rail/milestone/crossing_hint_direction",
+            "@rail/milestone/catenary_mast"
         ],
         "tags": {
             "railway": "milestone"

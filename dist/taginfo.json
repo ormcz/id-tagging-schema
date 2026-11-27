@@ -12652,7 +12652,7 @@
                 "area"
             ],
             "icon_url": "https://cdn.jsdelivr.net/gh/rapideditor/temaki/icons/board_light_rail.svg",
-            "description": "🄿 Light Rail Platform, 🄿 Monorail Platform, 🄿 Subway Platform, 🄿 Train Platform, 🄿 Tram Platform, 🄿 Train Platform (unsearchable), 🄳 (deprecated tag) ➜ railway=platform + public_transport=platform"
+            "description": "🄿 Light Rail Platform, 🄿 Monorail Platform, 🄿 Subway Platform, 🄿 Train Platform, 🄿 Tram Platform, 🄿 Train Platform (unsearchable), 🄳 (deprecated tag) ➜ public_transport=platform + railway=platform + train=yes, 🄳 (deprecated tag) ➜ railway=platform + public_transport=platform"
         },
         {
             "key": "monorail",
@@ -12932,7 +12932,7 @@
                 "way"
             ],
             "icon_url": "https://cdn.jsdelivr.net/gh/rapideditor/temaki/icons/board_train.svg",
-            "description": "🄿 Platform Edge"
+            "description": "🄿 Platform Edge, 🄳 (deprecated tag) ➜ public_transport=platform + railway=platform_edge + train=yes"
         },
         {
             "key": "railway",
@@ -16294,6 +16294,748 @@
             ],
             "icon_url": "https://cdn.jsdelivr.net/gh/mapbox/maki/icons/dam.svg",
             "description": "🄿 Weir"
+        },
+        {
+            "key": "railway:derail:direction",
+            "value": "forward",
+            "description": "🄵🅅 Direction Affected: Forward"
+        },
+        {
+            "key": "railway:derail:direction",
+            "value": "backward",
+            "description": "🄵🅅 Direction Affected: Backward"
+        },
+        {
+            "key": "railway:derail:direction",
+            "value": "both",
+            "description": "🄵🅅 Direction Affected: Both / All"
+        },
+        {
+            "key": "railway:derail:electric",
+            "value": "yes",
+            "description": "🄵🅅 Electrically operated: yes"
+        },
+        {
+            "key": "railway:derail:electric",
+            "value": "no",
+            "description": "🄵🅅 Electrically operated: no"
+        },
+        {
+            "key": "railway:derail",
+            "value": "wedge",
+            "description": "🄵🅅 Derailer Type: Wedge"
+        },
+        {
+            "key": "railway:derail",
+            "value": "trap_point",
+            "description": "🄵🅅 Derailer Type: Trap point"
+        },
+        {
+            "key": "railway:derail",
+            "value": "catch_point",
+            "description": "🄵🅅 Derailer Type: Catch point"
+        },
+        {
+            "key": "railway:position:exact",
+            "description": "🄵 Exact Milestone Position, 🄵 Milestone Position (Exact)"
+        },
+        {
+            "key": "railway:local_operated",
+            "value": "yes",
+            "description": "🄵🅅 Local operated: yes, 🄵🅅 Locally Operated: yes"
+        },
+        {
+            "key": "railway:local_operated",
+            "value": "no",
+            "description": "🄵🅅 Local operated: no, 🄵🅅 Locally Operated: no"
+        },
+        {
+            "key": "railway:milestone:catenary_mast",
+            "value": "yes",
+            "description": "🄵🅅 On Catenary Mast: yes"
+        },
+        {
+            "key": "railway:milestone:catenary_mast",
+            "value": "no",
+            "description": "🄵🅅 On Catenary Mast: no"
+        },
+        {
+            "key": "railway:milestone:crossing_hint",
+            "value": "yes",
+            "description": "🄵🅅 Crossing Hint (Yellow Background): yes"
+        },
+        {
+            "key": "railway:milestone:crossing_hint",
+            "value": "no",
+            "description": "🄵🅅 Crossing Hint (Yellow Background): no"
+        },
+        {
+            "key": "railway:milestone:crossing_hint:direction",
+            "value": "forward",
+            "description": "🄵🅅 Direction: Forward"
+        },
+        {
+            "key": "railway:milestone:crossing_hint:direction",
+            "value": "backward",
+            "description": "🄵🅅 Direction: Backward"
+        },
+        {
+            "key": "railway:milestone:crossing_hint:direction",
+            "value": "both",
+            "description": "🄵🅅 Direction: Both / All"
+        },
+        {
+            "key": "railway:milestone:emergency_brake_override",
+            "value": "yes",
+            "description": "🄵🅅 Emergency Brake Override Stripes: yes"
+        },
+        {
+            "key": "railway:milestone:emergency_brake_override",
+            "value": "no",
+            "description": "🄵🅅 Emergency Brake Override Stripes: no"
+        },
+        {
+            "key": "railway:milestone:emergency_brake_override:direction",
+            "value": "forward",
+            "description": "🄵🅅 Direction: Forward"
+        },
+        {
+            "key": "railway:milestone:emergency_brake_override:direction",
+            "value": "backward",
+            "description": "🄵🅅 Direction: Backward"
+        },
+        {
+            "key": "railway:milestone:emergency_brake_override:direction",
+            "value": "both",
+            "description": "🄵🅅 Direction: Both / All"
+        },
+        {
+            "key": "railway:position",
+            "description": "🄵 Milestone Position"
+        },
+        {
+            "key": "railway:ref",
+            "description": "🄵 Operator reference, 🄵 Reference Code"
+        },
+        {
+            "key": "railway:ref:parent",
+            "description": "🄵 Parent site operator reference"
+        },
+        {
+            "key": "ref",
+            "description": "🄵 Reference number, 🄵 Reference Code, 🄵 Gate Number, 🄵 Bridge Number, 🄵 Hole Number, 🄵 Junction Number, 🄵 Platform Number, 🄵 Line Number, 🄵 Road Number, 🄵 Room Number, 🄵 Route Number, 🄵 Runway Number, 🄵 Section Number, 🄵 Stop Number, 🄵 Taxiway Name"
+        },
+        {
+            "key": "railway:signal:catenary_mast",
+            "value": "yes",
+            "description": "🄵🅅 Attached to a catenary mast: yes"
+        },
+        {
+            "key": "railway:signal:catenary_mast",
+            "value": "no",
+            "description": "🄵🅅 Attached to a catenary mast: no"
+        },
+        {
+            "key": "railway:signal:combined:form",
+            "value": "light",
+            "description": "🄵🅅 Signal form: Light"
+        },
+        {
+            "key": "railway:signal:combined:form",
+            "value": "sign",
+            "description": "🄵🅅 Signal form: Sign"
+        },
+        {
+            "key": "railway:signal:combined:form",
+            "value": "semaphore",
+            "description": "🄵🅅 Signal form: Semaphore"
+        },
+        {
+            "key": "railway:signal:combined:function",
+            "value": "entry",
+            "description": "🄵🅅 Signal function: Entry"
+        },
+        {
+            "key": "railway:signal:combined:function",
+            "value": "exit",
+            "description": "🄵🅅 Signal function: Exit"
+        },
+        {
+            "key": "railway:signal:combined:function",
+            "value": "intermediate",
+            "description": "🄵🅅 Signal function: Intermediate"
+        },
+        {
+            "key": "railway:signal:combined:function",
+            "value": "block",
+            "description": "🄵🅅 Signal function: Block"
+        },
+        {
+            "key": "railway:signal:combined:height",
+            "description": "🄵 Signal height"
+        },
+        {
+            "key": "railway:signal:combined:height",
+            "value": "normal",
+            "description": "🄵🅅 Signal height: Normal"
+        },
+        {
+            "key": "railway:signal:combined:height",
+            "value": "dwarf",
+            "description": "🄵🅅 Signal height: Dwarf"
+        },
+        {
+            "key": "railway:signal:combined:substitute_signal",
+            "value": "yes",
+            "description": "🄵🅅 Substitute signal: yes"
+        },
+        {
+            "key": "railway:signal:combined:substitute_signal",
+            "value": "no",
+            "description": "🄵🅅 Substitute signal: no"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "forward",
+            "description": "🄵🅅 Direction Affected: Forward"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "backward",
+            "description": "🄵🅅 Direction Affected: Backward"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "both",
+            "description": "🄵🅅 Direction Affected: Both / All"
+        },
+        {
+            "key": "railway:signal:distant:form",
+            "value": "light",
+            "description": "🄵🅅 Signal form: Light"
+        },
+        {
+            "key": "railway:signal:distant:form",
+            "value": "sign",
+            "description": "🄵🅅 Signal form: Sign"
+        },
+        {
+            "key": "railway:signal:distant:form",
+            "value": "semaphore",
+            "description": "🄵🅅 Signal form: Semaphore"
+        },
+        {
+            "key": "railway:signal:distant:height",
+            "description": "🄵 Signal height"
+        },
+        {
+            "key": "railway:signal:distant:height",
+            "value": "normal",
+            "description": "🄵🅅 Signal height: Normal"
+        },
+        {
+            "key": "railway:signal:distant:height",
+            "value": "dwarf",
+            "description": "🄵🅅 Signal height: Dwarf"
+        },
+        {
+            "key": "railway:signal:distant:repeated",
+            "value": "yes",
+            "description": "🄵🅅 Repeater signal: yes"
+        },
+        {
+            "key": "railway:signal:distant:repeated",
+            "value": "no",
+            "description": "🄵🅅 Repeater signal: no"
+        },
+        {
+            "key": "railway:signal:electricity:caption",
+            "description": "🄵 Label"
+        },
+        {
+            "key": "railway:signal:electricity:catenary_height",
+            "description": "🄵 Catenary Height (m)"
+        },
+        {
+            "key": "railway:signal:electricity:for",
+            "value": "shunting",
+            "description": "🄵🅅 Restricted To: Shunting Only"
+        },
+        {
+            "key": "railway:signal:electricity:frequency",
+            "description": "🄵 Frequency (Hz)"
+        },
+        {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "left",
+            "description": "🄵🅅 Turn Direction: Left"
+        },
+        {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "right",
+            "description": "🄵🅅 Turn Direction: Right"
+        },
+        {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "through",
+            "description": "🄵🅅 Turn Direction: Through"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "power_off_advance",
+            "description": "🄵🅅 Electricity Signal Type: Prepare to Power Off"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "power_off",
+            "description": "🄵🅅 Electricity Signal Type: Power Off"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "power_on",
+            "description": "🄵🅅 Electricity Signal Type: Power On"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "pantograph_down_advance",
+            "description": "🄵🅅 Electricity Signal Type: Prepare to Lower Pantograph"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "pantograph_down",
+            "description": "🄵🅅 Electricity Signal Type: Lower Pantograph"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "pantograph_up",
+            "description": "🄵🅅 Electricity Signal Type: Raise Pantograph"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "pantograph_down_shortly",
+            "description": "🄵🅅 Electricity Signal Type: Lower Pantograph Briefly"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "regenerative_breaking_off",
+            "description": "🄵🅅 Electricity Signal Type: Regenerative Braking Off"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "regenerative_breaking_on",
+            "description": "🄵🅅 Electricity Signal Type: Regenerative Braking On"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "system_change",
+            "description": "🄵🅅 Electricity Signal Type: Traction System Change"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "charging_on",
+            "description": "🄵🅅 Electricity Signal Type: Charging Section Start"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "charging_off",
+            "description": "🄵🅅 Electricity Signal Type: Charging Section End"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "charging_point",
+            "description": "🄵🅅 Electricity Signal Type: Charging Point"
+        },
+        {
+            "key": "railway:signal:electricity:type",
+            "value": "end_of_catenary",
+            "description": "🄵🅅 Electricity Signal Type: End of Catenary"
+        },
+        {
+            "key": "railway:signal:electricity:voltage",
+            "description": "🄵 Voltage (V)"
+        },
+        {
+            "key": "railway:signal:fouling_point:duration",
+            "description": "🄵 Duration"
+        },
+        {
+            "key": "railway:signal:fouling_point:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:fouling_point:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
+            "key": "railway:signal:main:form",
+            "value": "light",
+            "description": "🄵🅅 Signal form: Light"
+        },
+        {
+            "key": "railway:signal:main:form",
+            "value": "sign",
+            "description": "🄵🅅 Signal form: Sign"
+        },
+        {
+            "key": "railway:signal:main:form",
+            "value": "semaphore",
+            "description": "🄵🅅 Signal form: Semaphore"
+        },
+        {
+            "key": "railway:signal:main:function",
+            "value": "entry",
+            "description": "🄵🅅 Signal function: Entry"
+        },
+        {
+            "key": "railway:signal:main:function",
+            "value": "exit",
+            "description": "🄵🅅 Signal function: Exit"
+        },
+        {
+            "key": "railway:signal:main:function",
+            "value": "intermediate",
+            "description": "🄵🅅 Signal function: Intermediate"
+        },
+        {
+            "key": "railway:signal:main:function",
+            "value": "block",
+            "description": "🄵🅅 Signal function: Block"
+        },
+        {
+            "key": "railway:signal:main:height",
+            "description": "🄵 Signal height"
+        },
+        {
+            "key": "railway:signal:main:height",
+            "value": "normal",
+            "description": "🄵🅅 Signal height: Normal"
+        },
+        {
+            "key": "railway:signal:main:height",
+            "value": "dwarf",
+            "description": "🄵🅅 Signal height: Dwarf"
+        },
+        {
+            "key": "railway:signal:main:substitute_signal",
+            "value": "yes",
+            "description": "🄵🅅 Substitute signal: yes"
+        },
+        {
+            "key": "railway:signal:main:substitute_signal",
+            "value": "no",
+            "description": "🄵🅅 Substitute signal: no"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "right",
+            "description": "🄵🅅 Position (in respect to the osm way): Right, 🄵🅅 Placement: Right"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "left",
+            "description": "🄵🅅 Position (in respect to the osm way): Left, 🄵🅅 Placement: Left"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "bridge",
+            "description": "🄵🅅 Position (in respect to the osm way): Bridge / Gantry, 🄵🅅 Placement: Overhead (attached to a gantry)"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "overhead",
+            "description": "🄵🅅 Position (in respect to the osm way): Attached to catenary, 🄵🅅 Placement: Overhead (attached to the catenary wire)"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "in_track",
+            "description": "🄵🅅 Position (in respect to the osm way): In the track, 🄵🅅 Placement: In the track"
+        },
+        {
+            "key": "railway:signal:shunting:form",
+            "value": "light",
+            "description": "🄵🅅 Signal form: Light"
+        },
+        {
+            "key": "railway:signal:shunting:form",
+            "value": "sign",
+            "description": "🄵🅅 Signal form: Sign"
+        },
+        {
+            "key": "railway:signal:shunting:form",
+            "value": "semaphore",
+            "description": "🄵🅅 Signal form: Semaphore"
+        },
+        {
+            "key": "railway:signal:shunting:height",
+            "description": "🄵 Signal height"
+        },
+        {
+            "key": "railway:signal:shunting:height",
+            "value": "normal",
+            "description": "🄵🅅 Signal height: Normal"
+        },
+        {
+            "key": "railway:signal:shunting:height",
+            "value": "dwarf",
+            "description": "🄵🅅 Signal height: Dwarf"
+        },
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "rectangle_horizontal",
+            "description": "🄵🅅 Orientation: Horizontal"
+        },
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "rectangle_vertical",
+            "description": "🄵🅅 Orientation: Vertical"
+        },
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
+            "key": "railway:signal:slope:incline",
+            "description": "🄵 Incline (‰)"
+        },
+        {
+            "key": "railway:signal:slope:length",
+            "description": "🄵 Length (m)"
+        },
+        {
+            "key": "railway:signal:speed_limit:immediate",
+            "value": "yes",
+            "description": "🄵🅅 Applies Immediately (Locomotive Plate): yes"
+        },
+        {
+            "key": "railway:signal:speed_limit:immediate",
+            "value": "no",
+            "description": "🄵🅅 Applies Immediately (Locomotive Plate): no"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed",
+            "description": "🄵 Speed"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed:horni_n",
+            "description": "🄵 Speed (Horní N)"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed:n_s_pruhy",
+            "description": "🄵 Speed (N with stripes)"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed:ns",
+            "description": "🄵 Speed (NS)"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed:prechodnost_3",
+            "description": "🄵 Speed (Class 3 vehicles)"
+        },
+        {
+            "key": "railway:signal:speed_limit:speed:r",
+            "description": "🄵 Speed (R)"
+        },
+        {
+            "key": "railway:signal:speed_limit:turn_direction",
+            "value": "left",
+            "description": "🄵🅅 Turn Direction: Left"
+        },
+        {
+            "key": "railway:signal:speed_limit:turn_direction",
+            "value": "right",
+            "description": "🄵🅅 Turn Direction: Right"
+        },
+        {
+            "key": "railway:signal:speed_limit:turn_direction",
+            "value": "through",
+            "description": "🄵🅅 Turn Direction: Through"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:shortened",
+            "value": "yes",
+            "description": "🄵🅅 Shortened Braking Distance: yes"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:shortened",
+            "value": "no",
+            "description": "🄵🅅 Shortened Braking Distance: no"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:speed",
+            "description": "🄵 Speed"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:speed:horni_n",
+            "description": "🄵 Speed (Horní N)"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:speed:ns",
+            "description": "🄵 Speed (NS)"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
+            "description": "🄵 Speed (Class 3 vehicles)"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:speed:r",
+            "description": "🄵 Speed (R)"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:turn_direction",
+            "value": "left",
+            "description": "🄵🅅 Turn Direction: Left"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:turn_direction",
+            "value": "right",
+            "description": "🄵🅅 Turn Direction: Right"
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:turn_direction",
+            "value": "through",
+            "description": "🄵🅅 Turn Direction: Through"
+        },
+        {
+            "key": "railway:signal:station:caption",
+            "description": "🄵 Station Number"
+        },
+        {
+            "key": "railway:signal:station_distant:shortened",
+            "value": "yes",
+            "description": "🄵🅅 Shortened Braking Sign: yes"
+        },
+        {
+            "key": "railway:signal:station_distant:shortened",
+            "value": "no",
+            "description": "🄵🅅 Shortened Braking Sign: no"
+        },
+        {
+            "key": "railway:signal:stop:caption",
+            "description": "🄵 Track Number"
+        },
+        {
+            "key": "railway:signal:stop:shape",
+            "value": "rectangle_horizontal",
+            "description": "🄵🅅 Orientation: Horizontal"
+        },
+        {
+            "key": "railway:signal:stop:shape",
+            "value": "rectangle_vertical",
+            "description": "🄵🅅 Orientation: Vertical"
+        },
+        {
+            "key": "railway:signal:wheel_scrubber:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:wheel_scrubber:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
+            "key": "railway:signal:whistle:crossing_position",
+            "description": "🄵 Nearby Crossing Position(s)"
+        },
+        {
+            "key": "railway:signal:whistle:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:whistle:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
+            "key": "railway:switch",
+            "description": "🄵 Switch Type"
+        },
+        {
+            "key": "railway:switch",
+            "value": "default",
+            "description": "🄵🅅 Switch Type: Normal Switch"
+        },
+        {
+            "key": "railway:switch",
+            "value": "double_slip",
+            "description": "🄵🅅 Switch Type: Double-slip Switch"
+        },
+        {
+            "key": "railway:switch",
+            "value": "single_slip",
+            "description": "🄵🅅 Switch Type: Single-slip Switch"
+        },
+        {
+            "key": "railway:switch",
+            "value": "wye",
+            "description": "🄵🅅 Switch Type: Wye Switch"
+        },
+        {
+            "key": "railway:switch",
+            "value": "three_way",
+            "description": "🄵🅅 Switch Type: Three-way Switch"
+        },
+        {
+            "key": "railway:switch",
+            "value": "abt",
+            "description": "🄵🅅 Switch Type: Abt Switch"
+        },
+        {
+            "key": "railway:switch:electric",
+            "value": "yes",
+            "description": "🄵🅅 Electrically operated: yes, 🄵🅅 Electrically set: yes"
+        },
+        {
+            "key": "railway:switch:electric",
+            "value": "no",
+            "description": "🄵🅅 Electrically operated: no, 🄵🅅 Electrically set: no"
+        },
+        {
+            "key": "railway:switch:movable_frog",
+            "value": "yes",
+            "description": "🄵🅅 Movable frog: yes"
+        },
+        {
+            "key": "railway:switch:movable_frog",
+            "value": "no",
+            "description": "🄵🅅 Movable frog: no"
+        },
+        {
+            "key": "railway:switch:resetting",
+            "value": "yes",
+            "description": "🄵🅅 Resetting: yes"
+        },
+        {
+            "key": "railway:switch:resetting",
+            "value": "no",
+            "description": "🄵🅅 Resetting: no"
+        },
+        {
+            "key": "railway:switch:local_operated",
+            "value": "yes",
+            "description": "🄵🅅 Local operated: yes"
+        },
+        {
+            "key": "railway:switch:local_operated",
+            "value": "no",
+            "description": "🄵🅅 Local operated: no"
+        },
+        {
+            "key": "railway:track_ref",
+            "description": "🄵 Track Number"
+        },
+        {
+            "key": "uic_ref",
+            "description": "🄵 UIC reference number"
         },
         {
             "key": "access",
@@ -24382,51 +25124,8 @@
             "description": "🄵🅅 Pump: None"
         },
         {
-            "key": "railway:local_operated",
-            "value": "yes",
-            "description": "🄵🅅 Locally Operated: yes"
-        },
-        {
-            "key": "railway:local_operated",
-            "value": "no",
-            "description": "🄵🅅 Locally Operated: no"
-        },
-        {
-            "key": "railway:position",
-            "description": "🄵 Milestone Position"
-        },
-        {
-            "key": "railway:ref",
-            "description": "🄵 Reference Code"
-        },
-        {
             "key": "railway:signal:direction",
             "description": "🄵 Direction Affected"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "left",
-            "description": "🄵🅅 Placement: Left"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "right",
-            "description": "🄵🅅 Placement: Right"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "in_track",
-            "description": "🄵🅅 Placement: In the track"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "bridge",
-            "description": "🄵🅅 Placement: Overhead (attached to a gantry)"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "overhead",
-            "description": "🄵🅅 Placement: Overhead (attached to the catenary wire)"
         },
         {
             "key": "railway:signal_box",
@@ -24447,44 +25146,6 @@
             "key": "railway:signal_box",
             "value": "electronic",
             "description": "🄵🅅 Type: Fully Automated"
-        },
-        {
-            "key": "railway:switch",
-            "description": "🄵 Switch Type"
-        },
-        {
-            "key": "railway:switch",
-            "value": "default",
-            "description": "🄵🅅 Switch Type: Normal Switch"
-        },
-        {
-            "key": "railway:switch",
-            "value": "double_slip",
-            "description": "🄵🅅 Switch Type: Double-slip Switch"
-        },
-        {
-            "key": "railway:switch",
-            "value": "single_slip",
-            "description": "🄵🅅 Switch Type: Single-slip Switch"
-        },
-        {
-            "key": "railway:switch",
-            "value": "wye",
-            "description": "🄵🅅 Switch Type: Wye Switch"
-        },
-        {
-            "key": "railway:switch",
-            "value": "three_way",
-            "description": "🄵🅅 Switch Type: Three-way Switch"
-        },
-        {
-            "key": "railway:switch",
-            "value": "abt",
-            "description": "🄵🅅 Switch Type: Abt Switch"
-        },
-        {
-            "key": "railway:track_ref",
-            "description": "🄵 Track Number"
         },
         {
             "key": "railway:turnout_side",
@@ -24575,10 +25236,6 @@
         {
             "key": "recycling:food_waste",
             "description": "🄵🅅 Accepts: Food Waste"
-        },
-        {
-            "key": "ref",
-            "description": "🄵 Reference Code, 🄵 Gate Number, 🄵 Bridge Number, 🄵 Hole Number, 🄵 Junction Number, 🄵 Platform Number, 🄵 Line Number, 🄵 Road Number, 🄵 Room Number, 🄵 Route Number, 🄵 Runway Number, 🄵 Section Number, 🄵 Stop Number, 🄵 Taxiway Name"
         },
         {
             "key": "ref:EU:EVSE",
@@ -27363,6 +28020,174 @@
             "key": "wood_provided",
             "value": "no",
             "description": "🄵🅅 Firewood Provided: no"
+        },
+        {
+            "key": "railway:switch:local_operated",
+            "description": "🄳 (deprecated tag) ➜ railway:local_operated=*"
+        },
+        {
+            "key": "railway:derail:local_operated",
+            "description": "🄳 (deprecated tag) ➜ railway:local_operated=*"
+        },
+        {
+            "key": "network",
+            "value": "cz:IDPK",
+            "description": "🄳 (deprecated tag) ➜ network=Integrovaná doprava Plzeňského kraje"
+        },
+        {
+            "key": "network",
+            "value": "IDPK",
+            "description": "🄳 (deprecated tag) ➜ network=Integrovaná doprava Plzeňského kraje"
+        },
+        {
+            "key": "network",
+            "value": "Integrovaná doprava Plzeňského kraje",
+            "description": "🄳 (deprecated tag) ➜ network=Integrovaná doprava Plzeňského kraje + network:short=IDPK + network:wikidata=Q12021682"
+        },
+        {
+            "key": "network:wikipedia",
+            "value": "cs:Integrovaná doprava Plzeňského kraje",
+            "description": "🄳 (deprecated tag) ➜ network:wikidata=Q12021682"
+        },
+        {
+            "key": "network",
+            "value": "cz:PID",
+            "description": "🄳 (deprecated tag) ➜ network=Pražská integrovaná doprava"
+        },
+        {
+            "key": "network",
+            "value": "PID",
+            "description": "🄳 (deprecated tag) ➜ network=Pražská integrovaná doprava"
+        },
+        {
+            "key": "network",
+            "value": "Pražská integrovaná doprava",
+            "description": "🄳 (deprecated tag) ➜ network=Pražská integrovaná doprava + network:short=PID + network:wikidata=Q2108171"
+        },
+        {
+            "key": "network:wikipedia",
+            "value": "cs:Pražská integrovaná doprava",
+            "description": "🄳 (deprecated tag) ➜ network:wikidata=Q2108171"
+        },
+        {
+            "key": "network",
+            "value": "Integrovaná doprava Plzeňského kraje;Pražská integrovaná doprava",
+            "description": "🄳 (deprecated tag) ➜ network=Integrovaná doprava Plzeňského kraje;Pražská integrovaná doprava + network:short=IDPK;PID + network:wikidata=Q12021682;Q2108171"
+        },
+        {
+            "key": "operator",
+            "value": "cz:ČD",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "ČD",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "České dráhy a.s.",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "České dráhy, a. s.",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "České dráhy, a.s.",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "České Dráhy",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy"
+        },
+        {
+            "key": "operator",
+            "value": "České dráhy",
+            "description": "🄳 (deprecated tag) ➜ operator=České dráhy + operator:short=ČD + operator:wikidata=Q304944"
+        },
+        {
+            "key": "operator:wikipedia",
+            "value": "cs:České dráhy",
+            "description": "🄳 (deprecated tag) ➜ operator:wikidata=Q304944"
+        },
+        {
+            "key": "operator",
+            "value": "cz:SŽDC",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "SŽDC",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "cz:SŽ",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "SŽ",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "Správa železnic, s. o.",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "cz:Správa železnic, s. o.",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "cz:Správa železnic",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "Správa železnic",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic + operator:short=SŽ + operator:wikidata=Q1848025"
+        },
+        {
+            "key": "operator:wikipedia",
+            "value": "cs:Správa železnic",
+            "description": "🄳 (deprecated tag) ➜ operator:wikidata=Q1848025"
+        },
+        {
+            "key": "operator",
+            "value": "cs:PMDP",
+            "description": "🄳 (deprecated tag) ➜ operator=Plzeňské městské dopravní podniky"
+        },
+        {
+            "key": "operator",
+            "value": "PMPD",
+            "description": "🄳 (deprecated tag) ➜ operator=Plzeňské městské dopravní podniky"
+        },
+        {
+            "key": "operator",
+            "value": "PMDP, a.s.",
+            "description": "🄳 (deprecated tag) ➜ operator=Správa železnic"
+        },
+        {
+            "key": "operator",
+            "value": "Plzeňské městské dopravní podniky, a.s.",
+            "description": "🄳 (deprecated tag) ➜ operator=Plzeňské městské dopravní podniky"
+        },
+        {
+            "key": "operator",
+            "value": "Plzeňské městské dopravní podniky",
+            "description": "🄳 (deprecated tag) ➜ operator=Plzeňské městské dopravní podniky + operator:short=PMDP + operator:wikidata=Q2099900"
+        },
+        {
+            "key": "operator:wikipedia",
+            "value": "cs:Plzeňské městské dopravní podniky",
+            "description": "🄳 (deprecated tag) ➜ operator:wikidata=Q2099900"
         },
         {
             "key": "aerialway",

@@ -1,4 +1,576 @@
 {
+    "@rail/derail/direction": {
+        "key": "railway:derail:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@rail/derail/electric": {
+        "key": "railway:derail:electric",
+        "type": "check"
+    },
+    "@rail/derail/type": {
+        "key": "railway:derail",
+        "type": "combo",
+        "default": "wedge",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "wedge",
+            "trap_point",
+            "catch_point"
+        ]
+    },
+    "@rail/exact_position": {
+        "key": "railway:position:exact",
+        "type": "text"
+    },
+    "@rail/local_operated": {
+        "key": "railway:local_operated",
+        "type": "check"
+    },
+    "@rail/milestone/catenary_mast": {
+        "key": "railway:milestone:catenary_mast",
+        "type": "check"
+    },
+    "@rail/milestone/crossing_hint": {
+        "key": "railway:milestone:crossing_hint",
+        "type": "check"
+    },
+    "@rail/milestone/crossing_hint_direction": {
+        "key": "railway:milestone:crossing_hint:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@rail/milestone/emergency_brake_override": {
+        "key": "railway:milestone:emergency_brake_override",
+        "type": "check"
+    },
+    "@rail/milestone/emergency_brake_override_direction": {
+        "key": "railway:milestone:emergency_brake_override:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@rail/position": {
+        "key": "railway:position",
+        "type": "text"
+    },
+    "@rail/position_exact": {
+        "key": "railway:position:exact",
+        "type": "text"
+    },
+    "@rail/railway_ref": {
+        "key": "railway:ref",
+        "type": "text"
+    },
+    "@rail/railway_ref_parent": {
+        "key": "railway:ref:parent",
+        "type": "text"
+    },
+    "@rail/ref": {
+        "key": "ref",
+        "type": "text"
+    },
+    "@rail/signal/catenary_mast": {
+        "key": "railway:signal:catenary_mast",
+        "type": "check"
+    },
+    "@rail/signal/combined/form": {
+        "key": "railway:signal:combined:form",
+        "type": "combo",
+        "default": "light",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "light",
+            "sign",
+            "semaphore"
+        ]
+    },
+    "@rail/signal/combined/function": {
+        "key": "railway:signal:combined:function",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "entry",
+            "exit",
+            "intermediate",
+            "block"
+        ]
+    },
+    "@rail/signal/combined/height": {
+        "key": "railway:signal:combined:height",
+        "type": "combo",
+        "default": "normal",
+        "autoSuggestions": false,
+        "customValues": true,
+        "options": [
+            "normal",
+            "dwarf"
+        ]
+    },
+    "@rail/signal/combined/substitute": {
+        "key": "railway:signal:combined:substitute_signal",
+        "type": "check"
+    },
+    "@rail/signal/direction": {
+        "key": "railway:signal:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@rail/signal/distant/form": {
+        "key": "railway:signal:distant:form",
+        "type": "combo",
+        "default": "light",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "light",
+            "sign",
+            "semaphore"
+        ]
+    },
+    "@rail/signal/distant/height": {
+        "key": "railway:signal:distant:height",
+        "type": "combo",
+        "default": "normal",
+        "autoSuggestions": false,
+        "customValues": true,
+        "options": [
+            "normal",
+            "dwarf"
+        ]
+    },
+    "@rail/signal/distant/repeated": {
+        "key": "railway:signal:distant:repeated",
+        "type": "check"
+    },
+    "@rail/signal/electricity/caption": {
+        "key": "railway:signal:electricity:caption",
+        "type": "text"
+    },
+    "@rail/signal/electricity/catenary_height": {
+        "key": "railway:signal:electricity:catenary_height",
+        "type": "number"
+    },
+    "@rail/signal/electricity/for": {
+        "key": "railway:signal:electricity:for",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "shunting"
+        ]
+    },
+    "@rail/signal/electricity/frequency": {
+        "key": "railway:signal:electricity:frequency",
+        "type": "text"
+    },
+    "@rail/signal/electricity/turn_direction": {
+        "key": "railway:signal:electricity:turn_direction",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "left",
+            "right",
+            "through"
+        ]
+    },
+    "@rail/signal/electricity/type": {
+        "key": "railway:signal:electricity:type",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "power_off_advance",
+            "power_off",
+            "power_on",
+            "pantograph_down_advance",
+            "pantograph_down",
+            "pantograph_up",
+            "pantograph_down_shortly",
+            "regenerative_breaking_off",
+            "regenerative_breaking_on",
+            "system_change",
+            "charging_on",
+            "charging_off",
+            "charging_point",
+            "end_of_catenary"
+        ]
+    },
+    "@rail/signal/electricity/voltage": {
+        "key": "railway:signal:electricity:voltage",
+        "type": "number"
+    },
+    "@rail/signal/fouling_point/duration": {
+        "key": "railway:signal:fouling_point:duration",
+        "type": "text"
+    },
+    "@rail/signal/fouling_point/shape": {
+        "key": "railway:signal:fouling_point:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
+    "@rail/signal/main/form": {
+        "key": "railway:signal:main:form",
+        "type": "combo",
+        "default": "light",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "light",
+            "sign",
+            "semaphore"
+        ]
+    },
+    "@rail/signal/main/function": {
+        "key": "railway:signal:main:function",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "entry",
+            "exit",
+            "intermediate",
+            "block"
+        ]
+    },
+    "@rail/signal/main/height": {
+        "key": "railway:signal:main:height",
+        "type": "combo",
+        "default": "normal",
+        "autoSuggestions": false,
+        "customValues": true,
+        "options": [
+            "normal",
+            "dwarf"
+        ]
+    },
+    "@rail/signal/main/substitute": {
+        "key": "railway:signal:main:substitute_signal",
+        "type": "check"
+    },
+    "@rail/signal/position": {
+        "key": "railway:signal:position",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "right",
+            "left",
+            "bridge",
+            "overhead",
+            "in_track"
+        ]
+    },
+    "@rail/signal/shunting/form": {
+        "key": "railway:signal:shunting:form",
+        "type": "combo",
+        "default": "light",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "light",
+            "sign",
+            "semaphore"
+        ]
+    },
+    "@rail/signal/shunting/height": {
+        "key": "railway:signal:shunting:height",
+        "type": "combo",
+        "default": "dwarf",
+        "autoSuggestions": false,
+        "customValues": true,
+        "options": [
+            "normal",
+            "dwarf"
+        ]
+    },
+    "@rail/signal/shunting/hranice_shape": {
+        "key": "railway:signal:shunting:shape",
+        "type": "combo",
+        "default": "rectangle_horizontal",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "rectangle_horizontal",
+            "rectangle_vertical"
+        ]
+    },
+    "@rail/signal/shunting/oznacnik_shape": {
+        "key": "railway:signal:shunting:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
+    "@rail/signal/slope/incline": {
+        "key": "railway:signal:slope:incline",
+        "type": "number"
+    },
+    "@rail/signal/slope/length": {
+        "key": "railway:signal:slope:length",
+        "type": "number"
+    },
+    "@rail/signal/speed_limit/immediate": {
+        "key": "railway:signal:speed_limit:immediate",
+        "type": "check"
+    },
+    "@rail/signal/speed_limit/speed": {
+        "key": "railway:signal:speed_limit:speed",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/speed_horni_n": {
+        "key": "railway:signal:speed_limit:speed:horni_n",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/speed_n_s_pruhy": {
+        "key": "railway:signal:speed_limit:speed:n_s_pruhy",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/speed_ns": {
+        "key": "railway:signal:speed_limit:speed:ns",
+        "type": "combo",
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/speed_prechodnost_3": {
+        "key": "railway:signal:speed_limit:speed:prechodnost_3",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/speed_r": {
+        "key": "railway:signal:speed_limit:speed:r",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit/turn_direction": {
+        "key": "railway:signal:speed_limit:turn_direction",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "left",
+            "right",
+            "through"
+        ]
+    },
+    "@rail/signal/speed_limit_distant/shortened": {
+        "key": "railway:signal:speed_limit_distant:shortened",
+        "type": "check"
+    },
+    "@rail/signal/speed_limit_distant/speed": {
+        "key": "railway:signal:speed_limit_distant:speed",
+        "type": "roadspeed",
+        "minValue": 10,
+        "increment": 10,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit_distant/speed_horni_n": {
+        "key": "railway:signal:speed_limit_distant:speed:horni_n",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit_distant/speed_ns": {
+        "key": "railway:signal:speed_limit_distant:speed:ns",
+        "type": "combo",
+        "customValues": true
+    },
+    "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
+        "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit_distant/speed_r": {
+        "key": "railway:signal:speed_limit_distant:speed:r",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
+        "customValues": true
+    },
+    "@rail/signal/speed_limit_distant/turn_direction": {
+        "key": "railway:signal:speed_limit_distant:turn_direction",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "left",
+            "right",
+            "through"
+        ]
+    },
+    "@rail/signal/station/caption": {
+        "key": "railway:signal:station:caption",
+        "type": "text"
+    },
+    "@rail/signal/station_distant/shortened": {
+        "key": "railway:signal:station_distant:shortened",
+        "type": "check"
+    },
+    "@rail/signal/stop/caption": {
+        "key": "railway:signal:stop:caption",
+        "type": "text"
+    },
+    "@rail/signal/stop/shape": {
+        "key": "railway:signal:stop:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "rectangle_horizontal",
+            "rectangle_vertical"
+        ]
+    },
+    "@rail/signal/wheel_scrubber/shape": {
+        "key": "railway:signal:wheel_scrubber:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
+    "@rail/signal/whistle/crossing_position": {
+        "key": "railway:signal:whistle:crossing_position",
+        "type": "text"
+    },
+    "@rail/signal/whistle/shape": {
+        "key": "railway:signal:whistle:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
+    "@rail/signal_direction": {
+        "key": "railway:signal:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@rail/switch": {
+        "key": "railway:switch",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": true,
+        "options": [
+            "default",
+            "double_slip",
+            "single_slip",
+            "wye",
+            "three_way",
+            "abt"
+        ]
+    },
+    "@rail/switch/electric": {
+        "key": "railway:switch:electric",
+        "type": "check"
+    },
+    "@rail/switch/movable_frog": {
+        "key": "railway:switch:movable_frog",
+        "type": "check"
+    },
+    "@rail/switch/resetting": {
+        "key": "railway:switch:resetting",
+        "type": "check"
+    },
+    "@rail/switch/type": {
+        "key": "railway:switch",
+        "type": "combo",
+        "default": "default",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "default",
+            "double_slip",
+            "single_slip",
+            "wye",
+            "three_way",
+            "abt"
+        ]
+    },
+    "@rail/switch_electric": {
+        "key": "railway:switch:electric",
+        "type": "check"
+    },
+    "@rail/switch_local_operated": {
+        "key": "railway:switch:local_operated",
+        "type": "check"
+    },
+    "@rail/track_ref": {
+        "key": "railway:track_ref",
+        "type": "text"
+    },
+    "@rail/uic_ref": {
+        "key": "uic_ref",
+        "type": "text"
+    },
     "access": {
         "keys": [
             "access",
