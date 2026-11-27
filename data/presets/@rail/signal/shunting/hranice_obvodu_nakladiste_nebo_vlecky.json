@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-shunting-boundary",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
         "siding boundary",
         "loading area boundary"
     ],
-    "name": "Hranice obvodu nákladiště nebo vlečky",
+    "name": "Hranice obvodu n\u00e1kladi\u0161t\u011b nebo vle\u010dky",
     "matchScore": 4
 }

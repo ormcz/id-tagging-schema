@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-power-off",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "power off advance warning"
     ],
-    "name": "Připravte se k vypnutí proudu",
+    "name": "P\u0159ipravte se k vypnut\u00ed proudu",
     "matchScore": 4
 }

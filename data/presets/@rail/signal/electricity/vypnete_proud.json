@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-power-off",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "power off"
     ],
-    "name": "Vypněte proud",
+    "name": "Vypn\u011bte proud",
     "matchScore": 4
 }

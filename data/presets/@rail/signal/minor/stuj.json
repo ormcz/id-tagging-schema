@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-minor-disc",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "stop",
         "halt"
     ],
-    "name": "Návěst stůj",
+    "name": "N\u00e1v\u011bst st\u016fj",
     "matchScore": 4
 }

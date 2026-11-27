@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-train-protection",
     "geometry": [
         "point",
         "vertex"
@@ -17,6 +17,6 @@
     "terms": [
         "no code transmission"
     ],
-    "name": "Bez přenosu kódu VZ",
+    "name": "Bez p\u0159enosu k\u00f3du VZ",
     "matchScore": 4
 }

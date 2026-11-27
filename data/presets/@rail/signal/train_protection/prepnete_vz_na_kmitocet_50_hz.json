@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-train-protection",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "train protection",
         "switch frequency"
     ],
-    "name": "Přepněte VZ na kmitočet 50 Hz",
+    "name": "P\u0159epn\u011bte VZ na kmito\u010det 50 Hz",
     "matchScore": 4
 }

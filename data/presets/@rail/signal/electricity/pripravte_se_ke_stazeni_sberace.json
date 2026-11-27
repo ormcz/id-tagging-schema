@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-pantograph-down",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "pantograph down advance warning"
     ],
-    "name": "Připravte se ke stažení sběrače",
+    "name": "P\u0159ipravte se ke sta\u017een\u00ed sb\u011bra\u010de",
     "matchScore": 4
 }

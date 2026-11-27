@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-pantograph-down",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
         "section divider",
         "neutral section"
     ],
-    "name": "Děličník (úsekový dělič)",
+    "name": "D\u011bli\u010dn\u00edk (\u00fasekov\u00fd d\u011bli\u010d)",
     "matchScore": 4
 }

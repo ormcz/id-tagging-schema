@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-wheel-scrubber-off",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
         "wheel scrubber off",
         "flange lubricator off"
     ],
-    "name": "Vypněte čistící zařízení",
+    "name": "Vypn\u011bte \u010dist\u00edc\u00ed za\u0159\u00edzen\u00ed",
     "matchScore": 4
 }

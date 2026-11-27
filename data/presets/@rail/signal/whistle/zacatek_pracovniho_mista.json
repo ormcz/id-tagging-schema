@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-whistle-start",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "work site start",
         "whistle repeatedly"
     ],
-    "name": "Začátek pracovního místa (pískejte opakovaně)",
+    "name": "Za\u010d\u00e1tek pracovn\u00edho m\u00edsta (p\u00edskejte opakovan\u011b)",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-shunting-stop",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "shunting prohibited",
         "no shunting"
     ],
-    "name": "Návěst posun zakázán",
+    "name": "N\u00e1v\u011bst posun zak\u00e1z\u00e1n",
     "matchScore": 4
 }

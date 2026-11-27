@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-regen-off",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "regenerative braking prohibited"
     ],
-    "name": "Zákaz rekuperace",
+    "name": "Z\u00e1kaz rekuperace",
     "matchScore": 4
 }

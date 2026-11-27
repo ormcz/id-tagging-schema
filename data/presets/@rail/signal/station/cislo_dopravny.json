@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-station-number",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "station number"
     ],
-    "name": "Číslo dopravny",
+    "name": "\u010c\u00edslo dopravny",
     "matchScore": 4
 }

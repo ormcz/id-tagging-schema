@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-ac",
     "geometry": [
         "point",
         "vertex"
@@ -20,6 +20,6 @@
     "terms": [
         "AC traction system start"
     ],
-    "name": "Začátek jednofázové trakční soustavy (25 kV)",
+    "name": "Za\u010d\u00e1tek jednof\u00e1zov\u00e9 trak\u010dn\u00ed soustavy (25 kV)",
     "matchScore": 4
 }

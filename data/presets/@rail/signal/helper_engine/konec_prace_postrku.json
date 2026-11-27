@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-helper-engine-end",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "helper engine end",
         "banking engine"
     ],
-    "name": "Konec práce postrku",
+    "name": "Konec pr\u00e1ce postrku",
     "matchScore": 4
 }

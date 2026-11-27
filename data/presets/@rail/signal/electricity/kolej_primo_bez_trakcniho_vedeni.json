@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-end-catenary",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
     "terms": [
         "track straight no catenary"
     ],
-    "name": "Kolej v přímém směru bez trakčního vedení",
+    "name": "Kolej v p\u0159\u00edm\u00e9m sm\u011bru bez trak\u010dn\u00edho veden\u00ed",
     "matchScore": 4
 }

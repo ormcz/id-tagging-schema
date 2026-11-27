@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-minor-distant-triangle",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "warning",
         "caution"
     ],
-    "name": "Návěst výstraha",
+    "name": "N\u00e1v\u011bst v\u00fdstraha",
     "matchScore": 4
 }

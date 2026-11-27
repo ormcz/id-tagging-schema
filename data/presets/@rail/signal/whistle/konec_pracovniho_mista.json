@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-whistle-end",
     "geometry": [
         "point",
         "vertex"
@@ -17,6 +17,6 @@
     "terms": [
         "work site end"
     ],
-    "name": "Konec pracovního místa",
+    "name": "Konec pracovn\u00edho m\u00edsta",
     "matchScore": 4
 }

@@ -1,12 +1,17 @@
 {
-    "icon": "temaki-railway_signals",
-    "geometry": ["point", "vertex"],
+    "icon": "iD-ormcz-signal-speed-limit-base",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
     "tags": {
         "railway": "signal",
         "railway:signal:speed_limit": "CZ-D1:rychlostnik",
         "railway:signal:speed_limit:form": "sign"
     },
-    "fields": ["@rail/signal/speed_limit/speed"],
+    "fields": [
+        "@rail/signal/speed_limit/speed"
+    ],
     "moreFields": [
         "@rail/signal/speed_limit/speed_horni_n",
         "@rail/signal/speed_limit/speed_n_s_pruhy",
@@ -19,6 +24,6 @@
         "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
-    "name": "Rychlostník",
+    "name": "Rychlostn\u00edk",
     "matchScore": 4
 }

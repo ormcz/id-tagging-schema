@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-train-protection",
     "geometry": [
         "point",
         "vertex"
@@ -17,6 +17,6 @@
     "terms": [
         "train protection code start"
     ],
-    "name": "Začátek úseku s přenosem kódu VZ dle hlavního návěstidla",
+    "name": "Za\u010d\u00e1tek \u00faseku s p\u0159enosem k\u00f3du VZ dle hlavn\u00edho n\u00e1v\u011bstidla",
     "matchScore": 4
 }

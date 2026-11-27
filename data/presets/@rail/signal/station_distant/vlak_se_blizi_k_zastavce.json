@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-station-distant-stripes",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "train approaching halt"
     ],
-    "name": "Vlak se blíží k zastávce",
+    "name": "Vlak se bl\u00ed\u017e\u00ed k zast\u00e1vce",
     "matchScore": 4
 }

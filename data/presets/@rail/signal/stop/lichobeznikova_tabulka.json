@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-stop-trapezoid",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
         "trapezoid sign",
         "stop board"
     ],
-    "name": "Lichoběžníková tabulka",
+    "name": "Lichob\u011b\u017en\u00edkov\u00e1 tabulka",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-whistle-post",
     "geometry": [
         "point",
         "vertex"
@@ -20,6 +20,6 @@
         "whistle",
         "sound horn"
     ],
-    "name": "Pískejte",
+    "name": "P\u00edskejte",
     "matchScore": 4
 }

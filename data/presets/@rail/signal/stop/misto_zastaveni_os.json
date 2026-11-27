@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-stop-marker-v",
     "geometry": [
         "point",
         "vertex"
@@ -20,6 +20,6 @@
     "terms": [
         "passenger stopping point"
     ],
-    "name": "Místo zastavení Os",
+    "name": "M\u00edsto zastaven\u00ed Os",
     "matchScore": 4
 }

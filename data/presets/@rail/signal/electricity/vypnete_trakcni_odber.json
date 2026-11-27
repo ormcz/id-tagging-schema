@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-power-off",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "power off traction draw"
     ],
-    "name": "Vypněte trakční odběr",
+    "name": "Vypn\u011bte trak\u010dn\u00ed odb\u011br",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-fouling-point",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
         "fouling point",
         "clearance point"
     ],
-    "name": "Hranice pro návrat vozidel ze širé trati",
+    "name": "Hranice pro n\u00e1vrat vozidel ze \u0161ir\u00e9 trati",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-helper-engine-start",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "helper engine start",
         "banking engine"
     ],
-    "name": "Začátek práce postrku",
+    "name": "Za\u010d\u00e1tek pr\u00e1ce postrku",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-catenary-lower",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "reduced catenary height start"
     ],
-    "name": "Začátek snížené výšky trolejového drátu",
+    "name": "Za\u010d\u00e1tek sn\u00ed\u017een\u00e9 v\u00fd\u0161ky trolejov\u00e9ho dr\u00e1tu",
     "matchScore": 4
 }

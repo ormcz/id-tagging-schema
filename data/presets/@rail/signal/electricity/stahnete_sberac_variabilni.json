@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-pantograph-down",
     "geometry": [
         "point",
         "vertex"
@@ -20,6 +20,6 @@
     "terms": [
         "lower pantograph variable sign"
     ],
-    "name": "Stáhněte sběrač (proměnné)",
+    "name": "St\u00e1hn\u011bte sb\u011bra\u010d (prom\u011bnn\u00e9)",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-fouling-point",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "insulated section boundary"
     ],
-    "name": "Hranice izolovaného úseku",
+    "name": "Hranice izolovan\u00e9ho \u00faseku",
     "matchScore": 4
 }

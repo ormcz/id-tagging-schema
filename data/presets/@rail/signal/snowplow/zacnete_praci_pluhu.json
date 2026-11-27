@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-snowplow-down",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "start snowplow"
     ],
-    "name": "Začněte práci pluhu",
+    "name": "Za\u010dn\u011bte pr\u00e1ci pluhu",
     "matchScore": 4
 }

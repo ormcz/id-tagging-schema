@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-charging-on",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "charging section start"
     ],
-    "name": "Začátek nabíjecího úseku",
+    "name": "Za\u010d\u00e1tek nab\u00edjec\u00edho \u00faseku",
     "matchScore": 4
 }

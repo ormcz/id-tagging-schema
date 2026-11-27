@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-stop-platform-end",
     "geometry": [
         "point",
         "vertex"
@@ -17,6 +17,6 @@
     "terms": [
         "end of platform"
     ],
-    "name": "Konec nástupiště",
+    "name": "Konec n\u00e1stupi\u0161t\u011b",
     "matchScore": 4
 }

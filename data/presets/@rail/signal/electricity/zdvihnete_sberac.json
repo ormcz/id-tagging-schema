@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-pantograph-up",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "raise pantograph"
     ],
-    "name": "Zdvihněte sběrač",
+    "name": "Zdvihn\u011bte sb\u011bra\u010d",
     "matchScore": 4
 }

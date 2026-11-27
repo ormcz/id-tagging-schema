@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-slope-up",
     "geometry": [
         "point",
         "vertex"
@@ -22,6 +22,6 @@
         "gradient",
         "ascending grade"
     ],
-    "name": "Stoupání tratě",
+    "name": "Stoup\u00e1n\u00ed trat\u011b",
     "matchScore": 4
 }

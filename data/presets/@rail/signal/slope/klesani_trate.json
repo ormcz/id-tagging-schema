@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-slope-down",
     "geometry": [
         "point",
         "vertex"
@@ -22,6 +22,6 @@
         "gradient",
         "descending grade"
     ],
-    "name": "Klesání tratě",
+    "name": "Kles\u00e1n\u00ed trat\u011b",
     "matchScore": 4
 }

@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-shunting-post",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
     "terms": [
         "shunting limit marker"
     ],
-    "name": "Označník",
+    "name": "Ozna\u010dn\u00edk",
     "matchScore": 4
 }

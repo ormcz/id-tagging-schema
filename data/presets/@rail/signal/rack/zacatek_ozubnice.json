@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-rack-start",
     "geometry": [
         "point",
         "vertex"
@@ -18,6 +18,6 @@
         "rack railway start",
         "cog railway"
     ],
-    "name": "Začátek ozubnice",
+    "name": "Za\u010d\u00e1tek ozubnice",
     "matchScore": 4
 }

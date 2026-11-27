@@ -1,5 +1,5 @@
 {
-    "icon": "temaki-railway_signals",
+    "icon": "iD-ormcz-signal-electricity-end-catenary",
     "geometry": [
         "point",
         "vertex"
@@ -19,6 +19,6 @@
     "terms": [
         "track left no catenary"
     ],
-    "name": "Kolej ve směru doleva bez trakčního vedení",
+    "name": "Kolej ve sm\u011bru doleva bez trak\u010dn\u00edho veden\u00ed",
     "matchScore": 4
 }
