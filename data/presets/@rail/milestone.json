@@ -1,0 +1,14 @@
+{
+    "icon": "temaki-milestone",
+    "geometry": [
+        "vertex"
+    ],
+    "moreFields": [
+        "{@rail/@position}"
+    ],
+    "tags": {
+        "railway": "milestone"
+    },
+    "name": "@Milestone",
+    "matchScore": 2
+}
