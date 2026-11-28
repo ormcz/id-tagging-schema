@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "power_off_advance",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "power off advance warning"
     ],
-    "name": "P\u0159ipravte se k vypnut\u00ed proudu",
+    "name": "Připravte se k vypnutí proudu",
     "matchScore": 4
 }

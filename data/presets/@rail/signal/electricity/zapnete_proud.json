@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "power_on",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "power on"
     ],
-    "name": "Zapn\u011bte proud",
+    "name": "Zapněte proud",
     "matchScore": 4
 }

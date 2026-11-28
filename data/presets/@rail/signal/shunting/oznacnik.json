@@ -9,15 +9,17 @@
         "railway:signal:shunting": "CZ-D1:oznacnik",
         "railway:signal:shunting:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/shunting/oznacnik_shape",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "shunting limit marker"
     ],
-    "name": "Ozna\u010dn\u00edk",
+    "name": "Označník",
     "matchScore": 4
 }

@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "pantograph_down_advance",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "pantograph down advance warning"
     ],
-    "name": "P\u0159ipravte se ke sta\u017een\u00ed sb\u011bra\u010de",
+    "name": "Připravte se ke stažení sběrače",
     "matchScore": 4
 }

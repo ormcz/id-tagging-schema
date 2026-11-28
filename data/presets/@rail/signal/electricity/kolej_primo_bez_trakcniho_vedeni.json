@@ -11,14 +11,16 @@
         "railway:signal:electricity:turn_direction": "through",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "track straight no catenary"
     ],
-    "name": "Kolej v p\u0159\u00edm\u00e9m sm\u011bru bez trak\u010dn\u00edho veden\u00ed",
+    "name": "Kolej v přímém směru bez trakčního vedení",
     "matchScore": 4
 }

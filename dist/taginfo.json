@@ -16535,6 +16535,10 @@
             "description": "🄵🅅 Substitute signal: no"
         },
         {
+            "key": "railway:signal:direction",
+            "description": "🄵 Direction Affected"
+        },
+        {
             "key": "railway:signal:distant:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16803,7 +16807,7 @@
         },
         {
             "key": "railway:signal:slope:incline",
-            "description": "🄵 Incline (‰)"
+            "description": "🄵 Incline"
         },
         {
             "key": "railway:signal:slope:length",
@@ -25122,10 +25126,6 @@
             "key": "pump",
             "value": "no",
             "description": "🄵🅅 Pump: None"
-        },
-        {
-            "key": "railway:signal:direction",
-            "description": "🄵 Direction Affected"
         },
         {
             "key": "railway:signal_box",

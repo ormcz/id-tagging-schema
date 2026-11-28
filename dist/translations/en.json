@@ -7049,7 +7049,7 @@
                     }
                 },
                 "@rail/signal/slope/incline": {
-                    "label": "Incline (‰)",
+                    "label": "Incline",
                     "placeholder": "e.g. -20, 2.5, 0"
                 },
                 "@rail/signal/slope/length": {

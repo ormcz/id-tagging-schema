@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "pantograph_up",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "raise pantograph"
     ],
-    "name": "Zdvihn\u011bte sb\u011bra\u010d",
+    "name": "Zdvihněte sběrač",
     "matchScore": 4
 }

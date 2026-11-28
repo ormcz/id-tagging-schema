@@ -9,15 +9,17 @@
         "railway:signal:shunting": "CZ-D1:posun_zakazan",
         "railway:signal:shunting:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "shunting prohibited",
         "no shunting"
     ],
-    "name": "N\u00e1v\u011bst posun zak\u00e1z\u00e1n",
+    "name": "Návěst posun zakázán",
     "matchScore": 4
 }

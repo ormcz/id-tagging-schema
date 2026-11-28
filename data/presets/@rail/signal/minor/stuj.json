@@ -9,15 +9,17 @@
         "railway:signal:minor": "CZ-D1:stuj",
         "railway:signal:minor:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "stop",
         "halt"
     ],
-    "name": "N\u00e1v\u011bst st\u016fj",
+    "name": "Návěst stůj",
     "matchScore": 4
 }

@@ -9,14 +9,16 @@
         "railway:signal:stop": "CZ-D1:konec_nastupiste",
         "railway:signal:stop:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "end of platform"
     ],
-    "name": "Konec n\u00e1stupi\u0161t\u011b",
+    "name": "Konec nástupiště",
     "matchScore": 4
 }

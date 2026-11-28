@@ -9,14 +9,16 @@
         "railway:signal:train_protection": "CZ-D1:kod_vz_podle_hlavniho_navestidla",
         "railway:signal:train_protection:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "train protection code start"
     ],
-    "name": "Za\u010d\u00e1tek \u00faseku s p\u0159enosem k\u00f3du VZ dle hlavn\u00edho n\u00e1v\u011bstidla",
+    "name": "Začátek úseku s přenosem kódu VZ dle hlavního návěstidla",
     "matchScore": 4
 }

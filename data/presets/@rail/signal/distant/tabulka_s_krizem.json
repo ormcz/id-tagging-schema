@@ -9,9 +9,11 @@
         "railway:signal:distant": "CZ-D1:tabulka_s_krizem",
         "railway:signal:distant:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [

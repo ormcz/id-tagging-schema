@@ -9,15 +9,17 @@
         "railway:signal:helper_engine": "CZ-D1:konec_prace_postrku",
         "railway:signal:helper_engine:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "helper engine end",
         "banking engine"
     ],
-    "name": "Konec pr\u00e1ce postrku",
+    "name": "Konec práce postrku",
     "matchScore": 4
 }

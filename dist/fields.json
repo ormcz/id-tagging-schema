@@ -169,9 +169,7 @@
     },
     "@rail/signal/direction": {
         "key": "railway:signal:direction",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "forward",
             "backward",
@@ -375,7 +373,7 @@
     },
     "@rail/signal/slope/incline": {
         "key": "railway:signal:slope:incline",
-        "type": "number"
+        "type": "incline"
     },
     "@rail/signal/slope/length": {
         "key": "railway:signal:slope:length",
@@ -411,7 +409,10 @@
     },
     "@rail/signal/speed_limit/speed_ns": {
         "key": "railway:signal:speed_limit:speed:ns",
-        "type": "combo",
+        "type": "roadspeed",
+        "minValue": 5,
+        "increment": 5,
+        "autoSuggestions": false,
         "customValues": true
     },
     "@rail/signal/speed_limit/speed_prechodnost_3": {
@@ -463,7 +464,10 @@
     },
     "@rail/signal/speed_limit_distant/speed_ns": {
         "key": "railway:signal:speed_limit_distant:speed:ns",
-        "type": "combo",
+        "type": "roadspeed",
+        "minValue": 10,
+        "increment": 10,
+        "autoSuggestions": false,
         "customValues": true
     },
     "@rail/signal/speed_limit_distant/speed_prechodnost_3": {

@@ -9,15 +9,17 @@
         "railway:signal:station": "CZ-D1:cislo_dopravny",
         "railway:signal:station:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/station/caption",
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/station/caption"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "station number"
     ],
-    "name": "\u010c\u00edslo dopravny",
+    "name": "Číslo dopravny",
     "matchScore": 4
 }

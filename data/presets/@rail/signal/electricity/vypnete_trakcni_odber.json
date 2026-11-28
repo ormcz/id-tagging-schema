@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "power_off",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "power off traction draw"
     ],
-    "name": "Vypn\u011bte trak\u010dn\u00ed odb\u011br",
+    "name": "Vypněte trakční odběr",
     "matchScore": 4
 }

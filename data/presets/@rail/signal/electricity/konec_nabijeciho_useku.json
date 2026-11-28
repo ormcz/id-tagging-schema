@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "charging_off",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "charging section end"
     ],
-    "name": "Konec nab\u00edjec\u00edho \u00faseku",
+    "name": "Konec nabíjecího úseku",
     "matchScore": 4
 }

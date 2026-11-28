@@ -9,14 +9,16 @@
         "railway:signal:whistle": "CZ-D1:konec_pracovniho_mista",
         "railway:signal:whistle:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "work site end"
     ],
-    "name": "Konec pracovn\u00edho m\u00edsta",
+    "name": "Konec pracovního místa",
     "matchScore": 4
 }

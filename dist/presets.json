@@ -532,9 +532,11 @@
             "railway:signal:distant": "CZ-D1:tabulka_s_krizem",
             "railway:signal:distant:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -551,9 +553,11 @@
             "railway:signal:electricity:type": "pantograph_down_shortly",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -571,9 +575,11 @@
             "railway:signal:electricity:turn_direction": "left",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -591,9 +597,11 @@
             "railway:signal:electricity:turn_direction": "right",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -611,9 +619,11 @@
             "railway:signal:electricity:turn_direction": "through",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -630,9 +640,11 @@
             "railway:signal:electricity:type": "charging_off",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -648,9 +660,11 @@
             "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -667,10 +681,12 @@
             "railway:signal:electricity:type": "charging_point",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/electricity/caption",
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/electricity/caption"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -687,9 +703,11 @@
             "railway:signal:electricity:type": "power_off_advance",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -706,9 +724,11 @@
             "railway:signal:electricity:type": "pantograph_down_advance",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -725,9 +745,11 @@
             "railway:signal:electricity:type": "regenerative_breaking_on",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -744,9 +766,11 @@
             "railway:signal:electricity:type": "pantograph_down",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -764,10 +788,12 @@
             "railway:signal:electricity:states": "on;off",
             "railway:signal:electricity:form": "light"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/electricity/for",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -784,9 +810,11 @@
             "railway:signal:electricity:type": "end_of_catenary",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -803,10 +831,12 @@
             "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/electricity/frequency",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -823,9 +853,11 @@
             "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -842,9 +874,11 @@
             "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -863,9 +897,11 @@
             "railway:signal:electricity:frequency": "50",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -884,9 +920,11 @@
             "railway:signal:electricity:frequency": "16.7",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -903,9 +941,11 @@
             "railway:signal:electricity:type": "charging_on",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -921,10 +961,12 @@
             "railway:signal:electricity": "CZ-D1:zacatek_snizene_vysky_trolejoveho_dratu",
             "railway:signal:electricity:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/electricity/catenary_height",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -943,9 +985,11 @@
             "railway:signal:electricity:frequency": "0",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -962,9 +1006,11 @@
             "railway:signal:electricity:type": "regenerative_breaking_off",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -981,9 +1027,11 @@
             "railway:signal:electricity:type": "power_on",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1000,9 +1048,11 @@
             "railway:signal:electricity:type": "pantograph_up",
             "railway:signal:electricity:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1018,10 +1068,12 @@
             "railway:signal:fouling_point": "CZ-D1:hranice_izolovaneho_useku",
             "railway:signal:fouling_point:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/fouling_point/shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1037,10 +1089,12 @@
             "railway:signal:fouling_point": "CZ-D1:hranice_pro_navrat_ze_sire_trati",
             "railway:signal:fouling_point:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/fouling_point/duration",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1056,9 +1110,11 @@
             "railway:signal:helper_engine": "CZ-D1:konec_prace_postrku",
             "railway:signal:helper_engine:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1074,9 +1130,11 @@
             "railway:signal:helper_engine": "CZ-D1:zacatek_prace_postrku",
             "railway:signal:helper_engine:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1092,9 +1150,11 @@
             "railway:signal:minor": "CZ-D1:stuj",
             "railway:signal:minor:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1110,9 +1170,11 @@
             "railway:signal:minor_distant": "CZ-D1:vystraha",
             "railway:signal:minor_distant:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1128,9 +1190,11 @@
             "railway:signal:rack": "CZ-D1:konec_ozubnice",
             "railway:signal:rack:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1146,9 +1210,11 @@
             "railway:signal:rack": "CZ-D1:zacatek_ozubnice",
             "railway:signal:rack:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1164,10 +1230,12 @@
             "railway:signal:shunting": "CZ-D1:hranice_obvodu_nakladiste_nebo_vlecky",
             "railway:signal:shunting:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/shunting/hranice_shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1183,10 +1251,12 @@
             "railway:signal:shunting": "CZ-D1:oznacnik",
             "railway:signal:shunting:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/shunting/oznacnik_shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1202,9 +1272,11 @@
             "railway:signal:shunting": "CZ-D1:posun_zakazan",
             "railway:signal:shunting:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1221,12 +1293,12 @@
             "railway:signal:slope:form": "sign"
         },
         "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
             "@rail/signal/slope/length",
             "@rail/signal/slope/incline"
         ],
         "moreFields": [
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1243,12 +1315,12 @@
             "railway:signal:slope:form": "sign"
         },
         "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
             "@rail/signal/slope/length",
             "@rail/signal/slope/incline"
         ],
         "moreFields": [
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1265,12 +1337,12 @@
             "railway:signal:slope:form": "sign"
         },
         "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
             "@rail/signal/slope/length",
             "@rail/signal/slope/incline"
         ],
         "moreFields": [
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1287,9 +1359,11 @@
             "railway:signal:snowplow:type": "down",
             "railway:signal:snowplow:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1306,9 +1380,11 @@
             "railway:signal:snowplow:type": "up",
             "railway:signal:snowplow:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1325,6 +1401,8 @@
             "railway:signal:speed_limit:form": "sign"
         },
         "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
             "@rail/signal/speed_limit/speed"
         ],
         "moreFields": [
@@ -1335,8 +1413,6 @@
             "@rail/signal/speed_limit/speed_ns",
             "@rail/signal/speed_limit/immediate",
             "@rail/signal/speed_limit/turn_direction",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1353,17 +1429,17 @@
             "railway:signal:speed_limit_distant:form": "sign"
         },
         "fields": [
-            "@rail/signal/speed_limit_distant/speed"
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/speed_limit_distant/speed",
+            "@rail/signal/speed_limit_distant/shortened"
         ],
         "moreFields": [
             "@rail/signal/speed_limit_distant/speed_horni_n",
             "@rail/signal/speed_limit_distant/speed_r",
             "@rail/signal/speed_limit_distant/speed_prechodnost_3",
             "@rail/signal/speed_limit_distant/speed_ns",
-            "@rail/signal/speed_limit_distant/shortened",
             "@rail/signal/speed_limit_distant/turn_direction",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1379,10 +1455,12 @@
             "railway:signal:station": "CZ-D1:cislo_dopravny",
             "railway:signal:station:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/station/caption",
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/station/caption"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1398,10 +1476,12 @@
             "railway:signal:station_distant": "CZ-D1:vlak_se_blizi_k_zastavce",
             "railway:signal:station_distant:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/station_distant/shortened",
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/station_distant/shortened"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1417,9 +1497,11 @@
             "railway:signal:stop": "CZ-D1:konec_nastupiste",
             "railway:signal:stop:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1435,10 +1517,12 @@
             "railway:signal:stop": "CZ-D1:lichobeznikova_tabulka",
             "railway:signal:stop:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/stop/caption",
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/stop/caption"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1454,10 +1538,12 @@
             "railway:signal:stop": "CZ-D1:misto_zastaveni",
             "railway:signal:stop:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/stop/shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1475,10 +1561,12 @@
             "railway:signal:stop:shape": "rectangle_vertical",
             "railway:signal:stop:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/stop/shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1494,9 +1582,11 @@
             "railway:signal:train_protection": "CZ-D1:bez_prenosu_kodu_vz",
             "railway:signal:train_protection:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1512,9 +1602,11 @@
             "railway:signal:train_protection": "CZ-D1:kod_vz_podle_hlavniho_navestidla",
             "railway:signal:train_protection:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1530,9 +1622,11 @@
             "railway:signal:train_protection": "CZ-D1:kod_vz_podle_samostatne_predvesti",
             "railway:signal:train_protection:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1548,9 +1642,11 @@
             "railway:signal:train_protection": "CZ-D1:prepnete_vz_na_kmitocet_50_hz",
             "railway:signal:train_protection:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1566,9 +1662,11 @@
             "railway:signal:train_protection": "CZ-D1:prepnete_vz_na_kmitocet_75_hz",
             "railway:signal:train_protection:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1584,10 +1682,12 @@
             "railway:signal:wheel_scrubber": "CZ-D1:vypnete_cistici_zarizeni",
             "railway:signal:wheel_scrubber:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/wheel_scrubber/shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1603,10 +1703,12 @@
             "railway:signal:wheel_scrubber": "CZ-D1:zapnete_cistici_zarizeni",
             "railway:signal:wheel_scrubber:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/wheel_scrubber/shape",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1622,9 +1724,11 @@
             "railway:signal:whistle": "CZ-D1:konec_pracovniho_mista",
             "railway:signal:whistle:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1640,11 +1744,13 @@
             "railway:signal:whistle": "CZ-D1:piskejte",
             "railway:signal:whistle:form": "sign"
         },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
         "moreFields": [
             "@rail/signal/whistle/shape",
             "@rail/signal/whistle/crossing_position",
-            "@rail/signal/position",
-            "@rail/signal/direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1660,9 +1766,11 @@
             "railway:signal:whistle": "CZ-D1:zacatek_pracovniho_mista",
             "railway:signal:whistle:form": "sign"
         },
-        "moreFields": [
-            "@rail/signal/position",
+        "fields": [
             "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4

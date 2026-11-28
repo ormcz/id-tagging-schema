@@ -9,15 +9,17 @@
         "railway:signal:station_distant": "CZ-D1:vlak_se_blizi_k_zastavce",
         "railway:signal:station_distant:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/station_distant/shortened",
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/station_distant/shortened"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "train approaching halt"
     ],
-    "name": "Vlak se bl\u00ed\u017e\u00ed k zast\u00e1vce",
+    "name": "Vlak se blíží k zastávce",
     "matchScore": 4
 }

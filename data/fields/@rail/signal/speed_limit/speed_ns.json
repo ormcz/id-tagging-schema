@@ -1,7 +1,10 @@
 {
     "key": "railway:signal:speed_limit:speed:ns",
-    "type": "combo",
+    "type": "roadspeed",
+    "minValue": 5,
+    "increment": 5,
     "label": "Speed (NS)",
     "placeholder": "e.g. 120, or \"end\"",
+    "autoSuggestions": false,
     "customValues": true
 }

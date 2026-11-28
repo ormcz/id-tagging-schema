@@ -10,14 +10,16 @@
         "railway:signal:snowplow:type": "up",
         "railway:signal:snowplow:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "stop snowplow"
     ],
-    "name": "Zastavte pr\u00e1ci pluhu",
+    "name": "Zastavte práci pluhu",
     "matchScore": 4
 }

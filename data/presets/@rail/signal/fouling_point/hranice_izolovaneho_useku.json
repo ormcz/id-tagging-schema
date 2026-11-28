@@ -9,15 +9,17 @@
         "railway:signal:fouling_point": "CZ-D1:hranice_izolovaneho_useku",
         "railway:signal:fouling_point:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/fouling_point/shape",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "insulated section boundary"
     ],
-    "name": "Hranice izolovan\u00e9ho \u00faseku",
+    "name": "Hranice izolovaného úseku",
     "matchScore": 4
 }

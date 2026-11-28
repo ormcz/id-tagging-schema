@@ -9,15 +9,17 @@
         "railway:signal:electricity": "CZ-D1:zacatek_snizene_vysky_trolejoveho_dratu",
         "railway:signal:electricity:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/electricity/catenary_height",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "reduced catenary height start"
     ],
-    "name": "Za\u010d\u00e1tek sn\u00ed\u017een\u00e9 v\u00fd\u0161ky trolejov\u00e9ho dr\u00e1tu",
+    "name": "Začátek snížené výšky trolejového drátu",
     "matchScore": 4
 }

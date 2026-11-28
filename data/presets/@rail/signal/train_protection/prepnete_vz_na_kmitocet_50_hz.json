@@ -9,15 +9,17 @@
         "railway:signal:train_protection": "CZ-D1:prepnete_vz_na_kmitocet_50_hz",
         "railway:signal:train_protection:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "train protection",
         "switch frequency"
     ],
-    "name": "P\u0159epn\u011bte VZ na kmito\u010det 50 Hz",
+    "name": "Přepněte VZ na kmitočet 50 Hz",
     "matchScore": 4
 }

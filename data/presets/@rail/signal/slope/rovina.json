@@ -10,12 +10,12 @@
         "railway:signal:slope:form": "sign"
     },
     "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position",
         "@rail/signal/slope/length",
         "@rail/signal/slope/incline"
     ],
     "moreFields": [
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

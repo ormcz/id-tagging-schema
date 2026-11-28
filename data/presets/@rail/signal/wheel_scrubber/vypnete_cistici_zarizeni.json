@@ -9,16 +9,18 @@
         "railway:signal:wheel_scrubber": "CZ-D1:vypnete_cistici_zarizeni",
         "railway:signal:wheel_scrubber:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/wheel_scrubber/shape",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "wheel scrubber off",
         "flange lubricator off"
     ],
-    "name": "Vypn\u011bte \u010dist\u00edc\u00ed za\u0159\u00edzen\u00ed",
+    "name": "Vypněte čistící zařízení",
     "matchScore": 4
 }

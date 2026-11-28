@@ -9,16 +9,18 @@
         "railway:signal:stop": "CZ-D1:lichobeznikova_tabulka",
         "railway:signal:stop:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/stop/caption",
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/stop/caption"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "trapezoid sign",
         "stop board"
     ],
-    "name": "Lichob\u011b\u017en\u00edkov\u00e1 tabulka",
+    "name": "Lichoběžníková tabulka",
     "matchScore": 4
 }

@@ -12,14 +12,16 @@
         "railway:signal:electricity:frequency": "16.7",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "AC traction system start"
     ],
-    "name": "Za\u010d\u00e1tek jednof\u00e1zov\u00e9 trak\u010dn\u00ed soustavy (15 kV)",
+    "name": "Začátek jednofázové trakční soustavy (15 kV)",
     "matchScore": 4
 }

@@ -9,15 +9,17 @@
         "railway:signal:minor_distant": "CZ-D1:vystraha",
         "railway:signal:minor_distant:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "warning",
         "caution"
     ],
-    "name": "N\u00e1v\u011bst v\u00fdstraha",
+    "name": "Návěst výstraha",
     "matchScore": 4
 }

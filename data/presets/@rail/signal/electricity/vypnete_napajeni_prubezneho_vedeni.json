@@ -10,15 +10,17 @@
         "railway:signal:electricity:type": "power_off",
         "railway:signal:electricity:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/electricity/frequency",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "power off through line"
     ],
-    "name": "Vypn\u011bte nap\u00e1jen\u00ed pr\u016fb\u011b\u017en\u00e9ho veden\u00ed",
+    "name": "Vypněte napájení průběžného vedení",
     "matchScore": 4
 }

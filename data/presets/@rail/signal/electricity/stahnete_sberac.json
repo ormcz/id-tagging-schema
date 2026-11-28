@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "pantograph_down",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "lower pantograph"
     ],
-    "name": "St\u00e1hn\u011bte sb\u011bra\u010d",
+    "name": "Stáhněte sběrač",
     "matchScore": 4
 }

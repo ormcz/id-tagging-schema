@@ -9,17 +9,19 @@
         "railway:signal:whistle": "CZ-D1:piskejte",
         "railway:signal:whistle:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/whistle/shape",
         "@rail/signal/whistle/crossing_position",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "whistle",
         "sound horn"
     ],
-    "name": "P\u00edskejte",
+    "name": "Pískejte",
     "matchScore": 4
 }

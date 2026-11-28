@@ -10,15 +10,17 @@
         "railway:signal:electricity:type": "pantograph_down_shortly",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "section divider",
         "neutral section"
     ],
-    "name": "D\u011bli\u010dn\u00edk (\u00fasekov\u00fd d\u011bli\u010d)",
+    "name": "Děličník (úsekový dělič)",
     "matchScore": 4
 }

@@ -9,16 +9,18 @@
         "railway:signal:shunting": "CZ-D1:hranice_obvodu_nakladiste_nebo_vlecky",
         "railway:signal:shunting:form": "sign"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/shunting/hranice_shape",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "siding boundary",
         "loading area boundary"
     ],
-    "name": "Hranice obvodu n\u00e1kladi\u0161t\u011b nebo vle\u010dky",
+    "name": "Hranice obvodu nákladiště nebo vlečky",
     "matchScore": 4
 }

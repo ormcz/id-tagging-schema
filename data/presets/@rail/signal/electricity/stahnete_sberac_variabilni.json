@@ -11,15 +11,17 @@
         "railway:signal:electricity:states": "on;off",
         "railway:signal:electricity:form": "light"
     },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
     "moreFields": [
         "@rail/signal/electricity/for",
-        "@rail/signal/position",
-        "@rail/signal/direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "lower pantograph variable sign"
     ],
-    "name": "St\u00e1hn\u011bte sb\u011bra\u010d (prom\u011bnn\u00e9)",
+    "name": "Stáhněte sběrač (proměnné)",
     "matchScore": 4
 }

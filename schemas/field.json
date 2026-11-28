@@ -72,6 +72,7 @@
                 "directionalCombo",
                 "email",
                 "identifier",
+                "incline",
                 "integer",
                 "lanes",
                 "localized",

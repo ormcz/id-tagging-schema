@@ -10,14 +10,16 @@
         "railway:signal:electricity:type": "end_of_catenary",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "all tracks no catenary"
     ],
-    "name": "V\u0161echny koleje bez trak\u010dn\u00edho veden\u00ed",
+    "name": "Všechny koleje bez trakčního vedení",
     "matchScore": 4
 }

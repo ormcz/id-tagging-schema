@@ -9,14 +9,16 @@
         "railway:signal:train_protection": "CZ-D1:kod_vz_podle_samostatne_predvesti",
         "railway:signal:train_protection:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "train protection code start"
     ],
-    "name": "Za\u010d\u00e1tek \u00faseku s p\u0159enosem k\u00f3du VZ dle samostatn\u00e9 p\u0159edv\u011bsti",
+    "name": "Začátek úseku s přenosem kódu VZ dle samostatné předvěsti",
     "matchScore": 4
 }

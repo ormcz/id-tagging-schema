@@ -9,14 +9,16 @@
         "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "reduced catenary height end"
     ],
-    "name": "Konec sn\u00ed\u017een\u00e9 v\u00fd\u0161ky trolejov\u00e9ho dr\u00e1tu",
+    "name": "Konec snížené výšky trolejového drátu",
     "matchScore": 4
 }

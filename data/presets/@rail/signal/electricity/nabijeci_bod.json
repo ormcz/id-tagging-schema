@@ -10,15 +10,17 @@
         "railway:signal:electricity:type": "charging_point",
         "railway:signal:electricity:form": "sign"
     },
-    "moreFields": [
-        "@rail/signal/electricity/caption",
-        "@rail/signal/position",
+    "fields": [
         "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/electricity/caption"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "terms": [
         "charging point"
     ],
-    "name": "Nab\u00edjec\u00ed bod",
+    "name": "Nabíjecí bod",
     "matchScore": 4
 }
