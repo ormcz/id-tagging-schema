@@ -1,10 +1,8 @@
 {
     "key": "railway:signal:speed_limit_distant:speed:ns",
-    "type": "roadspeed",
+    "type": "speedEnd",
     "minValue": 10,
     "increment": 10,
     "label": "Speed (NS)",
-    "placeholder": "e.g. 120, or \"end\"",
-    "autoSuggestions": false,
-    "customValues": true
+    "placeholder": "e.g. 120, or \"end\""
 }

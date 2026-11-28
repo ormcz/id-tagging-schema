@@ -409,11 +409,9 @@
     },
     "@rail/signal/speed_limit/speed_ns": {
         "key": "railway:signal:speed_limit:speed:ns",
-        "type": "roadspeed",
+        "type": "speedEnd",
         "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "increment": 5
     },
     "@rail/signal/speed_limit/speed_prechodnost_3": {
         "key": "railway:signal:speed_limit:speed:prechodnost_3",
@@ -464,11 +462,9 @@
     },
     "@rail/signal/speed_limit_distant/speed_ns": {
         "key": "railway:signal:speed_limit_distant:speed:ns",
-        "type": "roadspeed",
+        "type": "speedEnd",
         "minValue": 10,
-        "increment": 10,
-        "autoSuggestions": false,
-        "customValues": true
+        "increment": 10
     },
     "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
         "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
