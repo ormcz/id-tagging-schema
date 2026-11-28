@@ -1,0 +1,19 @@
+{
+    "icon": "iD-ormcz-vacancy-insulated-joint",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "vacancy_detection",
+        "railway:vacancy_detection": "insulated_rail_joint"
+    },
+    "terms": [
+        "insulated rail joint",
+        "izolovaný styk",
+        "izolovaný spoj",
+        "track circuit",
+        "train clear detector"
+    ],
+    "name": "Insulated Rail Joint"
+}

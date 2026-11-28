@@ -7257,6 +7257,35 @@
                         "trap_point": "Trap point",
                         "catch_point": "Catch point"
                     }
+                },
+                "@ormcz/position": {
+                    "label": "Milestone Position",
+                    "placeholder": "Distance to one decimal (123.4)"
+                },
+                "@ormcz/position_exact": {
+                    "label": "Exact Milestone Position",
+                    "placeholder": "Distance to three decimals (123.456)"
+                },
+                "@ormcz/signal/catenary_mast": {
+                    "label": "Attached to a catenary mast"
+                },
+                "@ormcz/signal/direction": {
+                    "label": "Direction Affected",
+                    "options": {
+                        "forward": "Forward",
+                        "backward": "Backward",
+                        "both": "Both / All"
+                    }
+                },
+                "@ormcz/signal/position": {
+                    "label": "Position (in respect to the osm way)",
+                    "options": {
+                        "right": "Right",
+                        "left": "Left",
+                        "bridge": "Bridge / Gantry",
+                        "overhead": "Attached to catenary",
+                        "in_track": "In the track"
+                    }
                 }
             },
             "presets": {
@@ -22887,6 +22916,9 @@
                 "@rail/derail": {
                     "name": "@Derailer"
                 },
+                "@rail/milestone": {
+                    "name": "@Milestone"
+                },
                 "@rail/owner_change": {
                     "name": "@Owner Change"
                 },
@@ -22914,6 +22946,23 @@
                         "public transport shelter",
                         "tram stop shelter",
                         "waiting"
+                    ]
+                },
+                "@rail/vacancy_detection/axle_counter": {
+                    "name": "Axle Counter",
+                    "terms": [
+                        "počítač náprav",
+                        "počítadlo náprav",
+                        "train clear detector"
+                    ]
+                },
+                "@rail/vacancy_detection/insulated_rail_joint": {
+                    "name": "Insulated Rail Joint",
+                    "terms": [
+                        "izolovaný styk",
+                        "izolovaný spoj",
+                        "track circuit",
+                        "train clear detector"
                     ]
                 },
                 "@rail/signal/whistle/konec_pracovniho_mista": {

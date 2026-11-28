@@ -16296,6 +16296,64 @@
             "description": "🄿 Weir"
         },
         {
+            "key": "railway:position",
+            "description": "🄵 Milestone Position"
+        },
+        {
+            "key": "railway:position:exact",
+            "description": "🄵 Exact Milestone Position, 🄵 Milestone Position (Exact)"
+        },
+        {
+            "key": "railway:signal:catenary_mast",
+            "value": "yes",
+            "description": "🄵🅅 Attached to a catenary mast: yes"
+        },
+        {
+            "key": "railway:signal:catenary_mast",
+            "value": "no",
+            "description": "🄵🅅 Attached to a catenary mast: no"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "forward",
+            "description": "🄵🅅 Direction Affected: Forward"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "backward",
+            "description": "🄵🅅 Direction Affected: Backward"
+        },
+        {
+            "key": "railway:signal:direction",
+            "value": "both",
+            "description": "🄵🅅 Direction Affected: Both / All"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "right",
+            "description": "🄵🅅 Position (in respect to the osm way): Right, 🄵🅅 Placement: Right"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "left",
+            "description": "🄵🅅 Position (in respect to the osm way): Left, 🄵🅅 Placement: Left"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "bridge",
+            "description": "🄵🅅 Position (in respect to the osm way): Bridge / Gantry, 🄵🅅 Placement: Overhead (attached to a gantry)"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "overhead",
+            "description": "🄵🅅 Position (in respect to the osm way): Attached to catenary, 🄵🅅 Placement: Overhead (attached to the catenary wire)"
+        },
+        {
+            "key": "railway:signal:position",
+            "value": "in_track",
+            "description": "🄵🅅 Position (in respect to the osm way): In the track, 🄵🅅 Placement: In the track"
+        },
+        {
             "key": "railway:derail:direction",
             "value": "forward",
             "description": "🄵🅅 Direction Affected: Forward"
@@ -16334,10 +16392,6 @@
             "key": "railway:derail",
             "value": "catch_point",
             "description": "🄵🅅 Derailer Type: Catch point"
-        },
-        {
-            "key": "railway:position:exact",
-            "description": "🄵 Exact Milestone Position, 🄵 Milestone Position (Exact)"
         },
         {
             "key": "railway:local_operated",
@@ -16410,10 +16464,6 @@
             "description": "🄵🅅 Direction: Both / All"
         },
         {
-            "key": "railway:position",
-            "description": "🄵 Milestone Position"
-        },
-        {
             "key": "railway:ref",
             "description": "🄵 Operator reference, 🄵 Reference Code"
         },
@@ -16424,16 +16474,6 @@
         {
             "key": "ref",
             "description": "🄵 Reference number, 🄵 Reference Code, 🄵 Gate Number, 🄵 Bridge Number, 🄵 Hole Number, 🄵 Junction Number, 🄵 Platform Number, 🄵 Line Number, 🄵 Road Number, 🄵 Room Number, 🄵 Route Number, 🄵 Runway Number, 🄵 Section Number, 🄵 Stop Number, 🄵 Taxiway Name"
-        },
-        {
-            "key": "railway:signal:catenary_mast",
-            "value": "yes",
-            "description": "🄵🅅 Attached to a catenary mast: yes"
-        },
-        {
-            "key": "railway:signal:catenary_mast",
-            "value": "no",
-            "description": "🄵🅅 Attached to a catenary mast: no"
         },
         {
             "key": "railway:signal:combined:form",
@@ -16493,21 +16533,6 @@
             "key": "railway:signal:combined:substitute_signal",
             "value": "no",
             "description": "🄵🅅 Substitute signal: no"
-        },
-        {
-            "key": "railway:signal:direction",
-            "value": "forward",
-            "description": "🄵🅅 Direction Affected: Forward"
-        },
-        {
-            "key": "railway:signal:direction",
-            "value": "backward",
-            "description": "🄵🅅 Direction Affected: Backward"
-        },
-        {
-            "key": "railway:signal:direction",
-            "value": "both",
-            "description": "🄵🅅 Direction Affected: Both / All"
         },
         {
             "key": "railway:signal:distant:form",
@@ -16726,31 +16751,6 @@
             "key": "railway:signal:main:substitute_signal",
             "value": "no",
             "description": "🄵🅅 Substitute signal: no"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "right",
-            "description": "🄵🅅 Position (in respect to the osm way): Right, 🄵🅅 Placement: Right"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "left",
-            "description": "🄵🅅 Position (in respect to the osm way): Left, 🄵🅅 Placement: Left"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "bridge",
-            "description": "🄵🅅 Position (in respect to the osm way): Bridge / Gantry, 🄵🅅 Placement: Overhead (attached to a gantry)"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "overhead",
-            "description": "🄵🅅 Position (in respect to the osm way): Attached to catenary, 🄵🅅 Placement: Overhead (attached to the catenary wire)"
-        },
-        {
-            "key": "railway:signal:position",
-            "value": "in_track",
-            "description": "🄵🅅 Position (in respect to the osm way): In the track, 🄵🅅 Placement: In the track"
         },
         {
             "key": "railway:signal:shunting:form",

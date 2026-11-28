@@ -1,4 +1,40 @@
 {
+    "@ormcz/position": {
+        "key": "railway:position",
+        "type": "text"
+    },
+    "@ormcz/position_exact": {
+        "key": "railway:position:exact",
+        "type": "text"
+    },
+    "@ormcz/signal/catenary_mast": {
+        "key": "railway:signal:catenary_mast",
+        "type": "check"
+    },
+    "@ormcz/signal/direction": {
+        "key": "railway:signal:direction",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "forward",
+            "backward",
+            "both"
+        ]
+    },
+    "@ormcz/signal/position": {
+        "key": "railway:signal:position",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "right",
+            "left",
+            "bridge",
+            "overhead",
+            "in_track"
+        ]
+    },
     "@rail/derail/direction": {
         "key": "railway:derail:direction",
         "type": "combo",

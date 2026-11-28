@@ -1,0 +1,18 @@
+{
+    "icon": "iD-ormcz-vacancy-axle-counter",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "vacancy_detection",
+        "railway:vacancy_detection": "axle_counter"
+    },
+    "terms": [
+        "axle counter",
+        "počítač náprav",
+        "počítadlo náprav",
+        "train clear detector"
+    ],
+    "name": "Axle Counter"
+}

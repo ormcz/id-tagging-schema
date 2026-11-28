@@ -97,6 +97,20 @@
         },
         "matchScore": 2
     },
+    "@rail/milestone": {
+        "icon": "temaki-milestone",
+        "geometry": [
+            "vertex"
+        ],
+        "moreFields": [
+            "@rail/position",
+            "@rail/exact_position"
+        ],
+        "tags": {
+            "railway": "milestone"
+        },
+        "matchScore": 2
+    },
     "@rail/owner_change": {
         "icon": "temaki-milestone",
         "geometry": [
@@ -1717,6 +1731,28 @@
             "value": "public_transport"
         },
         "matchScore": 2.1
+    },
+    "@rail/vacancy_detection/axle_counter": {
+        "icon": "iD-ormcz-vacancy-axle-counter",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "vacancy_detection",
+            "railway:vacancy_detection": "axle_counter"
+        }
+    },
+    "@rail/vacancy_detection/insulated_rail_joint": {
+        "icon": "iD-ormcz-vacancy-insulated-joint",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "vacancy_detection",
+            "railway:vacancy_detection": "insulated_rail_joint"
+        }
     },
     "@templates/contact": {
         "moreFields": [
