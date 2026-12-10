@@ -12,16 +12,16 @@
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/speed_limit/speed"
-    ],
-    "moreFields": [
+        "@rail/signal/speed_limit/speed",
         "@rail/signal/speed_limit/speed_horni_n",
         "@rail/signal/speed_limit/speed_n_s_pruhy",
         "@rail/signal/speed_limit/speed_r",
         "@rail/signal/speed_limit/speed_prechodnost_3",
         "@rail/signal/speed_limit/speed_ns",
         "@rail/signal/speed_limit/immediate",
-        "@rail/signal/speed_limit/turn_direction",
+        "@rail/signal/speed_limit/turn_direction"
+    ],
+    "moreFields": [
         "@rail/signal/catenary_mast"
     ],
     "name": "Rychlostník",

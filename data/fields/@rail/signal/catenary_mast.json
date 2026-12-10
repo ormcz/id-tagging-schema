@@ -1,5 +1,11 @@
 {
     "key": "railway:signal:catenary_mast",
-    "type": "check",
-    "label": "Attached to a catenary mast"
+    "type": "defaultCheck",
+    "label": "Attached to a catenary mast",
+    "strings": {
+        "options": {
+            "undefined": "No",
+            "yes": "Yes"
+        }
+    }
 }

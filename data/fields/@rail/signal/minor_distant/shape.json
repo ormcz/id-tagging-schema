@@ -1,6 +1,6 @@
 {
     "key": "railway:signal:minor_distant:shape",
-    "type": "combo",
+    "type": "radio",
     "label": "Shape",
     "strings": {
         "options": {
@@ -8,7 +8,5 @@
             "triangle": "Triangle"
         }
     },
-    "default": "triangle",
-    "autoSuggestions": false,
-    "customValues": false
+    "default": "triangle"
 }

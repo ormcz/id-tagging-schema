@@ -16306,7 +16306,7 @@
         {
             "key": "railway:signal:catenary_mast",
             "value": "yes",
-            "description": "🄵🅅 Attached to a catenary mast: yes"
+            "description": "🄵🅅 Attached to a catenary mast: yes, 🄵🅅 Attached to a catenary mast: Yes"
         },
         {
             "key": "railway:signal:catenary_mast",
@@ -16582,111 +16582,9 @@
             "description": "🄵 Label"
         },
         {
-            "key": "railway:signal:electricity:catenary_height",
-            "description": "🄵 Catenary Height (m)"
-        },
-        {
-            "key": "railway:signal:electricity:for",
-            "value": "shunting",
-            "description": "🄵🅅 Restricted To: Shunting Only"
-        },
-        {
-            "key": "railway:signal:electricity:frequency",
-            "description": "🄵 Frequency (Hz)"
-        },
-        {
             "key": "railway:signal:electricity:shortened",
             "value": "yes",
             "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
-        },
-        {
-            "key": "railway:signal:electricity:turn_direction",
-            "value": "left",
-            "description": "🄵🅅 Turn Direction: Left"
-        },
-        {
-            "key": "railway:signal:electricity:turn_direction",
-            "value": "right",
-            "description": "🄵🅅 Turn Direction: Right"
-        },
-        {
-            "key": "railway:signal:electricity:turn_direction",
-            "value": "through",
-            "description": "🄵🅅 Turn Direction: Through"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "power_off_advance",
-            "description": "🄵🅅 Electricity Signal Type: Prepare to Power Off"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "power_off",
-            "description": "🄵🅅 Electricity Signal Type: Power Off"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "power_on",
-            "description": "🄵🅅 Electricity Signal Type: Power On"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "pantograph_down_advance",
-            "description": "🄵🅅 Electricity Signal Type: Prepare to Lower Pantograph"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "pantograph_down",
-            "description": "🄵🅅 Electricity Signal Type: Lower Pantograph"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "pantograph_up",
-            "description": "🄵🅅 Electricity Signal Type: Raise Pantograph"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "pantograph_down_shortly",
-            "description": "🄵🅅 Electricity Signal Type: Lower Pantograph Briefly"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "regenerative_breaking_off",
-            "description": "🄵🅅 Electricity Signal Type: Regenerative Braking Off"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "regenerative_breaking_on",
-            "description": "🄵🅅 Electricity Signal Type: Regenerative Braking On"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "system_change",
-            "description": "🄵🅅 Electricity Signal Type: Traction System Change"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "charging_on",
-            "description": "🄵🅅 Electricity Signal Type: Charging Section Start"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "charging_off",
-            "description": "🄵🅅 Electricity Signal Type: Charging Section End"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "charging_point",
-            "description": "🄵🅅 Electricity Signal Type: Charging Point"
-        },
-        {
-            "key": "railway:signal:electricity:type",
-            "value": "end_of_catenary",
-            "description": "🄵🅅 Electricity Signal Type: End of Catenary"
-        },
-        {
-            "key": "railway:signal:electricity:voltage",
-            "description": "🄵 Voltage (V)"
         },
         {
             "key": "railway:signal:fouling_point:duration",
@@ -16694,23 +16592,11 @@
         },
         {
             "key": "railway:signal:fouling_point:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:fouling_point:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:helper_engine:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:helper_engine:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:main:form",
@@ -16773,23 +16659,11 @@
         },
         {
             "key": "railway:signal:minor:shape",
-            "value": "circle",
-            "description": "🄵🅅 Shape: Circle"
-        },
-        {
-            "key": "railway:signal:minor:shape",
-            "value": "rectangle",
-            "description": "🄵🅅 Shape: Rectangle"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:minor_distant:shape",
-            "value": "circle",
-            "description": "🄵🅅 Shape: Circle"
-        },
-        {
-            "key": "railway:signal:minor_distant:shape",
-            "value": "triangle",
-            "description": "🄵🅅 Shape: Triangle"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:position",
@@ -16797,13 +16671,7 @@
         },
         {
             "key": "railway:signal:rack:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:rack:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:shunting:form",
@@ -16836,23 +16704,7 @@
         },
         {
             "key": "railway:signal:shunting:shape",
-            "value": "rectangle_horizontal",
-            "description": "🄵🅅 Shape: Horizontal"
-        },
-        {
-            "key": "railway:signal:shunting:shape",
-            "value": "rectangle_vertical",
-            "description": "🄵🅅 Shape: Vertical"
-        },
-        {
-            "key": "railway:signal:shunting:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:shunting:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:slope:incline",
@@ -16864,23 +16716,12 @@
         },
         {
             "key": "railway:signal:snowplow:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:snowplow:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:speed_limit:immediate",
             "value": "yes",
-            "description": "🄵🅅 Applies Immediately (Locomotive Plate): yes"
-        },
-        {
-            "key": "railway:signal:speed_limit:immediate",
-            "value": "no",
-            "description": "🄵🅅 Applies Immediately (Locomotive Plate): no"
+            "description": "🄵🅅 Applies Immediately (Locomotive Plate): yes, 🄵🅅 Applies Immediately (Locomotive Plate): Yes"
         },
         {
             "key": "railway:signal:speed_limit:speed",
@@ -16967,13 +16808,7 @@
         },
         {
             "key": "railway:signal:station:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:station:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:station_distant:shortened",
@@ -16986,13 +16821,7 @@
         },
         {
             "key": "railway:signal:stop:shape",
-            "value": "rectangle_horizontal",
-            "description": "🄵🅅 Shape: Horizontal"
-        },
-        {
-            "key": "railway:signal:stop:shape",
-            "value": "rectangle_vertical",
-            "description": "🄵🅅 Shape: Vertical"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:train_protection:main:caption",
@@ -17000,23 +16829,11 @@
         },
         {
             "key": "railway:signal:train_protection:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:train_protection:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:wheel_scrubber:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:wheel_scrubber:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:whistle:crossing_position",
@@ -17024,13 +16841,7 @@
         },
         {
             "key": "railway:signal:whistle:shape",
-            "value": "post",
-            "description": "🄵🅅 Shape: Post"
-        },
-        {
-            "key": "railway:signal:whistle:shape",
-            "value": "plate",
-            "description": "🄵🅅 Shape: Metal Plate"
+            "description": "🄵 Shape"
         },
         {
             "key": "railway:switch",

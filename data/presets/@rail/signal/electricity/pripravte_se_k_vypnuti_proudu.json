@@ -7,15 +7,12 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:pripravte_se_k_vypnuti_proudu",
-        "railway:signal:electricity:type": "power_off_advance",
         "railway:signal:electricity:form": "sign"
     },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/electricity/shortened"
-    ],
-    "moreFields": [
+        "@rail/signal/electricity/shortened",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

@@ -1,6 +1,0 @@
-{
-    "key": "railway:signal:electricity:frequency",
-    "type": "text",
-    "label": "Frequency (Hz)",
-    "placeholder": "50, 16.7, or 0 for DC; separate multiple with ;"
-}

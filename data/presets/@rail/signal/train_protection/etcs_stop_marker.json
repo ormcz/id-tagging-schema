@@ -14,9 +14,7 @@
         "@rail/signal/direction",
         "@rail/signal/position",
         "@rail/signal/train_protection/etcs_caption",
-        "@rail/signal/train_protection/shape"
-    ],
-    "moreFields": [
+        "@rail/signal/train_protection/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

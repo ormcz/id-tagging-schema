@@ -126,7 +126,11 @@
     },
     "@rail/signal/catenary_mast": {
         "key": "railway:signal:catenary_mast",
-        "type": "check"
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "yes"
+        ]
     },
     "@rail/signal/combined/form": {
         "key": "railway:signal:combined:form",
@@ -207,23 +211,6 @@
         "key": "railway:signal:electricity:caption",
         "type": "text"
     },
-    "@rail/signal/electricity/catenary_height": {
-        "key": "railway:signal:electricity:catenary_height",
-        "type": "number"
-    },
-    "@rail/signal/electricity/for": {
-        "key": "railway:signal:electricity:for",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
-        "options": [
-            "shunting"
-        ]
-    },
-    "@rail/signal/electricity/frequency": {
-        "key": "railway:signal:electricity:frequency",
-        "type": "text"
-    },
     "@rail/signal/electricity/shortened": {
         "key": "railway:signal:electricity:shortened",
         "type": "defaultCheck",
@@ -232,52 +219,13 @@
             "yes"
         ]
     },
-    "@rail/signal/electricity/turn_direction": {
-        "key": "railway:signal:electricity:turn_direction",
-        "type": "semiCombo",
-        "autoSuggestions": false,
-        "customValues": false,
-        "options": [
-            "left",
-            "right",
-            "through"
-        ]
-    },
-    "@rail/signal/electricity/type": {
-        "key": "railway:signal:electricity:type",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
-        "options": [
-            "power_off_advance",
-            "power_off",
-            "power_on",
-            "pantograph_down_advance",
-            "pantograph_down",
-            "pantograph_up",
-            "pantograph_down_shortly",
-            "regenerative_breaking_off",
-            "regenerative_breaking_on",
-            "system_change",
-            "charging_on",
-            "charging_off",
-            "charging_point",
-            "end_of_catenary"
-        ]
-    },
-    "@rail/signal/electricity/voltage": {
-        "key": "railway:signal:electricity:voltage",
-        "type": "number"
-    },
     "@rail/signal/fouling_point/duration": {
         "key": "railway:signal:fouling_point:duration",
         "type": "text"
     },
     "@rail/signal/fouling_point/shape": {
         "key": "railway:signal:fouling_point:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -285,9 +233,7 @@
     },
     "@rail/signal/helper_engine/shape": {
         "key": "railway:signal:helper_engine:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -334,10 +280,8 @@
     },
     "@rail/signal/minor/shape": {
         "key": "railway:signal:minor:shape",
-        "type": "combo",
+        "type": "radio",
         "default": "circle",
-        "autoSuggestions": false,
-        "customValues": false,
         "options": [
             "circle",
             "rectangle"
@@ -345,10 +289,8 @@
     },
     "@rail/signal/minor_distant/shape": {
         "key": "railway:signal:minor_distant:shape",
-        "type": "combo",
+        "type": "radio",
         "default": "triangle",
-        "autoSuggestions": false,
-        "customValues": false,
         "options": [
             "circle",
             "triangle"
@@ -367,9 +309,7 @@
     },
     "@rail/signal/rack/shape": {
         "key": "railway:signal:rack:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -400,10 +340,8 @@
     },
     "@rail/signal/shunting/hranice_shape": {
         "key": "railway:signal:shunting:shape",
-        "type": "combo",
+        "type": "radio",
         "default": "rectangle_horizontal",
-        "autoSuggestions": false,
-        "customValues": false,
         "options": [
             "rectangle_horizontal",
             "rectangle_vertical"
@@ -411,9 +349,7 @@
     },
     "@rail/signal/shunting/oznacnik_shape": {
         "key": "railway:signal:shunting:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -429,9 +365,7 @@
     },
     "@rail/signal/snowplow/shape": {
         "key": "railway:signal:snowplow:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -439,7 +373,11 @@
     },
     "@rail/signal/speed_limit/immediate": {
         "key": "railway:signal:speed_limit:immediate",
-        "type": "check"
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "yes"
+        ]
     },
     "@rail/signal/speed_limit/speed": {
         "key": "railway:signal:speed_limit:speed",
@@ -561,9 +499,7 @@
     },
     "@rail/signal/station/shape": {
         "key": "railway:signal:station:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -583,9 +519,7 @@
     },
     "@rail/signal/stop/shape": {
         "key": "railway:signal:stop:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "rectangle_horizontal",
             "rectangle_vertical"
@@ -597,9 +531,7 @@
     },
     "@rail/signal/train_protection/shape": {
         "key": "railway:signal:train_protection:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -607,9 +539,7 @@
     },
     "@rail/signal/wheel_scrubber/shape": {
         "key": "railway:signal:wheel_scrubber:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"
@@ -621,9 +551,7 @@
     },
     "@rail/signal/whistle/shape": {
         "key": "railway:signal:whistle:shape",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "post",
             "plate"

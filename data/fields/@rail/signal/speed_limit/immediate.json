@@ -1,5 +1,11 @@
 {
     "key": "railway:signal:speed_limit:immediate",
-    "type": "check",
-    "label": "Applies Immediately (Locomotive Plate)"
+    "type": "defaultCheck",
+    "label": "Applies Immediately (Locomotive Plate)",
+    "strings": {
+        "options": {
+            "undefined": "No",
+            "yes": "Yes"
+        }
+    }
 }

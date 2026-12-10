@@ -7,14 +7,11 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:vypnete_proud",
-        "railway:signal:electricity:type": "power_off",
         "railway:signal:electricity:form": "sign"
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
-    ],
-    "moreFields": [
+        "@rail/signal/position",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

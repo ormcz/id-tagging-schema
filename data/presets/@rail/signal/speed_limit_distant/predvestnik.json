@@ -13,9 +13,7 @@
         "@rail/signal/direction",
         "@rail/signal/position",
         "@rail/signal/speed_limit_distant/speed",
-        "@rail/signal/speed_limit_distant/shortened"
-    ],
-    "moreFields": [
+        "@rail/signal/speed_limit_distant/shortened",
         "@rail/signal/speed_limit_distant/speed_horni_n",
         "@rail/signal/speed_limit_distant/speed_r",
         "@rail/signal/speed_limit_distant/speed_prechodnost_3",

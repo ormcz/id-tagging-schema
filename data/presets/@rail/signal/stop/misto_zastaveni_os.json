@@ -1,5 +1,5 @@
 {
-    "icon": "iD-ormcz-signal-stop-marker-v",
+    "icon": "iD-ormcz-signal-stop-marker-os",
     "geometry": [
         "point",
         "vertex"
@@ -8,15 +8,12 @@
         "railway": "signal",
         "railway:signal:stop": "CZ-D1:misto_zastaveni",
         "railway:signal:stop:for": "passenger",
-        "railway:signal:stop:shape": "rectangle_vertical",
         "railway:signal:stop:form": "sign"
     },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/stop/shape"
-    ],
-    "moreFields": [
+        "@rail/signal/stop/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

@@ -11,9 +11,7 @@
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
-    ],
-    "moreFields": [
+        "@rail/signal/position",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

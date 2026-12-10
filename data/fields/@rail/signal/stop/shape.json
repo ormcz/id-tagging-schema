@@ -1,13 +1,11 @@
 {
     "key": "railway:signal:stop:shape",
-    "type": "combo",
+    "type": "radio",
     "label": "Shape",
     "strings": {
         "options": {
             "rectangle_horizontal": "Horizontal",
             "rectangle_vertical": "Vertical"
         }
-    },
-    "autoSuggestions": false,
-    "customValues": false
+    }
 }

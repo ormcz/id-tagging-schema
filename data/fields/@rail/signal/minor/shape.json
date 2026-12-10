@@ -1,6 +1,6 @@
 {
     "key": "railway:signal:minor:shape",
-    "type": "combo",
+    "type": "radio",
     "label": "Shape",
     "strings": {
         "options": {
@@ -8,7 +8,5 @@
             "rectangle": "Rectangle"
         }
     },
-    "default": "circle",
-    "autoSuggestions": false,
-    "customValues": false
+    "default": "circle"
 }

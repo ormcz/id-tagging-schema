@@ -7,15 +7,12 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:nabijeci_bod",
-        "railway:signal:electricity:type": "charging_point",
         "railway:signal:electricity:form": "sign"
     },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/electricity/caption"
-    ],
-    "moreFields": [
+        "@rail/signal/electricity/caption",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
