@@ -16588,12 +16588,12 @@
         {
             "key": "railway:signal:electricity:for",
             "value": "yes",
-            "description": "🄵🅅 Restricted To: yes"
+            "description": "🄵🅅 Restricted to Shunting Only: yes"
         },
         {
             "key": "railway:signal:electricity:for",
             "value": "shunting",
-            "description": "🄵🅅 Restricted To: Shunting Only"
+            "description": "🄵🅅 Restricted to Shunting Only: Yes"
         },
         {
             "key": "railway:signal:electricity:frequency",

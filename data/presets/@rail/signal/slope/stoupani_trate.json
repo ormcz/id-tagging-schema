@@ -21,5 +21,8 @@
         "ascending grade"
     ],
     "name": "Stoupání tratě",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Sklonovník"
+    ]
 }

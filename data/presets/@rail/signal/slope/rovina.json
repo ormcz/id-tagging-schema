@@ -26,5 +26,8 @@
         "flat track"
     ],
     "name": "Rovina",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Sklonovník"
+    ]
 }

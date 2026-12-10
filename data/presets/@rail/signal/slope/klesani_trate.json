@@ -21,5 +21,8 @@
         "descending grade"
     ],
     "name": "Klesání tratě",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Sklonovník"
+    ]
 }

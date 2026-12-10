@@ -840,8 +840,7 @@
             "railway:signal:electricity": "CZ-D1:stahnete_sberac",
             "railway:signal:electricity:type": "pantograph_down",
             "railway:signal:electricity:states": "on;off",
-            "railway:signal:electricity:form": "light",
-            "railway:signal:position": "overhead"
+            "railway:signal:electricity:form": "light"
         },
         "fields": [
             "@rail/signal/direction",

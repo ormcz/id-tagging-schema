@@ -18,6 +18,10 @@
         "work site start",
         "whistle repeatedly"
     ],
-    "name": "Začátek pracovního místa (pískejte opakovaně)",
-    "matchScore": 4
+    "name": "Začátek pracovního místa",
+    "matchScore": 4,
+    "aliases": [
+        "Pískejte",
+        "Pískáček"
+    ]
 }

@@ -26,6 +26,9 @@
         "section divider",
         "neutral section"
     ],
-    "name": "Děličník (úsekový dělič)",
-    "matchScore": 4
+    "name": "Děličník",
+    "matchScore": 4,
+    "aliases": [
+        "Úsekový dělič"
+    ]
 }

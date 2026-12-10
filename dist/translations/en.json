@@ -7166,10 +7166,10 @@
                     "label": "Catenary Height (m)"
                 },
                 "@rail/signal/electricity/for": {
-                    "label": "Restricted To",
+                    "label": "Restricted to Shunting Only",
                     "options": {
                         "undefined": "No",
-                        "shunting": "Shunting Only"
+                        "shunting": "Yes"
                     }
                 },
                 "@rail/signal/electricity/frequency": {
@@ -22981,19 +22981,30 @@
                 },
                 "@rail/signal/whistle/konec_pracovniho_mista": {
                     "name": "Konec pracovního místa",
+                    "aliases": [
+                        "Pískejte",
+                        "Pískáček"
+                    ],
                     "terms": [
                         "work site end"
                     ]
                 },
                 "@rail/signal/whistle/piskejte": {
                     "name": "Pískejte",
+                    "aliases": [
+                        "Pískáček"
+                    ],
                     "terms": [
                         "whistle",
                         "sound horn"
                     ]
                 },
                 "@rail/signal/whistle/zacatek_pracovniho_mista": {
-                    "name": "Začátek pracovního místa (pískejte opakovaně)",
+                    "name": "Začátek pracovního místa",
+                    "aliases": [
+                        "Pískejte",
+                        "Pískáček"
+                    ],
                     "terms": [
                         "work site start",
                         "whistle repeatedly"
@@ -23001,6 +23012,9 @@
                 },
                 "@rail/signal/wheel_scrubber/vypnete_cistici_zarizeni": {
                     "name": "Vypněte čistící zařízení",
+                    "aliases": [
+                        "Drhlík"
+                    ],
                     "terms": [
                         "wheel scrubber off",
                         "flange lubricator off"
@@ -23008,6 +23022,9 @@
                 },
                 "@rail/signal/wheel_scrubber/zapnete_cistici_zarizeni": {
                     "name": "Zapněte čistící zařízení",
+                    "aliases": [
+                        "Drhlík"
+                    ],
                     "terms": [
                         "wheel scrubber on",
                         "flange lubricator on"
@@ -23114,6 +23131,9 @@
                 },
                 "@rail/signal/slope/klesani_trate": {
                     "name": "Klesání tratě",
+                    "aliases": [
+                        "Sklonovník"
+                    ],
                     "terms": [
                         "gradient",
                         "descending grade"
@@ -23121,6 +23141,9 @@
                 },
                 "@rail/signal/slope/rovina": {
                     "name": "Rovina",
+                    "aliases": [
+                        "Sklonovník"
+                    ],
                     "terms": [
                         "level grade",
                         "flat track"
@@ -23128,6 +23151,9 @@
                 },
                 "@rail/signal/slope/stoupani_trate": {
                     "name": "Stoupání tratě",
+                    "aliases": [
+                        "Sklonovník"
+                    ],
                     "terms": [
                         "gradient",
                         "ascending grade"
@@ -23209,7 +23235,10 @@
                     ]
                 },
                 "@rail/signal/electricity/delicnik": {
-                    "name": "Děličník (úsekový dělič)",
+                    "name": "Děličník",
+                    "aliases": [
+                        "Úsekový dělič"
+                    ],
                     "terms": [
                         "section divider",
                         "neutral section"
@@ -23217,18 +23246,27 @@
                 },
                 "@rail/signal/electricity/kolej_doleva_bez_trakcniho_vedeni": {
                     "name": "Kolej ve směru doleva bez trakčního vedení",
+                    "aliases": [
+                        "Koleje vlevo bez trakčního vedení"
+                    ],
                     "terms": [
                         "track left no catenary"
                     ]
                 },
                 "@rail/signal/electricity/kolej_doprava_bez_trakcniho_vedeni": {
                     "name": "Kolej ve směru doprava bez trakčního vedení",
+                    "aliases": [
+                        "Koleje vpravo bez trakčního vedení"
+                    ],
                     "terms": [
                         "track right no catenary"
                     ]
                 },
                 "@rail/signal/electricity/kolej_primo_bez_trakcniho_vedeni": {
                     "name": "Kolej v přímém směru bez trakčního vedení",
+                    "aliases": [
+                        "Koleje rovně bez trakčního vedení"
+                    ],
                     "terms": [
                         "track straight no catenary"
                     ]
@@ -23307,12 +23345,18 @@
                 },
                 "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy": {
                     "name": "Začátek jednofázové trakční soustavy (25 kV)",
+                    "aliases": [
+                        "Začátek střídavé trakční soustavy (25 kV)"
+                    ],
                     "terms": [
                         "ac traction system start"
                     ]
                 },
                 "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy_15_kv": {
                     "name": "Začátek jednofázové trakční soustavy (15 kV)",
+                    "aliases": [
+                        "Začátek střídavé trakční soustavy (15 kV)"
+                    ],
                     "terms": [
                         "ac traction system start"
                     ]

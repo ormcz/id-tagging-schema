@@ -29,5 +29,8 @@
         "AC traction system start"
     ],
     "name": "Začátek jednofázové trakční soustavy (15 kV)",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Začátek střídavé trakční soustavy (15 kV)"
+    ]
 }

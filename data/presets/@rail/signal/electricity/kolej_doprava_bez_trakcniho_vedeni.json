@@ -27,5 +27,8 @@
         "track right no catenary"
     ],
     "name": "Kolej ve směru doprava bez trakčního vedení",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Koleje vpravo bez trakčního vedení"
+    ]
 }

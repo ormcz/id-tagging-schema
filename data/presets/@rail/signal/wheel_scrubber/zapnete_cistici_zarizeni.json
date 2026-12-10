@@ -20,5 +20,8 @@
         "flange lubricator on"
     ],
     "name": "Zapněte čistící zařízení",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Drhlík"
+    ]
 }

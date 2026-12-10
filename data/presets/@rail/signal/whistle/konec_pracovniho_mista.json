@@ -18,5 +18,9 @@
         "work site end"
     ],
     "name": "Konec pracovního místa",
-    "matchScore": 4
+    "matchScore": 4,
+    "aliases": [
+        "Pískejte",
+        "Pískáček"
+    ]
 }
