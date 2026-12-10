@@ -1,0 +1,11 @@
+{
+    "key": "railway:signal:electricity:shortened",
+    "type": "defaultCheck",
+    "label": "Shortened Braking Distance",
+    "strings": {
+        "options": {
+            "undefined": "No",
+            "yes": "Yes"
+        }
+    }
+}
