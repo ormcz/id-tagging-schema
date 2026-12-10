@@ -12,6 +12,15 @@
         "railway:signal:electricity:frequency": "0",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:zacatek_stejnosmerne_trakcni_soustavy",
+        "railway:signal:electricity:type": "system_change",
+        "railway:signal:electricity:voltage": "3000",
+        "railway:signal:electricity:frequency": "0",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

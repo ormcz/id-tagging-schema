@@ -10,6 +10,13 @@
         "railway:signal:electricity:type": "pantograph_down_advance",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:pripravte_se_ke_stazeni_sberace",
+        "railway:signal:electricity:type": "pantograph_down_advance",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

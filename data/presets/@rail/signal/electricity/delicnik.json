@@ -10,6 +10,14 @@
         "railway:signal:electricity:type": "pantograph_down_shortly",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:delicnik",
+        "railway:signal:electricity:type": "pantograph_down_shortly",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead",
+        "railway:signal:direction": "both"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

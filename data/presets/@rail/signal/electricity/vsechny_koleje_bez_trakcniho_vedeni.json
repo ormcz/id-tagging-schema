@@ -10,6 +10,13 @@
         "railway:signal:electricity:type": "end_of_catenary",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:vsechny_koleje_bez_trakcniho_vedeni",
+        "railway:signal:electricity:type": "end_of_catenary",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

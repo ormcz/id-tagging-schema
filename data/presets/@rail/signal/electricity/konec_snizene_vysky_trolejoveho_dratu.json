@@ -9,6 +9,12 @@
         "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:konec_snizene_vysky_trolejoveho_dratu",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

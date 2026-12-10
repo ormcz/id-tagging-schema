@@ -12,6 +12,15 @@
         "railway:signal:electricity:frequency": "50",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy",
+        "railway:signal:electricity:type": "system_change",
+        "railway:signal:electricity:voltage": "25000",
+        "railway:signal:electricity:frequency": "50",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

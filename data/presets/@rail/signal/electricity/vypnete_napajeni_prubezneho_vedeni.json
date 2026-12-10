@@ -10,6 +10,13 @@
         "railway:signal:electricity:type": "power_off",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:vypnete_napajeni_prubezneho_vedeni",
+        "railway:signal:electricity:type": "power_off",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",

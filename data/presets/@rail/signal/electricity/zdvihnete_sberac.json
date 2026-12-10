@@ -10,6 +10,13 @@
         "railway:signal:electricity:type": "pantograph_up",
         "railway:signal:electricity:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:electricity": "CZ-D1:zdvihnete_sberac",
+        "railway:signal:electricity:type": "pantograph_up",
+        "railway:signal:electricity:form": "sign",
+        "railway:signal:position": "overhead"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
