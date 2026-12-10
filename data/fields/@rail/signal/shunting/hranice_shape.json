@@ -1,7 +1,7 @@
 {
     "key": "railway:signal:shunting:shape",
     "type": "combo",
-    "label": "Orientation",
+    "label": "Shape",
     "placeholder": "Horizontal (typical)",
     "strings": {
         "options": {

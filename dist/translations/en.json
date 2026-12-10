@@ -6975,6 +6975,9 @@
                         "plate": "Metal Plate"
                     }
                 },
+                "@rail/signal/train_protection/etcs_caption": {
+                    "label": "Locality Name"
+                },
                 "@rail/signal/train_protection/shape": {
                     "label": "Shape",
                     "options": {
@@ -6986,14 +6989,18 @@
                     "label": "Track Number"
                 },
                 "@rail/signal/stop/shape": {
-                    "label": "Orientation",
+                    "label": "Shape",
                     "options": {
                         "rectangle_horizontal": "Horizontal",
                         "rectangle_vertical": "Vertical"
                     }
                 },
                 "@rail/signal/station_distant/shortened": {
-                    "label": "Shortened Braking Sign"
+                    "label": "Shortened Braking Sign",
+                    "options": {
+                        "undefined": "No",
+                        "yes": "Yes"
+                    }
                 },
                 "@rail/signal/station/caption": {
                     "label": "Station Number"
@@ -7006,7 +7013,11 @@
                     }
                 },
                 "@rail/signal/speed_limit_distant/shortened": {
-                    "label": "Shortened Braking Distance"
+                    "label": "Shortened Braking Distance",
+                    "options": {
+                        "undefined": "No",
+                        "yes": "Yes"
+                    }
                 },
                 "@rail/signal/speed_limit_distant/speed": {
                     "label": "Speed"
@@ -7092,7 +7103,7 @@
                     }
                 },
                 "@rail/signal/shunting/hranice_shape": {
-                    "label": "Orientation",
+                    "label": "Shape",
                     "placeholder": "Horizontal (typical)",
                     "options": {
                         "rectangle_horizontal": "Horizontal",
@@ -7187,6 +7198,13 @@
                 "@rail/signal/electricity/frequency": {
                     "label": "Frequency (Hz)",
                     "placeholder": "50, 16.7, or 0 for DC; separate multiple with ;"
+                },
+                "@rail/signal/electricity/shortened": {
+                    "label": "Shortened Braking Distance",
+                    "options": {
+                        "undefined": "No",
+                        "yes": "Yes"
+                    }
                 },
                 "@rail/signal/electricity/turn_direction": {
                     "label": "Turn Direction",
@@ -23053,6 +23071,18 @@
                     "terms": [
                         "no code transmission"
                     ]
+                },
+                "@rail/signal/train_protection/etcs_level_transition": {
+                    "name": "ETCS Transition Marker",
+                    "terms": [
+                        "etcs level transition"
+                    ]
+                },
+                "@rail/signal/train_protection/etcs_location_marker": {
+                    "name": "ETCS Location Marker"
+                },
+                "@rail/signal/train_protection/etcs_stop_marker": {
+                    "name": "ETCS Stop Marker"
                 },
                 "@rail/signal/train_protection/kod_vz_podle_hlavniho_navestidla": {
                     "name": "Začátek úseku s přenosem kódu VZ dle hlavního návěstidla",

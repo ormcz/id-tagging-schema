@@ -224,6 +224,14 @@
         "key": "railway:signal:electricity:frequency",
         "type": "text"
     },
+    "@rail/signal/electricity/shortened": {
+        "key": "railway:signal:electricity:shortened",
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "yes"
+        ]
+    },
     "@rail/signal/electricity/turn_direction": {
         "key": "railway:signal:electricity:turn_direction",
         "type": "semiCombo",
@@ -348,9 +356,7 @@
     },
     "@rail/signal/position": {
         "key": "railway:signal:position",
-        "type": "combo",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "radio",
         "options": [
             "right",
             "left",
@@ -494,7 +500,11 @@
     },
     "@rail/signal/speed_limit_distant/shortened": {
         "key": "railway:signal:speed_limit_distant:shortened",
-        "type": "check"
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "yes"
+        ]
     },
     "@rail/signal/speed_limit_distant/speed": {
         "key": "railway:signal:speed_limit_distant:speed",
@@ -561,7 +571,11 @@
     },
     "@rail/signal/station_distant/shortened": {
         "key": "railway:signal:station_distant:shortened",
-        "type": "check"
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "yes"
+        ]
     },
     "@rail/signal/stop/caption": {
         "key": "railway:signal:stop:caption",
@@ -576,6 +590,10 @@
             "rectangle_horizontal",
             "rectangle_vertical"
         ]
+    },
+    "@rail/signal/train_protection/etcs_caption": {
+        "key": "railway:signal:train_protection:main:caption",
+        "type": "text"
     },
     "@rail/signal/train_protection/shape": {
         "key": "railway:signal:train_protection:shape",

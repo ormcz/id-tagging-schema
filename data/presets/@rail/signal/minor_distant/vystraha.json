@@ -11,10 +11,10 @@
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
+        "@rail/signal/position",
+        "@rail/signal/minor_distant/shape"
     ],
     "moreFields": [
-        "@rail/signal/minor_distant/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

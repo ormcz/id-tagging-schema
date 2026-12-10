@@ -12,10 +12,10 @@
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
+        "@rail/signal/position",
+        "@rail/signal/snowplow/shape"
     ],
     "moreFields": [
-        "@rail/signal/snowplow/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

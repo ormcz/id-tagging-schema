@@ -11,10 +11,10 @@
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
+        "@rail/signal/position",
+        "@rail/signal/whistle/shape"
     ],
     "moreFields": [
-        "@rail/signal/whistle/shape",
         "@rail/signal/whistle/crossing_position",
         "@rail/signal/catenary_mast"
     ],

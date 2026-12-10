@@ -705,7 +705,8 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/electricity/shortened"
         ],
         "moreFields": [
             "@rail/signal/catenary_mast"
@@ -726,7 +727,8 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/electricity/shortened"
         ],
         "moreFields": [
             "@rail/signal/catenary_mast"
@@ -1070,10 +1072,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/fouling_point/shape"
         ],
         "moreFields": [
-            "@rail/signal/fouling_point/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1091,11 +1093,11 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/fouling_point/shape"
         ],
         "moreFields": [
             "@rail/signal/fouling_point/duration",
-            "@rail/signal/fouling_point/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1113,10 +1115,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/helper_engine/shape"
         ],
         "moreFields": [
-            "@rail/signal/helper_engine/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1134,10 +1136,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/helper_engine/shape"
         ],
         "moreFields": [
-            "@rail/signal/helper_engine/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1155,10 +1157,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/minor/shape"
         ],
         "moreFields": [
-            "@rail/signal/minor/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1176,10 +1178,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/minor_distant/shape"
         ],
         "moreFields": [
-            "@rail/signal/minor_distant/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1197,10 +1199,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/rack/shape"
         ],
         "moreFields": [
-            "@rail/signal/rack/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1218,10 +1220,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/rack/shape"
         ],
         "moreFields": [
-            "@rail/signal/rack/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1239,10 +1241,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/shunting/hranice_shape"
         ],
         "moreFields": [
-            "@rail/signal/shunting/hranice_shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1260,10 +1262,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/shunting/oznacnik_shape"
         ],
         "moreFields": [
-            "@rail/signal/shunting/oznacnik_shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1368,10 +1370,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/snowplow/shape"
         ],
         "moreFields": [
-            "@rail/signal/snowplow/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1390,10 +1392,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/snowplow/shape"
         ],
         "moreFields": [
-            "@rail/signal/snowplow/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1467,10 +1469,10 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/station/caption"
+            "@rail/signal/station/caption",
+            "@rail/signal/station/shape"
         ],
         "moreFields": [
-            "@rail/signal/station/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1509,10 +1511,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/stop/shape"
         ],
         "moreFields": [
-            "@rail/signal/stop/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1551,10 +1553,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/stop/shape"
         ],
         "moreFields": [
-            "@rail/signal/stop/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1574,10 +1576,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/stop/shape"
         ],
         "moreFields": [
-            "@rail/signal/stop/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1595,10 +1597,77 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
         ],
         "moreFields": [
-            "@rail/signal/train_protection/shape",
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/etcs_level_transition": {
+        "icon": "iD-ormcz-signal-train-protection-etcs-transition",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "ETCS:marker",
+            "railway:signal:train_protection:system_change": "ETCS:level_transition",
+            "railway:signal:train_protection:system_change:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/etcs_location_marker": {
+        "icon": "iD-ormcz-signal-train-protection-etcs-location",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "ETCS:marker",
+            "railway:signal:train_protection:main": "ETCS:location_marker",
+            "railway:signal:train_protection:main:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/train_protection/etcs_stop_marker": {
+        "icon": "iD-ormcz-signal-train-protection-etcs-stop",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:train_protection": "ETCS:marker",
+            "railway:signal:train_protection:main": "ETCS:stop_marker",
+            "railway:signal:train_protection:main:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/train_protection/etcs_caption",
+            "@rail/signal/train_protection/shape"
+        ],
+        "moreFields": [
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1616,10 +1685,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
         ],
         "moreFields": [
-            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1637,10 +1706,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
         ],
         "moreFields": [
-            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1658,10 +1727,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
         ],
         "moreFields": [
-            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1679,10 +1748,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/train_protection/shape"
         ],
         "moreFields": [
-            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1700,10 +1769,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/wheel_scrubber/shape"
         ],
         "moreFields": [
-            "@rail/signal/wheel_scrubber/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1721,10 +1790,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/wheel_scrubber/shape"
         ],
         "moreFields": [
-            "@rail/signal/wheel_scrubber/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1762,10 +1831,10 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
+            "@rail/signal/position",
+            "@rail/signal/whistle/shape"
         ],
         "moreFields": [
-            "@rail/signal/whistle/shape",
             "@rail/signal/whistle/crossing_position",
             "@rail/signal/catenary_mast"
         ],

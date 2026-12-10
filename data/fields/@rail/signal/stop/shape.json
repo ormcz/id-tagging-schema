@@ -1,7 +1,7 @@
 {
     "key": "railway:signal:stop:shape",
     "type": "combo",
-    "label": "Orientation",
+    "label": "Shape",
     "strings": {
         "options": {
             "rectangle_horizontal": "Horizontal",

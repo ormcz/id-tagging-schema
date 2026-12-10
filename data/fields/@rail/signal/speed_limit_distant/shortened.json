@@ -1,5 +1,11 @@
 {
     "key": "railway:signal:speed_limit_distant:shortened",
-    "type": "check",
-    "label": "Shortened Braking Distance"
+    "type": "defaultCheck",
+    "label": "Shortened Braking Distance",
+    "strings": {
+        "options": {
+            "undefined": "No",
+            "yes": "Yes"
+        }
+    }
 }

@@ -16595,6 +16595,11 @@
             "description": "🄵 Frequency (Hz)"
         },
         {
+            "key": "railway:signal:electricity:shortened",
+            "value": "yes",
+            "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
+        },
+        {
             "key": "railway:signal:electricity:turn_direction",
             "value": "left",
             "description": "🄵🅅 Turn Direction: Left"
@@ -16787,6 +16792,10 @@
             "description": "🄵🅅 Shape: Triangle"
         },
         {
+            "key": "railway:signal:position",
+            "description": "🄵 Position (in respect to the osm way)"
+        },
+        {
             "key": "railway:signal:rack:shape",
             "value": "post",
             "description": "🄵🅅 Shape: Post"
@@ -16828,12 +16837,12 @@
         {
             "key": "railway:signal:shunting:shape",
             "value": "rectangle_horizontal",
-            "description": "🄵🅅 Orientation: Horizontal"
+            "description": "🄵🅅 Shape: Horizontal"
         },
         {
             "key": "railway:signal:shunting:shape",
             "value": "rectangle_vertical",
-            "description": "🄵🅅 Orientation: Vertical"
+            "description": "🄵🅅 Shape: Vertical"
         },
         {
             "key": "railway:signal:shunting:shape",
@@ -16915,12 +16924,7 @@
         {
             "key": "railway:signal:speed_limit_distant:shortened",
             "value": "yes",
-            "description": "🄵🅅 Shortened Braking Distance: yes"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:shortened",
-            "value": "no",
-            "description": "🄵🅅 Shortened Braking Distance: no"
+            "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
         },
         {
             "key": "railway:signal:speed_limit_distant:speed",
@@ -16974,12 +16978,7 @@
         {
             "key": "railway:signal:station_distant:shortened",
             "value": "yes",
-            "description": "🄵🅅 Shortened Braking Sign: yes"
-        },
-        {
-            "key": "railway:signal:station_distant:shortened",
-            "value": "no",
-            "description": "🄵🅅 Shortened Braking Sign: no"
+            "description": "🄵🅅 Shortened Braking Sign: yes, 🄵🅅 Shortened Braking Sign: Yes"
         },
         {
             "key": "railway:signal:stop:caption",
@@ -16988,12 +16987,16 @@
         {
             "key": "railway:signal:stop:shape",
             "value": "rectangle_horizontal",
-            "description": "🄵🅅 Orientation: Horizontal"
+            "description": "🄵🅅 Shape: Horizontal"
         },
         {
             "key": "railway:signal:stop:shape",
             "value": "rectangle_vertical",
-            "description": "🄵🅅 Orientation: Vertical"
+            "description": "🄵🅅 Shape: Vertical"
+        },
+        {
+            "key": "railway:signal:train_protection:main:caption",
+            "description": "🄵 Locality Name"
         },
         {
             "key": "railway:signal:train_protection:shape",
