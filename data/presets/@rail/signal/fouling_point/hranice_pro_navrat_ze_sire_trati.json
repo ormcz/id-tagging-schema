@@ -12,7 +12,6 @@
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/fouling_point/shape",
         "@rail/signal/fouling_point/duration",
         "@rail/signal/catenary_mast"
     ],

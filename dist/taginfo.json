@@ -16613,10 +16613,6 @@
             "description": "🄵 Shape"
         },
         {
-            "key": "railway:signal:helper_engine:shape",
-            "description": "🄵 Shape"
-        },
-        {
             "key": "railway:signal:main:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16688,10 +16684,6 @@
             "description": "🄵 Position (in respect to the osm way)"
         },
         {
-            "key": "railway:signal:rack:shape",
-            "description": "🄵 Shape"
-        },
-        {
             "key": "railway:signal:shunting:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16731,10 +16723,6 @@
         {
             "key": "railway:signal:slope:length",
             "description": "🄵 Length (m)"
-        },
-        {
-            "key": "railway:signal:snowplow:shape",
-            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:speed_limit:immediate",
@@ -16825,10 +16813,6 @@
             "description": "🄵 Station Number"
         },
         {
-            "key": "railway:signal:station:shape",
-            "description": "🄵 Shape"
-        },
-        {
             "key": "railway:signal:station_distant:shortened",
             "value": "yes",
             "description": "🄵🅅 Shortened Braking Sign: yes, 🄵🅅 Shortened Braking Sign: Yes"
@@ -16844,10 +16828,6 @@
         {
             "key": "railway:signal:train_protection:main:caption",
             "description": "🄵 Locality Name"
-        },
-        {
-            "key": "railway:signal:train_protection:shape",
-            "description": "🄵 Shape"
         },
         {
             "key": "railway:signal:wheel_scrubber:shape",

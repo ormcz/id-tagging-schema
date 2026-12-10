@@ -247,14 +247,6 @@
             "plate"
         ]
     },
-    "@rail/signal/helper_engine/shape": {
-        "key": "railway:signal:helper_engine:shape",
-        "type": "radio",
-        "options": [
-            "post",
-            "plate"
-        ]
-    },
     "@rail/signal/main/form": {
         "key": "railway:signal:main:form",
         "type": "combo",
@@ -323,14 +315,6 @@
             "in_track"
         ]
     },
-    "@rail/signal/rack/shape": {
-        "key": "railway:signal:rack:shape",
-        "type": "radio",
-        "options": [
-            "post",
-            "plate"
-        ]
-    },
     "@rail/signal/shunting/form": {
         "key": "railway:signal:shunting:form",
         "type": "combo",
@@ -378,14 +362,6 @@
     "@rail/signal/slope/length": {
         "key": "railway:signal:slope:length",
         "type": "number"
-    },
-    "@rail/signal/snowplow/shape": {
-        "key": "railway:signal:snowplow:shape",
-        "type": "radio",
-        "options": [
-            "post",
-            "plate"
-        ]
     },
     "@rail/signal/speed_limit/immediate": {
         "key": "railway:signal:speed_limit:immediate",
@@ -513,14 +489,6 @@
         "key": "railway:signal:station:caption",
         "type": "text"
     },
-    "@rail/signal/station/shape": {
-        "key": "railway:signal:station:shape",
-        "type": "radio",
-        "options": [
-            "post",
-            "plate"
-        ]
-    },
     "@rail/signal/station_distant/shortened": {
         "key": "railway:signal:station_distant:shortened",
         "type": "defaultCheck",
@@ -544,14 +512,6 @@
     "@rail/signal/train_protection/etcs_caption": {
         "key": "railway:signal:train_protection:main:caption",
         "type": "text"
-    },
-    "@rail/signal/train_protection/shape": {
-        "key": "railway:signal:train_protection:shape",
-        "type": "radio",
-        "options": [
-            "post",
-            "plate"
-        ]
     },
     "@rail/signal/wheel_scrubber/shape": {
         "key": "railway:signal:wheel_scrubber:shape",
