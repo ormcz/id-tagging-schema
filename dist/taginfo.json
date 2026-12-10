@@ -16582,6 +16582,24 @@
             "description": "🄵 Label"
         },
         {
+            "key": "railway:signal:electricity:catenary_height",
+            "description": "🄵 Catenary Height (m)"
+        },
+        {
+            "key": "railway:signal:electricity:for",
+            "value": "yes",
+            "description": "🄵🅅 Restricted To: yes"
+        },
+        {
+            "key": "railway:signal:electricity:for",
+            "value": "shunting",
+            "description": "🄵🅅 Restricted To: Shunting Only"
+        },
+        {
+            "key": "railway:signal:electricity:frequency",
+            "description": "🄵 Frequency (Hz)"
+        },
+        {
             "key": "railway:signal:electricity:shortened",
             "value": "yes",
             "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"

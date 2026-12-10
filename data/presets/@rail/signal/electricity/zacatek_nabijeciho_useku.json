@@ -7,6 +7,7 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:zacatek_nabijeciho_useku",
+        "railway:signal:electricity:type": "charging_on",
         "railway:signal:electricity:form": "sign"
     },
     "fields": [

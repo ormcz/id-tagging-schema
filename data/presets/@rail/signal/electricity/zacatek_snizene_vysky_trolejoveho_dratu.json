@@ -12,6 +12,7 @@
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
+        "@rail/signal/electricity/catenary_height",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

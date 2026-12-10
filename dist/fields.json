@@ -211,6 +211,22 @@
         "key": "railway:signal:electricity:caption",
         "type": "text"
     },
+    "@rail/signal/electricity/catenary_height": {
+        "key": "railway:signal:electricity:catenary_height",
+        "type": "number"
+    },
+    "@rail/signal/electricity/for": {
+        "key": "railway:signal:electricity:for",
+        "type": "defaultCheck",
+        "options": [
+            "undefined",
+            "shunting"
+        ]
+    },
+    "@rail/signal/electricity/frequency": {
+        "key": "railway:signal:electricity:frequency",
+        "type": "text"
+    },
     "@rail/signal/electricity/shortened": {
         "key": "railway:signal:electricity:shortened",
         "type": "defaultCheck",

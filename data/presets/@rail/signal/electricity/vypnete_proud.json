@@ -7,6 +7,7 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:vypnete_proud",
+        "railway:signal:electricity:type": "power_off",
         "railway:signal:electricity:form": "sign"
     },
     "fields": [

@@ -548,6 +548,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:delicnik",
+            "railway:signal:electricity:type": "pantograph_down_shortly",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -566,6 +567,8 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_doleva_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "left",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -584,6 +587,8 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_doprava_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "right",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -602,6 +607,8 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_primo_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
+            "railway:signal:electricity:turn_direction": "through",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -620,6 +627,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:konec_nabijeciho_useku",
+            "railway:signal:electricity:type": "charging_off",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -656,6 +664,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:nabijeci_bod",
+            "railway:signal:electricity:type": "charging_point",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -675,6 +684,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:pripravte_se_k_vypnuti_proudu",
+            "railway:signal:electricity:type": "power_off_advance",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -694,6 +704,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:pripravte_se_ke_stazeni_sberace",
+            "railway:signal:electricity:type": "pantograph_down_advance",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -713,6 +724,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:rekuperace_povolena",
+            "railway:signal:electricity:type": "regenerative_breaking_on",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -731,6 +743,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+            "railway:signal:electricity:type": "pantograph_down",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -749,11 +762,14 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+            "railway:signal:electricity:type": "pantograph_down",
+            "railway:signal:electricity:states": "on;off",
             "railway:signal:electricity:form": "light"
         },
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/for",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -767,6 +783,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:vsechny_koleje_bez_trakcniho_vedeni",
+            "railway:signal:electricity:type": "end_of_catenary",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -785,11 +802,13 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:vypnete_napajeni_prubezneho_vedeni",
+            "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/frequency",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -803,6 +822,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:vypnete_proud",
+            "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -821,6 +841,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:vypnete_trakcni_odber",
+            "railway:signal:electricity:type": "power_off",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -839,6 +860,9 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "25000",
+            "railway:signal:electricity:frequency": "50",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -857,6 +881,9 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zacatek_jednofazove_trakcni_soustavy_15_kv",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "15000",
+            "railway:signal:electricity:frequency": "16.7",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -875,6 +902,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zacatek_nabijeciho_useku",
+            "railway:signal:electricity:type": "charging_on",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -898,6 +926,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/catenary_height",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -911,6 +940,9 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zacatek_stejnosmerne_trakcni_soustavy",
+            "railway:signal:electricity:type": "system_change",
+            "railway:signal:electricity:voltage": "3000",
+            "railway:signal:electricity:frequency": "0",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -929,6 +961,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zakaz_rekuperace",
+            "railway:signal:electricity:type": "regenerative_breaking_off",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -947,6 +980,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zapnete_proud",
+            "railway:signal:electricity:type": "power_on",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [
@@ -965,6 +999,7 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:zdvihnete_sberac",
+            "railway:signal:electricity:type": "pantograph_up",
             "railway:signal:electricity:form": "sign"
         },
         "fields": [

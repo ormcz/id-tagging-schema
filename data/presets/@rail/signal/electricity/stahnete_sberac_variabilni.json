@@ -7,11 +7,14 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:stahnete_sberac",
+        "railway:signal:electricity:type": "pantograph_down",
+        "railway:signal:electricity:states": "on;off",
         "railway:signal:electricity:form": "light"
     },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
+        "@rail/signal/electricity/for",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

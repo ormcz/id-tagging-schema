@@ -7193,6 +7193,20 @@
                 "@rail/signal/electricity/caption": {
                     "label": "Label"
                 },
+                "@rail/signal/electricity/catenary_height": {
+                    "label": "Catenary Height (m)"
+                },
+                "@rail/signal/electricity/for": {
+                    "label": "Restricted To",
+                    "options": {
+                        "undefined": "No",
+                        "shunting": "Shunting Only"
+                    }
+                },
+                "@rail/signal/electricity/frequency": {
+                    "label": "Frequency (Hz)",
+                    "placeholder": "50, 16.7, or 0 for DC; separate multiple with ;"
+                },
                 "@rail/signal/electricity/shortened": {
                     "label": "Shortened Braking Distance",
                     "options": {
