@@ -7,6 +7,11 @@
     "tags": {
         "railway": "signal",
         "railway:signal:snowplow": "CZ-D1:zastavte_praci_pluhu",
+        "railway:signal:snowplow:form": "sign"
+    },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:snowplow": "CZ-D1:zastavte_praci_pluhu",
         "railway:signal:snowplow:type": "up",
         "railway:signal:snowplow:form": "sign"
     },

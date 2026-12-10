@@ -7,7 +7,6 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:kolej_doprava_bez_trakcniho_vedeni",
-        "railway:signal:electricity:type": "end_of_catenary",
         "railway:signal:electricity:turn_direction": "right",
         "railway:signal:electricity:form": "sign"
     },

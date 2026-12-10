@@ -73,6 +73,7 @@
                 "email",
                 "identifier",
                 "incline",
+                "inclineDown",
                 "integer",
                 "lanes",
                 "localized",

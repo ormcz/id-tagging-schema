@@ -9,11 +9,16 @@
         "railway:signal:slope": "CZ-D1:rovina",
         "railway:signal:slope:form": "sign"
     },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:slope": "CZ-D1:rovina",
+        "railway:signal:slope:form": "sign",
+        "railway:signal:slope:incline": "0 ‰"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
         "@rail/signal/slope/length",
-        "@rail/signal/slope/incline",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

@@ -7,7 +7,6 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:zapnete_proud",
-        "railway:signal:electricity:type": "power_on",
         "railway:signal:electricity:form": "sign"
     },
     "addTags": {

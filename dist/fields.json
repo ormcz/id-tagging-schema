@@ -359,6 +359,10 @@
         "key": "railway:signal:slope:incline",
         "type": "incline"
     },
+    "@rail/signal/slope/incline_down": {
+        "key": "railway:signal:slope:incline",
+        "type": "inclineDown"
+    },
     "@rail/signal/slope/length": {
         "key": "railway:signal:slope:length",
         "type": "number"

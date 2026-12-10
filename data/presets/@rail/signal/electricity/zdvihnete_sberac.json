@@ -7,7 +7,6 @@
     "tags": {
         "railway": "signal",
         "railway:signal:electricity": "CZ-D1:zdvihnete_sberac",
-        "railway:signal:electricity:type": "pantograph_up",
         "railway:signal:electricity:form": "sign"
     },
     "addTags": {
