@@ -1,0 +1,27 @@
+{
+    "icon": "iD-ormcz-signal-train-protection-etcs-stop",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:train_protection": "ETCS:marker",
+        "railway:signal:train_protection:main": "ETCS:stop_marker",
+        "railway:signal:train_protection:main:form": "sign"
+    },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/train_protection/etcs_caption",
+        "@rail/signal/train_protection/shape"
+    ],
+    "moreFields": [
+        "@rail/signal/catenary_mast"
+    ],
+    "terms": [
+        "ETCS stop marker"
+    ],
+    "name": "ETCS Stop Marker",
+    "matchScore": 4
+}
