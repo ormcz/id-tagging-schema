@@ -1,11 +1,11 @@
 {
     "key": "railway:signal:electricity:for",
     "type": "defaultCheck",
-    "label": "Restricted To",
+    "label": "Restricted to Shunting Only",
     "strings": {
         "options": {
             "undefined": "No",
-            "shunting": "Shunting Only"
+            "shunting": "Yes"
         }
     }
 }
