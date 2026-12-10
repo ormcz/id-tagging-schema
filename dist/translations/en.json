@@ -6975,6 +6975,13 @@
                         "plate": "Metal Plate"
                     }
                 },
+                "@rail/signal/train_protection/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
                 "@rail/signal/stop/caption": {
                     "label": "Track Number"
                 },
@@ -6990,6 +6997,13 @@
                 },
                 "@rail/signal/station/caption": {
                     "label": "Station Number"
+                },
+                "@rail/signal/station/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
                 },
                 "@rail/signal/speed_limit_distant/shortened": {
                     "label": "Shortened Braking Distance"
@@ -7048,6 +7062,13 @@
                         "through": "Through"
                     }
                 },
+                "@rail/signal/snowplow/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
                 "@rail/signal/slope/incline": {
                     "label": "Incline",
                     "placeholder": "e.g. -20, 2.5, 0"
@@ -7085,6 +7106,27 @@
                         "plate": "Metal Plate"
                     }
                 },
+                "@rail/signal/rack/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/minor_distant/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "circle": "Circle",
+                        "triangle": "Triangle"
+                    }
+                },
+                "@rail/signal/minor/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "circle": "Circle",
+                        "rectangle": "Rectangle"
+                    }
+                },
                 "@rail/signal/main/form": {
                     "label": "Signal form",
                     "options": {
@@ -7111,6 +7153,13 @@
                 },
                 "@rail/signal/main/substitute": {
                     "label": "Substitute signal"
+                },
+                "@rail/signal/helper_engine/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "post": "Post",
+                        "plate": "Metal Plate"
+                    }
                 },
                 "@rail/signal/fouling_point/duration": {
                     "label": "Duration",

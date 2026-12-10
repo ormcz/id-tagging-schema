@@ -1,5 +1,5 @@
 {
-    "icon": "iD-ormcz-signal-fouling-point",
+    "icon": "iD-ormcz-signal-fouling-point-return",
     "geometry": [
         "point",
         "vertex"
@@ -15,6 +15,7 @@
     ],
     "moreFields": [
         "@rail/signal/fouling_point/duration",
+        "@rail/signal/fouling_point/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

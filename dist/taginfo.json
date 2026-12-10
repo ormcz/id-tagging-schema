@@ -16698,6 +16698,16 @@
             "description": "🄵🅅 Shape: Metal Plate"
         },
         {
+            "key": "railway:signal:helper_engine:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:helper_engine:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
             "key": "railway:signal:main:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16757,6 +16767,36 @@
             "description": "🄵🅅 Substitute signal: no"
         },
         {
+            "key": "railway:signal:minor:shape",
+            "value": "circle",
+            "description": "🄵🅅 Shape: Circle"
+        },
+        {
+            "key": "railway:signal:minor:shape",
+            "value": "rectangle",
+            "description": "🄵🅅 Shape: Rectangle"
+        },
+        {
+            "key": "railway:signal:minor_distant:shape",
+            "value": "circle",
+            "description": "🄵🅅 Shape: Circle"
+        },
+        {
+            "key": "railway:signal:minor_distant:shape",
+            "value": "triangle",
+            "description": "🄵🅅 Shape: Triangle"
+        },
+        {
+            "key": "railway:signal:rack:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:rack:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
             "key": "railway:signal:shunting:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16812,6 +16852,16 @@
         {
             "key": "railway:signal:slope:length",
             "description": "🄵 Length (m)"
+        },
+        {
+            "key": "railway:signal:snowplow:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:snowplow:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
         },
         {
             "key": "railway:signal:speed_limit:immediate",
@@ -16912,6 +16962,16 @@
             "description": "🄵 Station Number"
         },
         {
+            "key": "railway:signal:station:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:station:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
+        },
+        {
             "key": "railway:signal:station_distant:shortened",
             "value": "yes",
             "description": "🄵🅅 Shortened Braking Sign: yes"
@@ -16934,6 +16994,16 @@
             "key": "railway:signal:stop:shape",
             "value": "rectangle_vertical",
             "description": "🄵🅅 Orientation: Vertical"
+        },
+        {
+            "key": "railway:signal:train_protection:shape",
+            "value": "post",
+            "description": "🄵🅅 Shape: Post"
+        },
+        {
+            "key": "railway:signal:train_protection:shape",
+            "value": "plate",
+            "description": "🄵🅅 Shape: Metal Plate"
         },
         {
             "key": "railway:signal:wheel_scrubber:shape",

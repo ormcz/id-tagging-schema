@@ -1,0 +1,14 @@
+{
+    "key": "railway:signal:minor:shape",
+    "type": "combo",
+    "label": "Shape",
+    "strings": {
+        "options": {
+            "circle": "Circle",
+            "rectangle": "Rectangle"
+        }
+    },
+    "default": "circle",
+    "autoSuggestions": false,
+    "customValues": false
+}

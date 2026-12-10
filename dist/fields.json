@@ -275,6 +275,16 @@
             "plate"
         ]
     },
+    "@rail/signal/helper_engine/shape": {
+        "key": "railway:signal:helper_engine:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
     "@rail/signal/main/form": {
         "key": "railway:signal:main:form",
         "type": "combo",
@@ -314,6 +324,28 @@
         "key": "railway:signal:main:substitute_signal",
         "type": "check"
     },
+    "@rail/signal/minor/shape": {
+        "key": "railway:signal:minor:shape",
+        "type": "combo",
+        "default": "circle",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "circle",
+            "rectangle"
+        ]
+    },
+    "@rail/signal/minor_distant/shape": {
+        "key": "railway:signal:minor_distant:shape",
+        "type": "combo",
+        "default": "triangle",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "circle",
+            "triangle"
+        ]
+    },
     "@rail/signal/position": {
         "key": "railway:signal:position",
         "type": "combo",
@@ -325,6 +357,16 @@
             "bridge",
             "overhead",
             "in_track"
+        ]
+    },
+    "@rail/signal/rack/shape": {
+        "key": "railway:signal:rack:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
         ]
     },
     "@rail/signal/shunting/form": {
@@ -378,6 +420,16 @@
     "@rail/signal/slope/length": {
         "key": "railway:signal:slope:length",
         "type": "number"
+    },
+    "@rail/signal/snowplow/shape": {
+        "key": "railway:signal:snowplow:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
     },
     "@rail/signal/speed_limit/immediate": {
         "key": "railway:signal:speed_limit:immediate",
@@ -497,6 +549,16 @@
         "key": "railway:signal:station:caption",
         "type": "text"
     },
+    "@rail/signal/station/shape": {
+        "key": "railway:signal:station:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
+        ]
+    },
     "@rail/signal/station_distant/shortened": {
         "key": "railway:signal:station_distant:shortened",
         "type": "check"
@@ -513,6 +575,16 @@
         "options": [
             "rectangle_horizontal",
             "rectangle_vertical"
+        ]
+    },
+    "@rail/signal/train_protection/shape": {
+        "key": "railway:signal:train_protection:shape",
+        "type": "combo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "post",
+            "plate"
         ]
     },
     "@rail/signal/wheel_scrubber/shape": {

@@ -1,0 +1,13 @@
+{
+    "key": "railway:signal:rack:shape",
+    "type": "combo",
+    "label": "Shape",
+    "strings": {
+        "options": {
+            "post": "Post",
+            "plate": "Metal Plate"
+        }
+    },
+    "autoSuggestions": false,
+    "customValues": false
+}

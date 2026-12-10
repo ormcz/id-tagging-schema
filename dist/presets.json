@@ -542,7 +542,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/delicnik": {
-        "icon": "iD-ormcz-signal-electricity-pantograph-down",
+        "icon": "iD-ormcz-signal-electricity-delicnik",
         "geometry": [
             "point",
             "vertex"
@@ -563,7 +563,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/kolej_doleva_bez_trakcniho_vedeni": {
-        "icon": "iD-ormcz-signal-electricity-end-catenary",
+        "icon": "iD-ormcz-signal-electricity-kolej-doleva",
         "geometry": [
             "point",
             "vertex"
@@ -585,7 +585,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/kolej_doprava_bez_trakcniho_vedeni": {
-        "icon": "iD-ormcz-signal-electricity-end-catenary",
+        "icon": "iD-ormcz-signal-electricity-kolej-doprava",
         "geometry": [
             "point",
             "vertex"
@@ -607,7 +607,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/kolej_primo_bez_trakcniho_vedeni": {
-        "icon": "iD-ormcz-signal-electricity-end-catenary",
+        "icon": "iD-ormcz-signal-electricity-kolej-primo",
         "geometry": [
             "point",
             "vertex"
@@ -692,7 +692,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/pripravte_se_k_vypnuti_proudu": {
-        "icon": "iD-ormcz-signal-electricity-power-off",
+        "icon": "iD-ormcz-signal-electricity-pripravte-vypnuti",
         "geometry": [
             "point",
             "vertex"
@@ -713,7 +713,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/pripravte_se_ke_stazeni_sberace": {
-        "icon": "iD-ormcz-signal-electricity-pantograph-down",
+        "icon": "iD-ormcz-signal-electricity-pripravte-stazeni",
         "geometry": [
             "point",
             "vertex"
@@ -755,7 +755,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/stahnete_sberac": {
-        "icon": "iD-ormcz-signal-electricity-pantograph-down",
+        "icon": "iD-ormcz-signal-electricity-stahnete-sberac",
         "geometry": [
             "point",
             "vertex"
@@ -776,7 +776,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/stahnete_sberac_variabilni": {
-        "icon": "iD-ormcz-signal-electricity-pantograph-down",
+        "icon": "iD-ormcz-signal-electricity-stahnete-sberac-light",
         "geometry": [
             "point",
             "vertex"
@@ -799,7 +799,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/vsechny_koleje_bez_trakcniho_vedeni": {
-        "icon": "iD-ormcz-signal-electricity-end-catenary",
+        "icon": "iD-ormcz-signal-electricity-vsechny-koleje",
         "geometry": [
             "point",
             "vertex"
@@ -820,7 +820,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/vypnete_napajeni_prubezneho_vedeni": {
-        "icon": "iD-ormcz-signal-electricity-power-off",
+        "icon": "iD-ormcz-signal-electricity-vypnete-napajeni",
         "geometry": [
             "point",
             "vertex"
@@ -842,7 +842,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/vypnete_proud": {
-        "icon": "iD-ormcz-signal-electricity-power-off",
+        "icon": "iD-ormcz-signal-electricity-vypnete-proud",
         "geometry": [
             "point",
             "vertex"
@@ -863,7 +863,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/vypnete_trakcni_odber": {
-        "icon": "iD-ormcz-signal-electricity-power-off",
+        "icon": "iD-ormcz-signal-electricity-vypnete-odber",
         "geometry": [
             "point",
             "vertex"
@@ -884,7 +884,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy": {
-        "icon": "iD-ormcz-signal-electricity-ac",
+        "icon": "iD-ormcz-signal-electricity-ac-25kv",
         "geometry": [
             "point",
             "vertex"
@@ -907,7 +907,7 @@
         "matchScore": 4
     },
     "@rail/signal/electricity/zacatek_jednofazove_trakcni_soustavy_15_kv": {
-        "icon": "iD-ormcz-signal-electricity-ac",
+        "icon": "iD-ormcz-signal-electricity-ac-15kv",
         "geometry": [
             "point",
             "vertex"
@@ -1079,7 +1079,7 @@
         "matchScore": 4
     },
     "@rail/signal/fouling_point/hranice_pro_navrat_ze_sire_trati": {
-        "icon": "iD-ormcz-signal-fouling-point",
+        "icon": "iD-ormcz-signal-fouling-point-return",
         "geometry": [
             "point",
             "vertex"
@@ -1095,6 +1095,7 @@
         ],
         "moreFields": [
             "@rail/signal/fouling_point/duration",
+            "@rail/signal/fouling_point/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1115,6 +1116,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/helper_engine/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1135,6 +1137,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/helper_engine/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1155,6 +1158,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/minor/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1175,6 +1179,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/minor_distant/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1195,6 +1200,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/rack/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1215,6 +1221,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/rack/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1364,6 +1371,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/snowplow/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1385,6 +1393,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/snowplow/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1461,6 +1470,7 @@
             "@rail/signal/station/caption"
         ],
         "moreFields": [
+            "@rail/signal/station/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1502,6 +1512,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/stop/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1572,7 +1583,7 @@
         "matchScore": 4
     },
     "@rail/signal/train_protection/bez_prenosu_kodu_vz": {
-        "icon": "iD-ormcz-signal-train-protection",
+        "icon": "iD-ormcz-signal-train-protection-bez-prenosu",
         "geometry": [
             "point",
             "vertex"
@@ -1587,12 +1598,13 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
     "@rail/signal/train_protection/kod_vz_podle_hlavniho_navestidla": {
-        "icon": "iD-ormcz-signal-train-protection",
+        "icon": "iD-ormcz-signal-train-protection-hlavni",
         "geometry": [
             "point",
             "vertex"
@@ -1607,12 +1619,13 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
     "@rail/signal/train_protection/kod_vz_podle_samostatne_predvesti": {
-        "icon": "iD-ormcz-signal-train-protection",
+        "icon": "iD-ormcz-signal-train-protection-predvest",
         "geometry": [
             "point",
             "vertex"
@@ -1627,12 +1640,13 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
     "@rail/signal/train_protection/prepnete_vz_na_kmitocet_50_hz": {
-        "icon": "iD-ormcz-signal-train-protection",
+        "icon": "iD-ormcz-signal-train-protection-50hz",
         "geometry": [
             "point",
             "vertex"
@@ -1647,12 +1661,13 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
     "@rail/signal/train_protection/prepnete_vz_na_kmitocet_75_hz": {
-        "icon": "iD-ormcz-signal-train-protection",
+        "icon": "iD-ormcz-signal-train-protection-75hz",
         "geometry": [
             "point",
             "vertex"
@@ -1667,6 +1682,7 @@
             "@rail/signal/position"
         ],
         "moreFields": [
+            "@rail/signal/train_protection/shape",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4

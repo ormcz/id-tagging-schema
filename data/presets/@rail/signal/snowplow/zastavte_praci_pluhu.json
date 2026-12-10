@@ -15,6 +15,7 @@
         "@rail/signal/position"
     ],
     "moreFields": [
+        "@rail/signal/snowplow/shape",
         "@rail/signal/catenary_mast"
     ],
     "terms": [

@@ -1,0 +1,14 @@
+{
+    "key": "railway:signal:minor_distant:shape",
+    "type": "combo",
+    "label": "Shape",
+    "strings": {
+        "options": {
+            "circle": "Circle",
+            "triangle": "Triangle"
+        }
+    },
+    "default": "triangle",
+    "autoSuggestions": false,
+    "customValues": false
+}
