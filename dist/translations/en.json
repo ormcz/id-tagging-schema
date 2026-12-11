@@ -7183,6 +7183,14 @@
                         "yes": "Yes"
                     }
                 },
+                "@rail/signal/electricity/turn_direction": {
+                    "label": "Turn Direction",
+                    "options": {
+                        "left": "Left",
+                        "right": "Right",
+                        "through": "Through"
+                    }
+                },
                 "@rail/signal/distant/form": {
                     "label": "Signal form",
                     "options": {

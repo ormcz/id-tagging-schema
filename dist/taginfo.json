@@ -16605,6 +16605,21 @@
             "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
         },
         {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "left",
+            "description": "🄵🅅 Turn Direction: Left"
+        },
+        {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "right",
+            "description": "🄵🅅 Turn Direction: Right"
+        },
+        {
+            "key": "railway:signal:electricity:turn_direction",
+            "value": "through",
+            "description": "🄵🅅 Turn Direction: Through"
+        },
+        {
             "key": "railway:signal:fouling_point:duration",
             "description": "🄵 Duration"
         },

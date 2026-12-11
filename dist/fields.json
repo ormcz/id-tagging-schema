@@ -235,6 +235,17 @@
             "yes"
         ]
     },
+    "@rail/signal/electricity/turn_direction": {
+        "key": "railway:signal:electricity:turn_direction",
+        "type": "semiCombo",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "left",
+            "right",
+            "through"
+        ]
+    },
     "@rail/signal/fouling_point/duration": {
         "key": "railway:signal:fouling_point:duration",
         "type": "text"
