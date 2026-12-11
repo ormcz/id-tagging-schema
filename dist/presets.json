@@ -574,7 +574,6 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_doleva_bez_trakcniho_vedeni",
-            "railway:signal:electricity:turn_direction": "left",
             "railway:signal:electricity:form": "sign"
         },
         "addTags": {
@@ -601,7 +600,6 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_doprava_bez_trakcniho_vedeni",
-            "railway:signal:electricity:turn_direction": "right",
             "railway:signal:electricity:form": "sign"
         },
         "addTags": {
@@ -628,7 +626,6 @@
         "tags": {
             "railway": "signal",
             "railway:signal:electricity": "CZ-D1:kolej_primo_bez_trakcniho_vedeni",
-            "railway:signal:electricity:turn_direction": "through",
             "railway:signal:electricity:form": "sign"
         },
         "addTags": {
