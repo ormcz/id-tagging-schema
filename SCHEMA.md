@@ -9,12 +9,10 @@ A [preset](https://wiki.openstreetmap.org/wiki/Preset) represents a specific typ
 can exist for parks, restaurants, drinking water fountains, buildings, railway tracks,
 and many more feature types.
 
-iD editor preset and field types are defined in [JSON](http://en.wikipedia.org/wiki/JSON)
-files located under the `data/presets` folder.
-
 #### Preset Files
 
-Presets are defined in JSON files located under `data/presets`. They're organized in a
+iD editor presets are defined in [JSON](http://en.wikipedia.org/wiki/JSON)
+files located under the [`data/presets`](data/presets) folder. They're organized in a
 directory hierarchy based on OSM key/value pairs. For example, the preset that matches
 the tag `leisure=park` is in the file `data/presets/leisure/park.json`.
 
@@ -51,12 +49,6 @@ A basic preset is of the form:
     },
     // The geometry types for which this preset is valid.
     // Options are point, vertex, area, line, and relation.
-    // * `vertex` are points that are parts of lines, like the nodes in a road
-    // * `point` are all other nodes like POIs or place nodes
-    // * `line` are ways, except closed ones with tags indicating an area
-    // * `area` are closed ways if tagged with a tag indicating them to be an area
-    // * `area` also matches multipolygon relations
-    // * `relation` represent all other OSM relation types
     "geometry": [
         "point", "area"
     ],
@@ -107,7 +99,7 @@ An array of possible geometry types that a feature must have in order to match t
 * `point`: an OSM node that is not a member of any way
 * `vertex`: an OSM node that is a member of one or more ways
 * `line`: an OSM way that is not an area
-* `area`: an OSM way that is closed/circular (the first and last nodes are the same) or a `type=multipolygon` relation
+* `area`: a) an OSM way that is closed/circular and tagged with a tag indicating it to be an area, or b) a multipolygon relation
 * `relation`: an OSM relation, other than a `type=multipolygon`
 
 Closed ways can be treated as both `line` or `area` geometry. If a preset allows both, iD will add an additional `area=yes` tag when choosing the preset for an area feature.
@@ -159,7 +151,7 @@ Both these properties are arrays of field paths (e.g. `description` or `generato
 user or if a matching tag is present. Note that some fields have a [`prerequisiteTag`](#prerequisitetag)
 property that limits when they will be shown.
 
-A preset can reference the fields of another by using that preset's name contained in
+A preset can reference the fields of another by using that preset's identifier contained in
 brackets, like `{preset}`. For example, `{shop}` in `presets/shop/books.json` references and extends the fields
 of `presets/shop.json`. When subfolders are used, the format is `{shop/books}` to reference the properties of the `shop/books.json`.
 
@@ -182,6 +174,8 @@ Fields for keys that define the preset via `tags` will be inherited only when it
 E.g. in the case above `shop` field is not inherited despite being one of `fields` in `{shop}` preset.
 This can be overwritten by adding the field explicitly like `"fields": [ "shop", "{shop}" ],`
 
+See [here](#Fields) for documentation how fields are defined.
+
 ##### `icon`
 
 An icon representing a preset, e.g. `"icon": "temaki-power_tower"` ([Example](https://github.com/openstreetmap/id-tagging-schema/blob/main/data/presets/power/tower.json)). More information about available icon sets and usage of icons can be found on the [icons subpage](ICONS.md).
@@ -201,8 +195,8 @@ This means that they should be recognized when editing existing data,
 but not be available as an option when adding new features.
 
 By convention, unsearchable presets have filenames that begin with an underscore
-(e.g. `data/presets/landuse/_farm.json`). However, when using the preset name as reference,
-the underscore is omitted (e.g. `{landuse/farm}`).
+(e.g. `data/presets/landuse/_churchyard.json`). However, when using the preset name as reference,
+the underscore is omitted (e.g. `{landuse/churchyard}`).
 
 ##### `matchScore`
 
@@ -232,13 +226,13 @@ Alternatively, `locationSetCrossReference` can be use to reference the `location
 
 ##### `related`
 
-Hints about related presets that are related to this one, can be optionally used for a context-aware handling.
+Optional data to describe how different presets are related to each other. Can be used to improve tagging suggestions.
 
-###### `expectedVertices`
+###### `related.expectedVertices`
 
-A list of preset IDs that are expected to be used as a vertex of this preset, when this preset is used on a line or area. 
+A list of preset IDs that are expected to be used as a vertex of this preset, when this preset is used on a line or area.
 
-For example `power=line` may have
+For example [`power=line`](data/presets/power/line.json) may have
 
 ```json
     "related": {
@@ -292,7 +286,7 @@ For example if `highway/track` and `waterway/stream` intersect and both list `fo
 
 Note: this feature is experimental. Feedback is welcome.
 
-Note: using it for QA would need to be extremely careful. As this lists are being built they will miss for now many valid cases. In addition, there are many unexpected valid cases where QA warning may induce bad edits. This listing is more expected to be useful to show more relevant features when editing and block some changes, rather than encourage removing unexpected cases.
+Note: using it for QA would need to be extremely careful. As these lists are being built they will miss for now many valid cases. In addition, there are many unexpected valid cases where QA warning may induce bad edits. This listing is more expected to be useful to show more relevant features when editing and block some changes, rather than encourage removing unexpected cases.
 
 Note: comments welcome on [possible additional properties to mark those listings as more restrictive](https://github.com/openstreetmap/id-tagging-schema/pull/2454#issuecomment-5190205124).
 
@@ -354,7 +348,7 @@ A full example looks like this:
           { "highway": "*" }
         ],
         "min": 1, // The minimum number of times that this role must appear in the relation.
-        "max": 1 // The maximum number of times that this role must appear in the relation.
+        "max": 1 // The maximum number of times that this role may appear in the relation.
       },
       {
         "role": "via",
@@ -388,7 +382,7 @@ Fields are reusable form elements that can be associated with presets.
 
 #### Field Files
 
-Fields are defined in JSON files located under `data/fields`.
+Fields are defined in JSON files located under [`data/fields`](data/fields).
 
 The field files are typically named according to their associated OSM key.
 For example, the field for the tag `sport=*` is stored in the file
@@ -419,7 +413,7 @@ The complete JSON schema for fields can be found in [`schemas/field.json`](schem
 
 A short description or caption of the field.
 
-A field can optionally reference the label of another by using that field's name contained in brackets, like `{field}`. In which case the field's _terms_ are also automatically sourced from that other field. This is for example useful when there are multiple variants of fields for the same tag, which should all have the same labels.
+A field can optionally reference the label of another by using that field's identifier contained in brackets, like `{field}`. In which case the field's _terms_ are also automatically sourced from that other field. This is for example useful when there are multiple variants of fields for the same tag, which should all have the same labels.
 
 ##### `terms`
 
@@ -467,13 +461,13 @@ A string specifying the UI and behavior of the field. Must be one of the followi
 * `networkCombo` - Dropdown field that helps users pick a route `network` tag (localized for editing location)
 * `semiCombo` - Dropdown field for adding multiple values to a semicolon-delimited list<br/>
 (e.g. `sport=*` -> `soccer;lacrosse;athletics;field_hockey`)
-* `directionalCombo` - Block of dropdowns for adding directional (e.g. `*:left`/`*:right` or `*:forward`/`*:backward`) tags on a linear way. This field was named `cycleway` until [`v5.3.0`](CHANGELOG.md#540). This field type requires that both the `keys` and `key` properties are specified (`key` for the _common_ (e.g. `:both`) subtag of this field and `keys` for the _directional_ (e.g. `:left`/`:right`) subtags).
+* `directionalCombo` - Block of dropdowns for adding directional (e.g. `*:left`/`*:right` or `*:forward`/`*:backward`) tags on a linear way. This field was named `cycleway` before [`v6.0.0`](CHANGELOG.md#600). This field type requires that both the `keys` and `key` properties are specified (`key` for the _common_ (e.g. `:both`) subtag of this field and `keys` for the _directional_ (e.g. `:left`/`:right`) subtags).
 
 
 ###### Checkboxes
 
-* `check` - 3-state checkbox: `yes`, `no`, unknown (no tag)
-* `defaultCheck` - 2-state checkbox where checked produces `yes` and unchecked produces no tag
+* `check` - 3-state checkbox: `yes`, `no`, _unknown_ (no tag)
+* `defaultCheck` - 2-state checkbox where checked produces `yes` and unchecked represents the _default_ state where the tag is not present.
 * `onewayCheck` - 3-state checkbox for `oneway` fields, with extra button for direction switching - editors may also implement special support for [`-1`](https://wiki.openstreetmap.org/wiki/Tag:oneway%3D-1), [`alternating`](https://osm.wiki/Tag:oneway=alternating), and [`reversible`](https://wiki.openstreetmap.org/wiki/Tag:oneway%3Dreversible) values.
 
 ###### Radio Buttons
@@ -507,12 +501,12 @@ The `key` property names the OSM tag key that the field will edit. Some fields, 
 field type | `key` | `keys` | description | example
 ---------- | ----- | ------ | ----------- | -------
 `text`, `number`, `integer`, `email`, `url`, `tel` | :heavy_check_mark: | optional | Optionally, these fields can match multiple tag `keys` of an OSM object: which is useful to support OSM tags which have more than one established tag key like `phone` and `contact:phone`.[^1] | `"key": "phone", "keys": ["phone", "contact:phone"]`
-`address` | :heavy_check_mark: | :heavy_check_mark: | `keys` must contains all possible subtags to be used in the address field and `key` must contain the tag key prefix (e.g. `addr`). | `"key": "addr", "keys": ["addr:city", "addr:street", …]`
+`address` | :heavy_check_mark: | :heavy_check_mark: | `keys` must contain all possible subtags to be used in the address field and `key` must contain the tag key prefix (e.g. `addr`). | `"key": "addr", "keys": ["addr:city", "addr:street", …]`
 `wikipedia`, `wikidata` | :heavy_check_mark: | :heavy_check_mark: | As the values of these two fields should be updated in sync by the editor, the `keys` should always contain both the respective wikipedia and wikidata keys. | `"key": "flag:wikidata", "keys": ["flag:wikidata", "flag:wikipedia"]`
 `directionalCombo` | :heavy_check_mark: | :heavy_check_mark: | For directional fields, the `key` is the tag to use when the OSM feature has the same attributes in both directions, while the `keys` are the two tags for the individual directions. iD considers `key` with and without the `:both` suffix (for example, `cycleway` and `cycleway:both`). | `"key": "cycleway", "keys": ["cycleway:right", "cycleway:left"]`
 `access` | :x: | :heavy_check_mark: | `keys` lists all access tags to consider in the field. | `"keys": ["access", "foot", "bicycle",  …]`
-`localized` | :heavy_check_mark: | :x: | `key` specified the main tag, which will also be used as the tag key prefix for localized versions of the tag (i.e. the `name` field will also display contents of the tags `name:*`). | `"key": "name"`
-`multiCombo` | :heavy_check_mark: | :x: | This field allows to toggle multiple `yes/no` subtags which share a common tag prefix specified in the field's `key`. | `"key": "recycling:"`
+`localized` | :heavy_check_mark: | :x: | `key` specifies the main tag, which will also be used as the tag key prefix for localized versions of the tag (i.e. the `name` field will also display contents of the tags `name:*`). | `"key": "name"`
+`multiCombo` | :heavy_check_mark: | :x: | This field allows toggling multiple `yes/no` subtags which share a common tag prefix specified in the field's `key`. | `"key": "recycling:"`
 `manyCombo` | :x: | :heavy_check_mark: | Similar to the `multiCombo` field, but here the `keys` property contains the full list of OSM tag keys which the options of the field should correspond to. | `"keys": ["hiking", "bicycle", …]`
 `structureRadio` | :x: | :heavy_check_mark: | Like the `radio` field, but operates on multiple tags: Selecting an option will remove the tag for the previously active option. | `"keys": ["bridge", "tunnel", …]`
 `restrictions` | :x: | :x: | A special field which does not operate on tags, therefore does not need `key` or `keys`. |
@@ -527,8 +521,8 @@ appear in the "Add Field" list for all presets
 
 ##### `geometry`
 
-If specified, only show the field for this kind of geometry. Should contain
-one of `point`, `vertex`, `line`, `area`, `relation`.
+If specified, only show the field for this kind of geometry. May
+contain one or more of `point`, `vertex`, `line`, `area`, `relation`.
 
 ##### `default`
 
@@ -552,7 +546,7 @@ associated with building features (but only if drawn as a closed area).
 
 The text which should be shown in a field's input box when no value has been entered yet. This text is shown as a grayed-out text and can be used to give the user some examples of what to enter in the respective field.
 
-A field can optionally reference the placeholder text of another by using that field's name contained in brackets, like `{field}`. In which case the field's _terms_ are also automatically sourced from that other field. This is for example useful when there are multiple variants of fields for the same tag, which should all have the same labels.
+A field can optionally reference the placeholder text of another by using that field's identifier contained in brackets, like `{field}`. This is for example useful when there are multiple variants of fields for the same tag, which should all have the same labels.
 
 ##### `options`
 
@@ -621,11 +615,17 @@ to the different states of the checkbox input element, in the following order:
 _unchecked state_ ([example](https://github.com/openstreetmap/id-tagging-schema/blob/2375a6b/data/fields/parcel_pickup.json))
 2. fields of type `defaultCheck`: _unchecked state_ (must use the option `undefined`), _checked state_ ([example](https://github.com/openstreetmap/id-tagging-schema/blob/2375a6b/data/fields/crossing_raised.json))
 
-The value of each option can be a reference to another field or preset's name. For example:
-```json
+The value of each option can be a reference to another field or preset's identifier. For example:
+```jsonc
   "strings": {
     "options": {
       "portal_crane": "{presets/man_made/crane/portal_crane}",
+
+      // if using title + description, the title can also be a reference:
+      "gantry_crane": {
+        "title": "{presets/man_made/crane/gantry_crane}",
+        "description": "A crane that sits atop a movable gantry"
+      }
     }
   }
 ```
@@ -637,7 +637,7 @@ Some [special](#special) fields define additional strings besides `options`:
 
 ##### `stringsCrossReference`
 
-An optional property to reference to the strings of another field, indicated  by using that field's name contained in brackets, like `{field}`. This is for example useful when there are multiple variants of fields for the same tag, which should all use the same strings. For example:
+An optional property to reference to the strings of another field, indicated by using that field's identifier contained in brackets, like `{field}`. This is for example useful when there are multiple variants of fields for the same tag, which should all use the same strings. For example:
 
 ```json
   "stringsCrossReference": "{sport}",
@@ -697,8 +697,8 @@ An object defining the tags the feature needs before this field will be displaye
 
 And may optionally be combined with one of these properties, but not both:
 
-- `values`: The value(s) that the key must have. For backwards compatibly, `value` can also be used.
-- `valuesNot`: The value(s) that the key must not have. For backwards compatibly, `valueNot` can also be used.
+- `values`: The value(s) that the key must have. For backwards compatibility, `value` can also be used.
+- `valuesNot`: The value(s) that the key must not have. For backwards compatibility, `valueNot` can also be used.
 
 Alternatively, the object may contain a single property:
 
@@ -729,7 +729,7 @@ See the [location-conflation](https://github.com/ideditor/location-conflation) p
 }
 ```
 
-Alternatively, `locationSetCrossReference` can be use to reference the `locationSet` property from another field or preset:
+Alternatively, `locationSetCrossReference` can be used to reference the `locationSet` property from another field or preset:
 ```json
 "locationSetCrossReference": "{fields/crane/type}"
 ```
@@ -765,11 +765,30 @@ For combo and radio fields, the `icons` object might contain the name of icons w
 
 ##### `iconsCrossReference`
 
-An optional property to reference to the icons of another field, indicated  by using that field's name contained in brackets, like `{field}`. This is for example useful when there are multiple variants of fields for the same tag, which should all use the same icons.
+An optional property to reference to the icons of another field, indicated  by using that field's identifier contained in brackets, like `{field}`. This is for example useful when there are multiple variants of fields for the same tag, which should all use the same icons.
+
+##### `reference`
+
+A key and optionally a value to link to the wiki documentation for this field. Only necessary in rare cases.
+
+For example,
+```javascript
+{
+    "key": "sample_collection",
+    "type": "semiCombo",
+    "reference": {
+        "key": "healthcare",
+        "value": "sample_collection"
+    },
+    "label": "Samples"
+}
+```
+
+intentionally directs to [Tag:healthcare=sample_collection](https://wiki.openstreetmap.org/wiki/Tag:healthcare%3Dsample_collection) rather than default [Key:sample_collection](https://wiki.openstreetmap.org/wiki/Key:sample_collection)
 
 ### Deprecations
 
-Use `deprecated.json` ([Example](https://github.com/openstreetmap/id-tagging-schema/blob/main/data/deprecated.json), [Schema](https://github.com/ideditor/schema-builder/blob/main/schemas/deprecated.json)) to specify tag deprecations.
+Use `deprecated.json` ([Example](data/deprecated.json), [Schema](schemas/deprecated.json)) to specify tag deprecations.
 
 Usage example: iD Editor will show an information panel that informs users about deprecated tags and an update-tag-action.
 

@@ -320,6 +320,14 @@ function generateFields(dataDir: string, tstrings: TStrings, searchableFieldIDs:
             references.fields[id].options ||= {};
             references.fields[id].options[prop] ||= {};
             references.fields[id].options[prop][key] = value;
+          } else if (typeof value === 'object' && isReference(value.title)) {
+            references.fields[id] ||= {};
+            references.fields[id].options ||= {};
+            references.fields[id].options[prop] ||= {};
+
+            // title is a reference, description is not
+            references.fields[id].options[prop][key] = { title: value.title };
+            t[prop][key] = { description: value.description };
           } else {
             t[prop][key] = value;
           }
@@ -531,7 +539,9 @@ function generateTranslations(fields: AllFields, presets: AllPresets, tstrings: 
         options['#' + k] = field.key ? `${field.key}=${k}` : `field "${fieldId}" with value "${k}"`;
       } else {
         options[k]['#description'] = `description for ${field.key}=${k}`;
-        options[k]['#title'] = `title for ${field.key}=${k}`;
+        if (options[k].title) {
+           options[k]['#title'] = `title for ${field.key}=${k}`;
+        }
       }
     });
 
@@ -1080,6 +1090,10 @@ function validatePresetFields(presets: AllPresets, fields: AllFields) {
           process.stderr.write('preset not valid as a vertex "' + foreignPresetID + '" referenced in "expectedVertices" array of preset "' + presetID + '" (' + preset.name + ')\n');
           process.stdout.write('\n');
           process.stdout.write(presets[foreignPresetID].geometry.toString());
+          process.exit(1);
+        } else if (presets[foreignPresetID].searchable === false) {
+          process.stderr.write('Unsearchable preset "' + foreignPresetID + '" referenced in "expectedVertices" array of preset "' + presetID + '" (' + preset.name + ') - which does not make sense as unsearchable presets will be never listed in search results\n');
+          process.stdout.write('\n');
           process.exit(1);
         }
       }

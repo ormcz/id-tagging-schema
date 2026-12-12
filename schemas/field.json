@@ -448,7 +448,7 @@
         "iconsCrossReference": {
             "description": "A field can reference icons of another by using that field's identifier contained in brackets, like {field}.",
             "type": "string",
-            "minLength": 1
+            "pattern": "^\\{.+\\}$"
         }
     },
     "additionalProperties": false,
@@ -492,6 +492,7 @@
                         "url",
                         "tel",
                         "text",
+                        "integer",
                         "number"
                     ]
                 }
@@ -518,40 +519,70 @@
             ]
         },
         {
-            "$id": "field-type-with-key-or-keys",
+            "$id": "field-type-with-key-not-keys",
+            "properties": {
+                "type": {
+                    "enum": [
+                        "localized",
+                        "multiCombo",
+                        "check",
+                        "defaultCheck",
+                        "onewayCheck",
+                        "combo",
+                        "semiCombo",
+                        "typeCombo",
+                        "networkCombo",
+                        "radio",
+                        "colour",
+                        "identifier",
+                        "incline",
+                        "inclineDown",
+                        "textarea",
+                        "roadspeed",
+                        "roadheight",
+                        "speedEnd",
+                        "date",
+                        "schedule"
+                    ]
+                }
+            },
+            "allOf": [
+                {
+                    "required": [
+                        "key"
+                    ]
+                },
+                {
+                    "not": {
+                        "required": [
+                            "keys"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "$id": "field-type-without-key-but-with-keys",
+            "properties": {
+                "type": {
+                    "enum": [
+                        "access",
+                        "manyCombo",
+                        "structureRadio"
+                    ]
+                }
+            },
             "allOf": [
                 {
                     "not": {
-                        "properties": {
-                            "type": {
-                                "enum": [
-                                    "restrictions",
-                                    "email",
-                                    "url",
-                                    "tel",
-                                    "text",
-                                    "number",
-                                    "address",
-                                    "wikipedia",
-                                    "wikidata",
-                                    "directionalCombo"
-                                ]
-                            }
-                        }
+                        "required": [
+                            "key"
+                        ]
                     }
                 },
                 {
-                    "oneOf": [
-                        {
-                            "required": [
-                                "key"
-                            ]
-                        },
-                        {
-                            "required": [
-                                "keys"
-                            ]
-                        }
+                    "required": [
+                        "keys"
                     ]
                 }
             ]

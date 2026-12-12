@@ -1144,14 +1144,6 @@
     },
     {
         "old": {
-            "building:level": "*"
-        },
-        "replace": {
-            "building:levels": "$1"
-        }
-    },
-    {
-        "old": {
             "building:material": "Brick"
         },
         "replace": {
@@ -2063,8 +2055,7 @@
         "replace": {
             "tourism": "information",
             "information": "map",
-            "map_type": "topo",
-            "bicyle": "yes"
+            "bicycle": "yes"
         }
     },
     {
@@ -2399,14 +2390,6 @@
     },
     {
         "old": {
-            "leisure": "beach"
-        },
-        "replace": {
-            "natural": "beach"
-        }
-    },
-    {
-        "old": {
             "leisure": "bingo"
         },
         "replace": {
@@ -2684,14 +2667,6 @@
     },
     {
         "old": {
-            "man_made": "well"
-        },
-        "replace": {
-            "man_made": "water_well"
-        }
-    },
-    {
-        "old": {
             "man_made": "winery"
         },
         "replace": {
@@ -2958,11 +2933,13 @@
     },
     {
         "old": {
+            "amenity": "parking",
             "parking": "*",
             "parking:orientation": "*"
         },
         "replace": {
-            "parking": "*",
+            "amenity": "parking",
+            "parking": "$1",
             "orientation": "$2"
         }
     },
@@ -2972,7 +2949,7 @@
             "orientation": "orthogonal"
         },
         "replace": {
-            "parking": "*",
+            "parking": "$1",
             "orientation": "perpendicular"
         }
     },
@@ -3093,7 +3070,7 @@
         "replace": {
             "power": "substation",
             "man_made": "street_cabinet",
-            "street_cabinet": "power"
+            "utility": "power"
         }
     },
     {
@@ -4115,7 +4092,7 @@
         },
         "replace": {
             "substance": "gas",
-            "man_made": "pumping_rig"
+            "man_made": "petroleum_well"
         }
     },
     {
@@ -4145,7 +4122,7 @@
         },
         "replace": {
             "substance": "oil",
-            "man_made": "pumping_rig"
+            "man_made": "petroleum_well"
         }
     },
     {
