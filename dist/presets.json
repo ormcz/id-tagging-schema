@@ -561,6 +561,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -688,6 +689,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -818,6 +820,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -845,6 +848,7 @@
             "@rail/signal/direction",
             "@rail/signal/position",
             "@rail/signal/electricity/for",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -870,6 +874,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -896,6 +901,7 @@
             "@rail/signal/direction",
             "@rail/signal/position",
             "@rail/signal/electricity/frequency",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -921,6 +927,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -946,6 +953,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1054,6 +1062,7 @@
             "@rail/signal/direction",
             "@rail/signal/position",
             "@rail/signal/electricity/catenary_height",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1133,6 +1142,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1158,6 +1168,7 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
+            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4

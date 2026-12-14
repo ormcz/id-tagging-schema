@@ -19,6 +19,7 @@
         "@rail/signal/direction",
         "@rail/signal/position",
         "@rail/signal/electricity/catenary_height",
+        "@rail/signal/electricity/turn_direction",
         "@rail/signal/catenary_mast"
     ],
     "terms": [
