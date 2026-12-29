@@ -12,13 +12,11 @@
     },
     "fields": [
         "@rail/signal/direction",
-        "@rail/signal/position"
-    ],
-    "moreFields": [
-        "@rail/signal/catenary_mast",
+        "@rail/signal/position",
         "@rail/signal/radio/backup",
         "@rail/signal/radio/backup_frequency",
-        "@rail/signal/radio/backup_shape"
+        "@rail/signal/radio/backup_shape",
+        "@rail/signal/catenary_mast"
     ],
     "name": "Začátek tratové rádiové sítě GSM-R",
     "terms": [

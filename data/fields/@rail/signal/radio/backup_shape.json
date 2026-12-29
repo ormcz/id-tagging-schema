@@ -8,7 +8,8 @@
             "rectangle_vertical": "Vertical Rectangle"
         }
     },
-    "prerequisiteTag": {
-        "key": "railway:signal:radio:backup"
+    "companionTag": {
+        "key": "railway:signal:radio:backup",
+        "value": "CZ-D1:prepnete_kanalovou_skupinu"
     }
 }

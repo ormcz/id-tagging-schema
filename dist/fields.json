@@ -338,15 +338,17 @@
     "@rail/signal/radio/backup_frequency": {
         "key": "railway:signal:radio:backup:frequency",
         "type": "text",
-        "prerequisiteTag": {
-            "key": "railway:signal:radio:backup"
+        "companionTag": {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:prepnete_kanalovou_skupinu"
         }
     },
     "@rail/signal/radio/backup_shape": {
         "key": "railway:signal:radio:backup:shape",
         "type": "radio",
-        "prerequisiteTag": {
-            "key": "railway:signal:radio:backup"
+        "companionTag": {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:prepnete_kanalovou_skupinu"
         },
         "options": [
             "rectangle_horizontal",

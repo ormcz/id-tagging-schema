@@ -137,6 +137,13 @@ export interface Field {
    */
   variantValue?: string
   /**
+   * Any field type may declare this: whenever this field ends up with a value, also write `key`=`value` and `key`:form='sign' - lets a dependent field (e.g. the backup radio sign's frequency/shape) imply its own parent toggle is set, instead of requiring the user to check that toggle first. Additive only - clearing this field does not remove the companion tags.
+   */
+  companionTag?: {
+    key: string
+    value: string
+  }
+  /**
    * Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and kept set once any row ever has
    */
   families?: {

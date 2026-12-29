@@ -1422,13 +1422,11 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/radio/shape"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/shape",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape"
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
@@ -1445,13 +1443,11 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
+            "@rail/signal/position",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape"
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
@@ -1470,13 +1466,11 @@
             "@rail/signal/direction",
             "@rail/signal/position",
             "@rail/signal/radio/frequency",
-            "@rail/signal/radio/shape"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/shape",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape"
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
@@ -1493,13 +1487,11 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
+            "@rail/signal/position",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape"
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
@@ -1517,13 +1509,11 @@
         },
         "fields": [
             "@rail/signal/direction",
-            "@rail/signal/position"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
+            "@rail/signal/position",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape"
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
     },
