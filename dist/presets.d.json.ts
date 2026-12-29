@@ -47,6 +47,42 @@ export interface Preset {
    */
   icon?: string
   /**
+   * Ordered rules overriding 'icon' based on the entity's current tags - evaluated top to bottom, the first rule whose key (and value, if given) is present wins; falls back to 'icon' if none match
+   *
+   * @minItems 1
+   */
+  tagIcons?: {
+    /**
+     * Tag key to check for presence
+     */
+    key: string
+    /**
+     * If given, the key's value must equal this exactly; if omitted, any value for the key matches
+     */
+    value?: string
+    /**
+     * Icon to use when this rule matches
+     */
+    icon: string
+  }[]
+  /**
+   * Ordered rules each contributing one icon (unlike 'tagIcons', not just the first match) to a stack of icons reflecting every currently-present sign on this entity, each icon chosen by both which variant is present and its numeric speed value
+   *
+   * @minItems 1
+   */
+  iconStack?: {
+    /**
+     * Tag key identifying the sign variant, e.g. railway:signal:speed_limit:main - its own value selects an icon set via 'variants', and `<key>:speed` supplies the number drawn on it
+     */
+    key: string
+    /**
+     * Map of this key's possible values to the icon-set name to draw the number onto
+     */
+    variants: {
+      [k: string]: string
+    }
+  }[]
+  /**
    * The URL of a remote image that is more specific than 'icon'
    */
   imageURL?: string

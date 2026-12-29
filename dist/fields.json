@@ -442,37 +442,6 @@
             "yes"
         ]
     },
-    "@rail/signal/speed_limit/speed": {
-        "key": "railway:signal:speed_limit:main:speed",
-        "variantValue": "CZ-D1:rychlostnik_n",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit/speed_horni_n": {
-        "key": "railway:signal:speed_limit:fast:speed",
-        "variantValue": "CZ-D1:horni_rychlostnik_n",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit/speed_n_s_pruhy": {
-        "key": "railway:signal:speed_limit:fast:speed",
-        "variantValue": "CZ-D1:rychlostnik_n_s_pruhy",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit/speed_ns": {
-        "key": "railway:signal:speed_limit:tilting:speed",
-        "variantValue": "CZ-D1:rychlostnik_ns",
-        "type": "speedLimitSign",
-        "allowNone": true
-    },
-    "@rail/signal/speed_limit/speed_prechodnost_3": {
-        "key": "railway:signal:speed_limit:lateral_loading:speed",
-        "variantValue": "CZ-D1:rychlostnik_3",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit/speed_r": {
-        "key": "railway:signal:speed_limit:special:speed",
-        "variantValue": "CZ-D1:rychlostnik_r",
-        "type": "speedLimitSign"
-    },
     "@rail/signal/speed_limit/turn_direction": {
         "key": "railway:signal:speed_limit:turn_direction",
         "type": "semiCombo",
@@ -492,32 +461,6 @@
             "yes"
         ]
     },
-    "@rail/signal/speed_limit_distant/speed": {
-        "key": "railway:signal:speed_limit_distant:main:speed",
-        "variantValue": "CZ-D1:predvestnik_n",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit_distant/speed_horni_n": {
-        "key": "railway:signal:speed_limit_distant:fast:speed",
-        "variantValue": "CZ-D1:horni_predvestnik_n",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit_distant/speed_ns": {
-        "key": "railway:signal:speed_limit_distant:tilting:speed",
-        "variantValue": "CZ-D1:predvestnik_ns",
-        "type": "speedLimitSign",
-        "allowNone": true
-    },
-    "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
-        "key": "railway:signal:speed_limit_distant:lateral_loading:speed",
-        "variantValue": "CZ-D1:predvestnik_3",
-        "type": "speedLimitSign"
-    },
-    "@rail/signal/speed_limit_distant/speed_r": {
-        "key": "railway:signal:speed_limit_distant:special:speed",
-        "variantValue": "CZ-D1:predvestnik_r",
-        "type": "speedLimitSign"
-    },
     "@rail/signal/speed_limit_distant/turn_direction": {
         "key": "railway:signal:speed_limit_distant:turn_direction",
         "type": "semiCombo",
@@ -527,6 +470,85 @@
             "left",
             "right",
             "through"
+        ]
+    },
+    "@rail/signal/speed_limit_table": {
+        "type": "speedLimitTable",
+        "families": {
+            "speedLimit": {
+                "key": "railway:signal:speed_limit",
+                "value": "CZ-D1:rychlostnik"
+            },
+            "distant": {
+                "key": "railway:signal:speed_limit_distant",
+                "value": "CZ-D1:predvestnik"
+            }
+        },
+        "rows": [
+            {
+                "label": "NS",
+                "speedLimit": {
+                    "subtype": "tilting",
+                    "variantValue": "CZ-D1:rychlostnik_ns",
+                    "allowNone": true
+                },
+                "distant": {
+                    "subtype": "tilting",
+                    "variantValue": "CZ-D1:predvestnik_ns",
+                    "allowNone": true
+                }
+            },
+            {
+                "label": "3",
+                "speedLimit": {
+                    "subtype": "lateral_loading",
+                    "variantValue": "CZ-D1:rychlostnik_3"
+                },
+                "distant": {
+                    "subtype": "lateral_loading",
+                    "variantValue": "CZ-D1:predvestnik_3"
+                }
+            },
+            {
+                "label": "R",
+                "speedLimit": {
+                    "subtype": "special",
+                    "variantValue": "CZ-D1:rychlostnik_r"
+                },
+                "distant": {
+                    "subtype": "special",
+                    "variantValue": "CZ-D1:predvestnik_r"
+                }
+            },
+            {
+                "label": "N s pruhy",
+                "speedLimit": {
+                    "subtype": "fast",
+                    "variantValue": "CZ-D1:rychlostnik_n_s_pruhy"
+                }
+            },
+            {
+                "label": "Horní N",
+                "speedLimit": {
+                    "subtype": "fast",
+                    "variantValue": "CZ-D1:horni_rychlostnik_n"
+                },
+                "distant": {
+                    "subtype": "fast",
+                    "variantValue": "CZ-D1:horni_predvestnik_n"
+                }
+            },
+            {
+                "label": "N",
+                "speedLimit": {
+                    "subtype": "main",
+                    "variantValue": "CZ-D1:rychlostnik_n"
+                },
+                "distant": {
+                    "subtype": "main",
+                    "variantValue": "CZ-D1:predvestnik_n"
+                }
+            }
         ]
     },
     "@rail/signal/station/caption": {

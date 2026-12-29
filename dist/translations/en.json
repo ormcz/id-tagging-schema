@@ -7355,6 +7355,9 @@
                         "in_track": "In the track"
                     }
                 },
+                "@rail/signal/speed_limit_table": {
+                    "label": "Speed Limit Signs"
+                },
                 "@rail/signal/whistle/crossing_position": {
                     "label": "Nearby Crossing Position(s)",
                     "placeholder": "213.123;213.217"
@@ -7403,22 +7406,6 @@
                         "yes": "Yes"
                     }
                 },
-                "@rail/signal/speed_limit_distant/speed": {
-                    "label": "Speed"
-                },
-                "@rail/signal/speed_limit_distant/speed_horni_n": {
-                    "label": "Speed (Horní N)"
-                },
-                "@rail/signal/speed_limit_distant/speed_ns": {
-                    "label": "Speed (NS)",
-                    "placeholder": "e.g. 120, or \"none\" to mark the end"
-                },
-                "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
-                    "label": "Speed (Class 3 vehicles)"
-                },
-                "@rail/signal/speed_limit_distant/speed_r": {
-                    "label": "Speed (R)"
-                },
                 "@rail/signal/speed_limit_distant/turn_direction": {
                     "label": "Turn Direction",
                     "options": {
@@ -7433,25 +7420,6 @@
                         "undefined": "No",
                         "yes": "Yes"
                     }
-                },
-                "@rail/signal/speed_limit/speed": {
-                    "label": "Speed"
-                },
-                "@rail/signal/speed_limit/speed_horni_n": {
-                    "label": "Speed (Horní N)"
-                },
-                "@rail/signal/speed_limit/speed_n_s_pruhy": {
-                    "label": "Speed (Horní N with stripes)"
-                },
-                "@rail/signal/speed_limit/speed_ns": {
-                    "label": "Speed (NS)",
-                    "placeholder": "e.g. 120, or \"none\" to mark the end"
-                },
-                "@rail/signal/speed_limit/speed_prechodnost_3": {
-                    "label": "Speed (Class 3 vehicles)"
-                },
-                "@rail/signal/speed_limit/speed_r": {
-                    "label": "Speed (R)"
                 },
                 "@rail/signal/speed_limit/turn_direction": {
                     "label": "Turn Direction",
@@ -23736,11 +23704,17 @@
                         "station number"
                     ]
                 },
-                "@rail/signal/speed_limit_distant/predvestnik": {
-                    "name": "Předvěstník"
+                "@rail/signal/speed_limit_distant/rychlostnik_predvestnik": {
+                    "name": "Rychlostník/Předvěstník"
                 },
-                "@rail/signal/speed_limit/rychlostnik": {
-                    "name": "Rychlostník"
+                "@rail/signal/speed_limit/rychlostnik_predvestnik": {
+                    "name": "Rychlostník/Předvěstník",
+                    "terms": [
+                        "rychlostnik",
+                        "predvestnik",
+                        "speed limit sign",
+                        "speed limit distant sign"
+                    ]
                 },
                 "@rail/signal/snowplow/zacnete_praci_pluhu": {
                     "name": "Začněte práci pluhu",
@@ -24062,14 +24036,6 @@
                     "terms": [
                         "distant sign",
                         "cross board"
-                    ]
-                },
-                "@rail/signal/combinations/speed_limit_with_distant": {
-                    "name": "Rychlostník s předvěstníkem",
-                    "terms": [
-                        "speed limit with distant sign",
-                        "rychlostnik",
-                        "predvestnik"
                     ]
                 },
                 "@rail/ptv2/crossover_sz": {

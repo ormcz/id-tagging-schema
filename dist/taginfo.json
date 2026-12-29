@@ -16851,26 +16851,6 @@
             "description": "🄵🅅 Applies Immediately (Locomotive Plate): yes, 🄵🅅 Applies Immediately (Locomotive Plate): Yes"
         },
         {
-            "key": "railway:signal:speed_limit:main:speed",
-            "description": "🄵 Speed"
-        },
-        {
-            "key": "railway:signal:speed_limit:fast:speed",
-            "description": "🄵 Speed (Horní N), 🄵 Speed (Horní N with stripes)"
-        },
-        {
-            "key": "railway:signal:speed_limit:tilting:speed",
-            "description": "🄵 Speed (NS)"
-        },
-        {
-            "key": "railway:signal:speed_limit:lateral_loading:speed",
-            "description": "🄵 Speed (Class 3 vehicles)"
-        },
-        {
-            "key": "railway:signal:speed_limit:special:speed",
-            "description": "🄵 Speed (R)"
-        },
-        {
             "key": "railway:signal:speed_limit:turn_direction",
             "value": "left",
             "description": "🄵🅅 Turn Direction: Left"
@@ -16889,26 +16869,6 @@
             "key": "railway:signal:speed_limit_distant:shortened",
             "value": "yes",
             "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:main:speed",
-            "description": "🄵 Speed"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:fast:speed",
-            "description": "🄵 Speed (Horní N)"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:tilting:speed",
-            "description": "🄵 Speed (NS)"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:lateral_loading:speed",
-            "description": "🄵 Speed (Class 3 vehicles)"
-        },
-        {
-            "key": "railway:signal:speed_limit_distant:special:speed",
-            "description": "🄵 Speed (R)"
         },
         {
             "key": "railway:signal:speed_limit_distant:turn_direction",

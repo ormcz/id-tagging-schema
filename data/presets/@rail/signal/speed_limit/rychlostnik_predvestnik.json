@@ -2,16 +2,16 @@
     "icon": "iD-ormcz-signal-speed-limit-stack",
     "iconStack": [
         {
-            "key": "railway:signal:speed_limit_distant:special",
-            "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
-        },
-        {
             "key": "railway:signal:speed_limit_distant:tilting",
             "variants": { "CZ-D1:predvestnik_ns": "predvestnik-ns" }
         },
         {
             "key": "railway:signal:speed_limit_distant:lateral_loading",
             "variants": { "CZ-D1:predvestnik_3": "predvestnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:special",
+            "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
         },
         {
             "key": "railway:signal:speed_limit_distant:fast",
@@ -22,16 +22,16 @@
             "variants": { "CZ-D1:predvestnik_n": "predvestnik-n" }
         },
         {
-            "key": "railway:signal:speed_limit:special",
-            "variants": { "CZ-D1:rychlostnik_r": "rychlostnik-n" }
-        },
-        {
             "key": "railway:signal:speed_limit:tilting",
             "variants": { "CZ-D1:rychlostnik_ns": "rychlostnik-ns" }
         },
         {
             "key": "railway:signal:speed_limit:lateral_loading",
             "variants": { "CZ-D1:rychlostnik_3": "rychlostnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit:special",
+            "variants": { "CZ-D1:rychlostnik_r": "rychlostnik-n" }
         },
         {
             "key": "railway:signal:speed_limit:fast",

@@ -13,17 +13,6 @@
     },
     "rows": [
         {
-            "label": "R",
-            "speedLimit": {
-                "subtype": "special",
-                "variantValue": "CZ-D1:rychlostnik_r"
-            },
-            "distant": {
-                "subtype": "special",
-                "variantValue": "CZ-D1:predvestnik_r"
-            }
-        },
-        {
             "label": "NS",
             "speedLimit": {
                 "subtype": "tilting",
@@ -37,7 +26,7 @@
             }
         },
         {
-            "label": "(3)",
+            "label": "3",
             "speedLimit": {
                 "subtype": "lateral_loading",
                 "variantValue": "CZ-D1:rychlostnik_3"
@@ -45,6 +34,17 @@
             "distant": {
                 "subtype": "lateral_loading",
                 "variantValue": "CZ-D1:predvestnik_3"
+            }
+        },
+        {
+            "label": "R",
+            "speedLimit": {
+                "subtype": "special",
+                "variantValue": "CZ-D1:rychlostnik_r"
+            },
+            "distant": {
+                "subtype": "special",
+                "variantValue": "CZ-D1:predvestnik_r"
             }
         },
         {

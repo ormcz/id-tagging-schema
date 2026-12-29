@@ -89,7 +89,7 @@
                 "roadspeed",
                 "schedule",
                 "semiCombo",
-                "speedLimitSign",
+                "speedLimitTable",
                 "structureRadio",
                 "tel",
                 "text",
@@ -250,15 +250,56 @@
             "default": 1,
             "type": "integer"
         },
-        "variantValue": {
-            "description": "Fixed sibling tag value to set (alongside `:form=sign`) whenever this field has a value (for speedLimitSign fields)",
-            "type": "string",
-            "minLength": 1
+        "families": {
+            "description": "Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and removed entirely once none do",
+            "type": "object",
+            "additionalProperties": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "value": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "key",
+                    "value"
+                ]
+            }
         },
-        "allowNone": {
-            "description": "Also accept the literal value \"none\" alongside a number (for speedLimitSign fields)",
-            "type": "boolean",
-            "default": false
+        "rows": {
+            "description": "Ordered table rows (for speedLimitTable fields) - one named sign variant per row, with up to one cell per family column; order determines both display and icon-stack priority",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "label": {
+                        "description": "Row label shown in the table's name column",
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "speedLimit": {
+                        "$ref": "#/$defs/speedLimitTableCell"
+                    },
+                    "distant": {
+                        "$ref": "#/$defs/speedLimitTableCell"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "label"
+                ],
+                "anyOf": [
+                    { "required": ["speedLimit"] },
+                    { "required": ["distant"] }
+                ]
+            }
         },
         "prerequisiteTag": {
             "description": "Tagging constraint for showing this field in the editor",
@@ -473,7 +514,8 @@
             "properties": {
                 "type": {
                     "enum": [
-                        "restrictions"
+                        "restrictions",
+                        "speedLimitTable"
                     ]
                 }
             },
@@ -552,7 +594,6 @@
                         "textarea",
                         "roadspeed",
                         "roadheight",
-                        "speedLimitSign",
                         "date",
                         "schedule"
                     ]
@@ -609,6 +650,31 @@
                 "line",
                 "area",
                 "relation"
+            ]
+        },
+        "speedLimitTableCell": {
+            "type": "object",
+            "properties": {
+                "subtype": {
+                    "description": "The subtype suffix for this column's family key, e.g. 'main', 'fast', 'special', 'lateral_loading', 'tilting'",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "variantValue": {
+                    "description": "Fixed CZ-D1 value to set on `<family>:<subtype>` when this cell has a value",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "allowNone": {
+                    "description": "Also accept the literal value \"none\" alongside a number",
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "additionalProperties": false,
+            "required": [
+                "subtype",
+                "variantValue"
             ]
         }
     }

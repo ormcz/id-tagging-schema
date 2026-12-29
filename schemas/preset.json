@@ -75,6 +75,64 @@
             "type": "string",
             "minLength": 1
         },
+        "tagIcons": {
+            "description": "Ordered rules overriding 'icon' based on the entity's current tags - evaluated top to bottom, the first rule whose key (and value, if given) is present wins; falls back to 'icon' if none match",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "description": "Tag key to check for presence",
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "value": {
+                        "description": "If given, the key's value must equal this exactly; if omitted, any value for the key matches",
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "icon": {
+                        "description": "Icon to use when this rule matches",
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "key",
+                    "icon"
+                ]
+            }
+        },
+        "iconStack": {
+            "description": "Ordered rules each contributing one icon (unlike 'tagIcons', not just the first match) to a stack of icons reflecting every currently-present sign on this entity, each icon chosen by both which variant is present and its numeric speed value",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "description": "Tag key identifying the sign variant, e.g. railway:signal:speed_limit:main - its own value selects an icon set via 'variants', and `<key>:speed` supplies the number drawn on it",
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "variants": {
+                        "description": "Map of this key's possible values to the icon-set name to draw the number onto",
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "string",
+                            "minLength": 1
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "key",
+                    "variants"
+                ]
+            }
+        },
         "imageURL": {
             "description": "The URL of a remote image that is more specific than 'icon'",
             "type": "string",
