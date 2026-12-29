@@ -276,7 +276,7 @@
             ]
         },
         "families": {
-            "description": "Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and kept set once any row ever has",
+            "description": "Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - whenever at least one value is present in the table, each family's 'key' is kept set to 'value' iff its column has a value (suppressed when the table has no values left)",
             "type": "object",
             "additionalProperties": {
                 "type": "object",
