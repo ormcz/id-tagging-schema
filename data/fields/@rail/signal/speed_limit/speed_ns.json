@@ -1,8 +1,8 @@
 {
-    "key": "railway:signal:speed_limit:speed:ns",
-    "type": "speedEnd",
-    "minValue": 5,
-    "increment": 5,
+    "key": "railway:signal:speed_limit:tilting:speed",
+    "variantValue": "CZ-D1:rychlostnik_ns",
+    "type": "speedLimitSign",
+    "allowNone": true,
     "label": "Speed (NS)",
-    "placeholder": "e.g. 120, or \"end\""
+    "placeholder": "e.g. 120, or \"none\" to mark the end"
 }

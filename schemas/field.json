@@ -83,12 +83,13 @@
                 "number",
                 "onewayCheck",
                 "radio",
+                "radioVariant",
                 "restrictions",
                 "roadheight",
                 "roadspeed",
                 "schedule",
                 "semiCombo",
-                "speedEnd",
+                "speedLimitSign",
                 "structureRadio",
                 "tel",
                 "text",
@@ -248,6 +249,16 @@
             "minimum": 1,
             "default": 1,
             "type": "integer"
+        },
+        "variantValue": {
+            "description": "Fixed sibling tag value to set (alongside `:form=sign`) whenever this field has a value (for speedLimitSign fields)",
+            "type": "string",
+            "minLength": 1
+        },
+        "allowNone": {
+            "description": "Also accept the literal value \"none\" alongside a number (for speedLimitSign fields)",
+            "type": "boolean",
+            "default": false
         },
         "prerequisiteTag": {
             "description": "Tagging constraint for showing this field in the editor",
@@ -533,6 +544,7 @@
                         "typeCombo",
                         "networkCombo",
                         "radio",
+                        "radioVariant",
                         "colour",
                         "identifier",
                         "incline",
@@ -540,7 +552,7 @@
                         "textarea",
                         "roadspeed",
                         "roadheight",
-                        "speedEnd",
+                        "speedLimitSign",
                         "date",
                         "schedule"
                     ]

@@ -1,0 +1,31 @@
+{
+    "icon": "temaki-radio",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:radio": "CZ-D1:prepnete_kanalovou_skupinu",
+        "railway:signal:radio:form": "sign"
+    },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/radio/frequency",
+        "@rail/signal/radio/shape"
+    ],
+    "moreFields": [
+        "@rail/signal/catenary_mast",
+        "@rail/signal/radio/backup",
+        "@rail/signal/radio/backup_frequency",
+        "@rail/signal/radio/backup_shape",
+        "@rail/signal/radio/backup_caption"
+    ],
+    "name": "Přepněte kanálovou skupinu",
+    "terms": [
+        "switch channel group",
+        "radio sign"
+    ],
+    "matchScore": 4
+}

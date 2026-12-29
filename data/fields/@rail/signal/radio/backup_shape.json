@@ -1,0 +1,18 @@
+{
+    "key": "railway:signal:radio:backup:shape",
+    "type": "radio",
+    "label": "Backup Shape",
+    "strings": {
+        "options": {
+            "rectangle_horizontal": "Horizontal Rectangle",
+            "rectangle_vertical": "Vertical Rectangle"
+        }
+    },
+    "prerequisiteTag": {
+        "key": "railway:signal:radio:backup",
+        "values": [
+            "CZ-D1:prepnete_kanalovou_skupinu",
+            "CZ-D1:konec_analogove_tratove_radiove_site"
+        ]
+    }
+}

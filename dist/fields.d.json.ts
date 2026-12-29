@@ -35,7 +35,7 @@ export interface Field {
   /**
    * Type of field
    */
-  type: ("access" | "address" | "check" | "colour" | "combo" | "date" | "defaultCheck" | "directionalCombo" | "email" | "identifier" | "incline" | "inclineDown" | "integer" | "lanes" | "localized" | "manyCombo" | "multiCombo" | "networkCombo" | "number" | "onewayCheck" | "radio" | "restrictions" | "roadheight" | "roadspeed" | "schedule" | "semiCombo" | "speedEnd" | "structureRadio" | "tel" | "text" | "textarea" | "typeCombo" | "url" | "wikidata" | "wikipedia")
+  type: ("access" | "address" | "check" | "colour" | "combo" | "date" | "defaultCheck" | "directionalCombo" | "email" | "identifier" | "incline" | "inclineDown" | "integer" | "lanes" | "localized" | "manyCombo" | "multiCombo" | "networkCombo" | "number" | "onewayCheck" | "radio" | "radioVariant" | "restrictions" | "roadheight" | "roadspeed" | "schedule" | "semiCombo" | "speedLimitSign" | "structureRadio" | "tel" | "text" | "textarea" | "typeCombo" | "url" | "wikidata" | "wikipedia")
   /**
    * English label for the field caption. A field can reference the label of another by using that field's identifier contained in brackets (e.g. {field}), in which case also the field's terms will be referenced from that field.
    */
@@ -132,6 +132,14 @@ export interface Field {
    * The amount the stepper control should add or subtract (for number and integer fields)
    */
   increment?: number
+  /**
+   * Fixed sibling tag value to set (alongside `:form=sign`) whenever this field has a value (for speedLimitSign fields)
+   */
+  variantValue?: string
+  /**
+   * Also accept the literal value "none" alongside a number (for speedLimitSign fields)
+   */
+  allowNone?: boolean
   /**
    * Tagging constraint for showing this field in the editor
    */

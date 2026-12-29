@@ -6,8 +6,7 @@
     ],
     "tags": {
         "railway": "signal",
-        "railway:signal:speed_limit": "CZ-D1:rychlostnik",
-        "railway:signal:speed_limit:form": "sign"
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik"
     },
     "fields": [
         "@rail/signal/direction",

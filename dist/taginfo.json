@@ -16760,6 +16760,51 @@
             "description": "🄵 Position (in respect to the osm way)"
         },
         {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:prepnete_kanalovou_skupinu",
+            "description": "🄵🅅 Backup Radio Sign: Switch Channel Group"
+        },
+        {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:konec_analogove_tratove_radiove_site",
+            "description": "🄵🅅 Backup Radio Sign: End of Analog Network"
+        },
+        {
+            "key": "railway:signal:radio:backup",
+            "value": "ETCS:gsm-r_network_border",
+            "description": "🄵🅅 Backup Radio Sign: Start of GSM-R Network"
+        },
+        {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci",
+            "description": "🄵🅅 Backup Radio Sign: Prepare GSM-R for Registration"
+        },
+        {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:konec_tratove_radiove_site_gsm-r",
+            "description": "🄵🅅 Backup Radio Sign: End of GSM-R Network"
+        },
+        {
+            "key": "railway:signal:radio:backup:caption",
+            "description": "🄵 Backup Caption"
+        },
+        {
+            "key": "railway:signal:radio:backup:frequency",
+            "description": "🄵 Backup Channel Group Number"
+        },
+        {
+            "key": "railway:signal:radio:backup:shape",
+            "description": "🄵 Backup Shape"
+        },
+        {
+            "key": "railway:signal:radio:frequency",
+            "description": "🄵 Channel Group Number"
+        },
+        {
+            "key": "railway:signal:radio:shape",
+            "description": "🄵 Shape"
+        },
+        {
             "key": "railway:signal:shunting:form",
             "value": "light",
             "description": "🄵🅅 Signal form: Light"
@@ -16806,27 +16851,23 @@
             "description": "🄵🅅 Applies Immediately (Locomotive Plate): yes, 🄵🅅 Applies Immediately (Locomotive Plate): Yes"
         },
         {
-            "key": "railway:signal:speed_limit:speed",
+            "key": "railway:signal:speed_limit:main:speed",
             "description": "🄵 Speed"
         },
         {
-            "key": "railway:signal:speed_limit:speed:horni_n",
-            "description": "🄵 Speed (Horní N)"
+            "key": "railway:signal:speed_limit:fast:speed",
+            "description": "🄵 Speed (Horní N), 🄵 Speed (Horní N with stripes)"
         },
         {
-            "key": "railway:signal:speed_limit:speed:n_s_pruhy",
-            "description": "🄵 Speed (N with stripes)"
-        },
-        {
-            "key": "railway:signal:speed_limit:speed:ns",
+            "key": "railway:signal:speed_limit:tilting:speed",
             "description": "🄵 Speed (NS)"
         },
         {
-            "key": "railway:signal:speed_limit:speed:prechodnost_3",
+            "key": "railway:signal:speed_limit:lateral_loading:speed",
             "description": "🄵 Speed (Class 3 vehicles)"
         },
         {
-            "key": "railway:signal:speed_limit:speed:r",
+            "key": "railway:signal:speed_limit:special:speed",
             "description": "🄵 Speed (R)"
         },
         {
@@ -16850,23 +16891,23 @@
             "description": "🄵🅅 Shortened Braking Distance: yes, 🄵🅅 Shortened Braking Distance: Yes"
         },
         {
-            "key": "railway:signal:speed_limit_distant:speed",
+            "key": "railway:signal:speed_limit_distant:main:speed",
             "description": "🄵 Speed"
         },
         {
-            "key": "railway:signal:speed_limit_distant:speed:horni_n",
+            "key": "railway:signal:speed_limit_distant:fast:speed",
             "description": "🄵 Speed (Horní N)"
         },
         {
-            "key": "railway:signal:speed_limit_distant:speed:ns",
+            "key": "railway:signal:speed_limit_distant:tilting:speed",
             "description": "🄵 Speed (NS)"
         },
         {
-            "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
+            "key": "railway:signal:speed_limit_distant:lateral_loading:speed",
             "description": "🄵 Speed (Class 3 vehicles)"
         },
         {
-            "key": "railway:signal:speed_limit_distant:speed:r",
+            "key": "railway:signal:speed_limit_distant:special:speed",
             "description": "🄵 Speed (R)"
         },
         {

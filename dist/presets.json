@@ -561,7 +561,6 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -689,7 +688,6 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1062,7 +1060,6 @@
             "@rail/signal/direction",
             "@rail/signal/position",
             "@rail/signal/electricity/catenary_height",
-            "@rail/signal/electricity/turn_direction",
             "@rail/signal/catenary_mast"
         ],
         "matchScore": 4
@@ -1321,6 +1318,130 @@
         ],
         "matchScore": 4
     },
+    "@rail/signal/radio/konec_analogove_tratove_radiove_site": {
+        "icon": "temaki-radio",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:radio": "CZ-D1:konec_analogove_tratove_radiove_site",
+            "railway:signal:radio:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/radio/shape"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/backup",
+            "@rail/signal/radio/backup_frequency",
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/radio/backup_caption"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/radio/konec_tratove_radiove_site_gsm-r": {
+        "icon": "temaki-radio",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:radio": "CZ-D1:konec_tratove_radiove_site_gsm-r",
+            "railway:signal:radio:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/backup",
+            "@rail/signal/radio/backup_frequency",
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/radio/backup_caption"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/radio/prepnete_kanalovou_skupinu": {
+        "icon": "temaki-radio",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:radio": "CZ-D1:prepnete_kanalovou_skupinu",
+            "railway:signal:radio:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/radio/frequency",
+            "@rail/signal/radio/shape"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/backup",
+            "@rail/signal/radio/backup_frequency",
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/radio/backup_caption"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/radio/pripravte_radiove_zarizeni_gsm-r_k_registraci": {
+        "icon": "temaki-radio",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:radio": "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci",
+            "railway:signal:radio:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/backup",
+            "@rail/signal/radio/backup_frequency",
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/radio/backup_caption"
+        ],
+        "matchScore": 4
+    },
+    "@rail/signal/radio/zacatek_tratove_radiove_site_gsm-r": {
+        "icon": "temaki-radio",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:radio": "ETCS:gsm-r_network_border",
+            "railway:signal:radio:caption": "CZ",
+            "railway:signal:radio:form": "sign"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/radio/backup",
+            "@rail/signal/radio/backup_frequency",
+            "@rail/signal/radio/backup_shape",
+            "@rail/signal/radio/backup_caption"
+        ],
+        "matchScore": 4
+    },
     "@rail/signal/shunting/hranice_obvodu_nakladiste_nebo_vlecky": {
         "icon": "iD-ormcz-signal-shunting-boundary",
         "geometry": [
@@ -1498,8 +1619,7 @@
         ],
         "tags": {
             "railway": "signal",
-            "railway:signal:speed_limit": "CZ-D1:rychlostnik",
-            "railway:signal:speed_limit:form": "sign"
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik"
         },
         "fields": [
             "@rail/signal/direction",
@@ -1526,8 +1646,7 @@
         ],
         "tags": {
             "railway": "signal",
-            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik",
-            "railway:signal:speed_limit_distant:form": "sign"
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
         },
         "fields": [
             "@rail/signal/direction",

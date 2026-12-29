@@ -1,9 +1,6 @@
 {
-    "key": "railway:signal:speed_limit:speed:r",
-    "type": "roadspeed",
-    "minValue": 5,
-    "increment": 5,
-    "label": "Speed (R)",
-    "autoSuggestions": false,
-    "customValues": true
+    "key": "railway:signal:speed_limit:special:speed",
+    "variantValue": "CZ-D1:rychlostnik_r",
+    "type": "speedLimitSign",
+    "label": "Speed (R)"
 }

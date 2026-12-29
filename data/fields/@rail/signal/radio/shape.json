@@ -1,0 +1,11 @@
+{
+    "key": "railway:signal:radio:shape",
+    "type": "radio",
+    "label": "Shape",
+    "strings": {
+        "options": {
+            "rectangle_horizontal": "Horizontal Rectangle",
+            "rectangle_vertical": "Vertical Rectangle"
+        }
+    }
+}

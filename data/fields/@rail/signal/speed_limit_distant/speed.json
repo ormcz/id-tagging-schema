@@ -1,9 +1,6 @@
 {
-    "key": "railway:signal:speed_limit_distant:speed",
-    "type": "roadspeed",
-    "minValue": 10,
-    "increment": 10,
-    "label": "Speed",
-    "autoSuggestions": false,
-    "customValues": true
+    "key": "railway:signal:speed_limit_distant:main:speed",
+    "variantValue": "CZ-D1:predvestnik_n",
+    "type": "speedLimitSign",
+    "label": "Speed"
 }

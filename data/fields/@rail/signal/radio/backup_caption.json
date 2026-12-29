@@ -1,0 +1,10 @@
+{
+    "key": "railway:signal:radio:backup:caption",
+    "type": "text",
+    "label": "Backup Caption",
+    "placeholder": "CZ",
+    "prerequisiteTag": {
+        "key": "railway:signal:radio:backup",
+        "value": "ETCS:gsm-r_network_border"
+    }
+}

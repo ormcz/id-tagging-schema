@@ -6,8 +6,7 @@
     ],
     "tags": {
         "railway": "signal",
-        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik",
-        "railway:signal:speed_limit_distant:form": "sign"
+        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
     },
     "fields": [
         "@rail/signal/direction",

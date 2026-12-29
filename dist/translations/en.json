@@ -7411,7 +7411,7 @@
                 },
                 "@rail/signal/speed_limit_distant/speed_ns": {
                     "label": "Speed (NS)",
-                    "placeholder": "e.g. 120, or \"end\""
+                    "placeholder": "e.g. 120, or \"none\" to mark the end"
                 },
                 "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
                     "label": "Speed (Class 3 vehicles)"
@@ -7441,11 +7441,11 @@
                     "label": "Speed (Horní N)"
                 },
                 "@rail/signal/speed_limit/speed_n_s_pruhy": {
-                    "label": "Speed (N with stripes)"
+                    "label": "Speed (Horní N with stripes)"
                 },
                 "@rail/signal/speed_limit/speed_ns": {
                     "label": "Speed (NS)",
-                    "placeholder": "e.g. 120, or \"end\""
+                    "placeholder": "e.g. 120, or \"none\" to mark the end"
                 },
                 "@rail/signal/speed_limit/speed_prechodnost_3": {
                     "label": "Speed (Class 3 vehicles)"
@@ -7499,6 +7499,42 @@
                     "options": {
                         "post": "Post",
                         "plate": "Metal Plate"
+                    }
+                },
+                "@rail/signal/radio/backup": {
+                    "label": "Backup Radio Sign",
+                    "options": {
+                        "CZ-D1:prepnete_kanalovou_skupinu": "Switch Channel Group",
+                        "CZ-D1:konec_analogove_tratove_radiove_site": "End of Analog Network",
+                        "ETCS:gsm-r_network_border": "Start of GSM-R Network",
+                        "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci": "Prepare GSM-R for Registration",
+                        "CZ-D1:konec_tratove_radiove_site_gsm-r": "End of GSM-R Network"
+                    }
+                },
+                "@rail/signal/radio/backup_caption": {
+                    "label": "Backup Caption",
+                    "placeholder": "CZ"
+                },
+                "@rail/signal/radio/backup_frequency": {
+                    "label": "Backup Channel Group Number",
+                    "placeholder": "e.g. S09"
+                },
+                "@rail/signal/radio/backup_shape": {
+                    "label": "Backup Shape",
+                    "options": {
+                        "rectangle_horizontal": "Horizontal Rectangle",
+                        "rectangle_vertical": "Vertical Rectangle"
+                    }
+                },
+                "@rail/signal/radio/frequency": {
+                    "label": "Channel Group Number",
+                    "placeholder": "e.g. S09"
+                },
+                "@rail/signal/radio/shape": {
+                    "label": "Shape",
+                    "options": {
+                        "rectangle_horizontal": "Horizontal Rectangle",
+                        "rectangle_vertical": "Vertical Rectangle"
                     }
                 },
                 "@rail/signal/minor_distant/shape": {
@@ -23766,6 +23802,41 @@
                     "terms": [
                         "shunting prohibited",
                         "no shunting"
+                    ]
+                },
+                "@rail/signal/radio/konec_analogove_tratove_radiove_site": {
+                    "name": "Konec analogové traťové rádiové sítě",
+                    "terms": [
+                        "end of analog radio network",
+                        "radio sign"
+                    ]
+                },
+                "@rail/signal/radio/konec_tratove_radiove_site_gsm-r": {
+                    "name": "Konec tratové rádiové sítě GSM-R",
+                    "terms": [
+                        "end of gsm-r network",
+                        "radio sign"
+                    ]
+                },
+                "@rail/signal/radio/prepnete_kanalovou_skupinu": {
+                    "name": "Přepněte kanálovou skupinu",
+                    "terms": [
+                        "switch channel group",
+                        "radio sign"
+                    ]
+                },
+                "@rail/signal/radio/pripravte_radiove_zarizeni_gsm-r_k_registraci": {
+                    "name": "Připravte rádiové zařízení GSM-R k registraci",
+                    "terms": [
+                        "prepare gsm-r radio device for registration",
+                        "radio sign"
+                    ]
+                },
+                "@rail/signal/radio/zacatek_tratove_radiove_site_gsm-r": {
+                    "name": "Začátek tratové rádiové sítě GSM-R",
+                    "terms": [
+                        "start of gsm-r network",
+                        "radio sign"
                     ]
                 },
                 "@rail/signal/rack/konec_ozubnice": {

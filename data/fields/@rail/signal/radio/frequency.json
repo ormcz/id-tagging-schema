@@ -1,0 +1,6 @@
+{
+    "key": "railway:signal:radio:frequency",
+    "type": "text",
+    "label": "Channel Group Number",
+    "placeholder": "e.g. S09"
+}

@@ -1,0 +1,29 @@
+{
+    "icon": "temaki-radio",
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:radio": "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci",
+        "railway:signal:radio:form": "sign"
+    },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position"
+    ],
+    "moreFields": [
+        "@rail/signal/catenary_mast",
+        "@rail/signal/radio/backup",
+        "@rail/signal/radio/backup_frequency",
+        "@rail/signal/radio/backup_shape",
+        "@rail/signal/radio/backup_caption"
+    ],
+    "name": "Připravte rádiové zařízení GSM-R k registraci",
+    "terms": [
+        "prepare GSM-R radio device for registration",
+        "radio sign"
+    ],
+    "matchScore": 4
+}

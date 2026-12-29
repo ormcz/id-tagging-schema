@@ -1,9 +1,6 @@
 {
-    "key": "railway:signal:speed_limit:speed:prechodnost_3",
-    "type": "roadspeed",
-    "minValue": 5,
-    "increment": 5,
-    "label": "Speed (Class 3 vehicles)",
-    "autoSuggestions": false,
-    "customValues": true
+    "key": "railway:signal:speed_limit:lateral_loading:speed",
+    "variantValue": "CZ-D1:rychlostnik_3",
+    "type": "speedLimitSign",
+    "label": "Speed (Class 3 vehicles)"
 }

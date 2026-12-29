@@ -1,0 +1,10 @@
+{
+    "key": "railway:signal:radio:backup:frequency",
+    "type": "text",
+    "label": "Backup Channel Group Number",
+    "placeholder": "e.g. S09",
+    "prerequisiteTag": {
+        "key": "railway:signal:radio:backup",
+        "value": "CZ-D1:prepnete_kanalovou_skupinu"
+    }
+}

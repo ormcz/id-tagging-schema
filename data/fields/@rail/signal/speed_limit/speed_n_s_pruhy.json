@@ -1,9 +1,6 @@
 {
-    "key": "railway:signal:speed_limit:speed:n_s_pruhy",
-    "type": "roadspeed",
-    "minValue": 5,
-    "increment": 5,
-    "label": "Speed (N with stripes)",
-    "autoSuggestions": false,
-    "customValues": true
+    "key": "railway:signal:speed_limit:fast:speed",
+    "variantValue": "CZ-D1:rychlostnik_n_s_pruhy",
+    "type": "speedLimitSign",
+    "label": "Speed (Horní N with stripes)"
 }

@@ -326,6 +326,62 @@
             "in_track"
         ]
     },
+    "@rail/signal/radio/backup": {
+        "key": "railway:signal:radio:backup",
+        "type": "radioVariant",
+        "autoSuggestions": false,
+        "customValues": false,
+        "options": [
+            "CZ-D1:prepnete_kanalovou_skupinu",
+            "CZ-D1:konec_analogove_tratove_radiove_site",
+            "ETCS:gsm-r_network_border",
+            "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci",
+            "CZ-D1:konec_tratove_radiove_site_gsm-r"
+        ]
+    },
+    "@rail/signal/radio/backup_caption": {
+        "key": "railway:signal:radio:backup:caption",
+        "type": "text",
+        "prerequisiteTag": {
+            "key": "railway:signal:radio:backup",
+            "value": "ETCS:gsm-r_network_border"
+        }
+    },
+    "@rail/signal/radio/backup_frequency": {
+        "key": "railway:signal:radio:backup:frequency",
+        "type": "text",
+        "prerequisiteTag": {
+            "key": "railway:signal:radio:backup",
+            "value": "CZ-D1:prepnete_kanalovou_skupinu"
+        }
+    },
+    "@rail/signal/radio/backup_shape": {
+        "key": "railway:signal:radio:backup:shape",
+        "type": "radio",
+        "prerequisiteTag": {
+            "key": "railway:signal:radio:backup",
+            "values": [
+                "CZ-D1:prepnete_kanalovou_skupinu",
+                "CZ-D1:konec_analogove_tratove_radiove_site"
+            ]
+        },
+        "options": [
+            "rectangle_horizontal",
+            "rectangle_vertical"
+        ]
+    },
+    "@rail/signal/radio/frequency": {
+        "key": "railway:signal:radio:frequency",
+        "type": "text"
+    },
+    "@rail/signal/radio/shape": {
+        "key": "railway:signal:radio:shape",
+        "type": "radio",
+        "options": [
+            "rectangle_horizontal",
+            "rectangle_vertical"
+        ]
+    },
     "@rail/signal/shunting/form": {
         "key": "railway:signal:shunting:form",
         "type": "combo",
@@ -387,50 +443,35 @@
         ]
     },
     "@rail/signal/speed_limit/speed": {
-        "key": "railway:signal:speed_limit:speed",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit:main:speed",
+        "variantValue": "CZ-D1:rychlostnik_n",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit/speed_horni_n": {
-        "key": "railway:signal:speed_limit:speed:horni_n",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit:fast:speed",
+        "variantValue": "CZ-D1:horni_rychlostnik_n",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit/speed_n_s_pruhy": {
-        "key": "railway:signal:speed_limit:speed:n_s_pruhy",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit:fast:speed",
+        "variantValue": "CZ-D1:rychlostnik_n_s_pruhy",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit/speed_ns": {
-        "key": "railway:signal:speed_limit:speed:ns",
-        "type": "speedEnd",
-        "minValue": 5,
-        "increment": 5
+        "key": "railway:signal:speed_limit:tilting:speed",
+        "variantValue": "CZ-D1:rychlostnik_ns",
+        "type": "speedLimitSign",
+        "allowNone": true
     },
     "@rail/signal/speed_limit/speed_prechodnost_3": {
-        "key": "railway:signal:speed_limit:speed:prechodnost_3",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit:lateral_loading:speed",
+        "variantValue": "CZ-D1:rychlostnik_3",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit/speed_r": {
-        "key": "railway:signal:speed_limit:speed:r",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit:special:speed",
+        "variantValue": "CZ-D1:rychlostnik_r",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit/turn_direction": {
         "key": "railway:signal:speed_limit:turn_direction",
@@ -452,42 +493,30 @@
         ]
     },
     "@rail/signal/speed_limit_distant/speed": {
-        "key": "railway:signal:speed_limit_distant:speed",
-        "type": "roadspeed",
-        "minValue": 10,
-        "increment": 10,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit_distant:main:speed",
+        "variantValue": "CZ-D1:predvestnik_n",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit_distant/speed_horni_n": {
-        "key": "railway:signal:speed_limit_distant:speed:horni_n",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit_distant:fast:speed",
+        "variantValue": "CZ-D1:horni_predvestnik_n",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit_distant/speed_ns": {
-        "key": "railway:signal:speed_limit_distant:speed:ns",
-        "type": "speedEnd",
-        "minValue": 10,
-        "increment": 10
+        "key": "railway:signal:speed_limit_distant:tilting:speed",
+        "variantValue": "CZ-D1:predvestnik_ns",
+        "type": "speedLimitSign",
+        "allowNone": true
     },
     "@rail/signal/speed_limit_distant/speed_prechodnost_3": {
-        "key": "railway:signal:speed_limit_distant:speed:prechodnost_3",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit_distant:lateral_loading:speed",
+        "variantValue": "CZ-D1:predvestnik_3",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit_distant/speed_r": {
-        "key": "railway:signal:speed_limit_distant:speed:r",
-        "type": "roadspeed",
-        "minValue": 5,
-        "increment": 5,
-        "autoSuggestions": false,
-        "customValues": true
+        "key": "railway:signal:speed_limit_distant:special:speed",
+        "variantValue": "CZ-D1:predvestnik_r",
+        "type": "speedLimitSign"
     },
     "@rail/signal/speed_limit_distant/turn_direction": {
         "key": "railway:signal:speed_limit_distant:turn_direction",
