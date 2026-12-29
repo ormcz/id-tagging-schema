@@ -1,8 +1,0 @@
-{
-    "key": "railway:signal:speed_limit_distant:tilting:speed",
-    "variantValue": "CZ-D1:predvestnik_ns",
-    "type": "speedLimitSign",
-    "allowNone": true,
-    "label": "Speed (NS)",
-    "placeholder": "e.g. 120, or \"none\" to mark the end"
-}

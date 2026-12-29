@@ -1,0 +1,80 @@
+{
+    "type": "speedLimitTable",
+    "label": "Speed Limit Signs",
+    "families": {
+        "speedLimit": {
+            "key": "railway:signal:speed_limit",
+            "value": "CZ-D1:rychlostnik"
+        },
+        "distant": {
+            "key": "railway:signal:speed_limit_distant",
+            "value": "CZ-D1:predvestnik"
+        }
+    },
+    "rows": [
+        {
+            "label": "R",
+            "speedLimit": {
+                "subtype": "special",
+                "variantValue": "CZ-D1:rychlostnik_r"
+            },
+            "distant": {
+                "subtype": "special",
+                "variantValue": "CZ-D1:predvestnik_r"
+            }
+        },
+        {
+            "label": "NS",
+            "speedLimit": {
+                "subtype": "tilting",
+                "variantValue": "CZ-D1:rychlostnik_ns",
+                "allowNone": true
+            },
+            "distant": {
+                "subtype": "tilting",
+                "variantValue": "CZ-D1:predvestnik_ns",
+                "allowNone": true
+            }
+        },
+        {
+            "label": "(3)",
+            "speedLimit": {
+                "subtype": "lateral_loading",
+                "variantValue": "CZ-D1:rychlostnik_3"
+            },
+            "distant": {
+                "subtype": "lateral_loading",
+                "variantValue": "CZ-D1:predvestnik_3"
+            }
+        },
+        {
+            "label": "N s pruhy",
+            "speedLimit": {
+                "subtype": "fast",
+                "variantValue": "CZ-D1:rychlostnik_n_s_pruhy"
+            }
+        },
+        {
+            "label": "Horní N",
+            "speedLimit": {
+                "subtype": "fast",
+                "variantValue": "CZ-D1:horni_rychlostnik_n"
+            },
+            "distant": {
+                "subtype": "fast",
+                "variantValue": "CZ-D1:horni_predvestnik_n"
+            }
+        },
+        {
+            "label": "N",
+            "speedLimit": {
+                "subtype": "main",
+                "variantValue": "CZ-D1:rychlostnik_n"
+            },
+            "distant": {
+                "subtype": "main",
+                "variantValue": "CZ-D1:predvestnik_n"
+            }
+        }
+    ]
+}

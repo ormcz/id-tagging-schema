@@ -1,6 +1,0 @@
-{
-    "key": "railway:signal:speed_limit:lateral_loading:speed",
-    "variantValue": "CZ-D1:rychlostnik_3",
-    "type": "speedLimitSign",
-    "label": "Speed (Class 3 vehicles)"
-}
