@@ -1,0 +1,52 @@
+{
+    "icon": "iD-ormcz-signal-speed-predvestnik-n-unknown",
+    "iconStack": [
+        {
+            "key": "railway:signal:speed_limit_distant:tilting",
+            "variants": { "CZ-D1:predvestnik_ns": "predvestnik-ns" }
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:lateral_loading",
+            "variants": { "CZ-D1:predvestnik_3": "predvestnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:special",
+            "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:fast",
+            "variants": { "CZ-D1:horni_predvestnik_n": "predvestnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit_distant:main",
+            "variants": { "CZ-D1:predvestnik_n": "predvestnik-n" }
+        }
+    ],
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+    },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+    },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/speed_limit_table",
+        "@rail/signal/speed_limit_distant/shortened",
+        "@rail/signal/speed_limit_distant/turn_direction"
+    ],
+    "moreFields": [
+        "@rail/signal/catenary_mast"
+    ],
+    "name": "Předvěstník",
+    "terms": [
+        "predvestnik",
+        "speed limit distant sign"
+    ]
+}

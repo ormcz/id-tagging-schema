@@ -521,6 +521,98 @@
         },
         "matchScore": 1.5
     },
+    "@rail/signal/combinations/rychlostnik_a_predvestnik": {
+        "icon": "iD-ormcz-signal-speed-limit-stack",
+        "iconStack": [
+            {
+                "key": "railway:signal:speed_limit_distant:tilting",
+                "variants": {
+                    "CZ-D1:predvestnik_ns": "predvestnik-ns"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit_distant:lateral_loading",
+                "variants": {
+                    "CZ-D1:predvestnik_3": "predvestnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit_distant:special",
+                "variants": {
+                    "CZ-D1:predvestnik_r": "predvestnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit_distant:fast",
+                "variants": {
+                    "CZ-D1:horni_predvestnik_n": "predvestnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit_distant:main",
+                "variants": {
+                    "CZ-D1:predvestnik_n": "predvestnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit:tilting",
+                "variants": {
+                    "CZ-D1:rychlostnik_ns": "rychlostnik-ns"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit:lateral_loading",
+                "variants": {
+                    "CZ-D1:rychlostnik_3": "rychlostnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit:special",
+                "variants": {
+                    "CZ-D1:rychlostnik_r": "rychlostnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit:fast",
+                "variants": {
+                    "CZ-D1:rychlostnik_n_s_pruhy": "rychlostnik-n-s-pruhy",
+                    "CZ-D1:horni_rychlostnik_n": "rychlostnik-n"
+                }
+            },
+            {
+                "key": "railway:signal:speed_limit:main",
+                "variants": {
+                    "CZ-D1:rychlostnik_n": "rychlostnik-n"
+                }
+            }
+        ],
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+        },
+        "addTags": {
+            "railway": "signal",
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/speed_limit_table",
+            "@rail/signal/speed_limit/immediate",
+            "@rail/signal/speed_limit/turn_direction",
+            "@rail/signal/speed_limit_distant/shortened",
+            "@rail/signal/speed_limit_distant/turn_direction"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast"
+        ]
+    },
     "@rail/signal/distant/tabulka_s_krizem": {
         "icon": "iD-ormcz-signal-distant-cross",
         "geometry": [
@@ -1611,39 +1703,9 @@
         ],
         "matchScore": 4
     },
-    "@rail/signal/speed_limit/rychlostnik_predvestnik": {
-        "icon": "iD-ormcz-signal-speed-limit-stack",
+    "@rail/signal/speed_limit/rychlostnik": {
+        "icon": "iD-ormcz-signal-speed-rychlostnik-n-unknown",
         "iconStack": [
-            {
-                "key": "railway:signal:speed_limit_distant:tilting",
-                "variants": {
-                    "CZ-D1:predvestnik_ns": "predvestnik-ns"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit_distant:lateral_loading",
-                "variants": {
-                    "CZ-D1:predvestnik_3": "predvestnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit_distant:special",
-                "variants": {
-                    "CZ-D1:predvestnik_r": "predvestnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit_distant:fast",
-                "variants": {
-                    "CZ-D1:horni_predvestnik_n": "predvestnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit_distant:main",
-                "variants": {
-                    "CZ-D1:predvestnik_n": "predvestnik-n"
-                }
-            },
             {
                 "key": "railway:signal:speed_limit:tilting",
                 "variants": {
@@ -1684,23 +1746,23 @@
             "railway": "signal",
             "railway:signal:speed_limit": "CZ-D1:rychlostnik"
         },
-        "addTags": {},
+        "addTags": {
+            "railway": "signal",
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik"
+        },
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/speed_limit_table"
+            "@rail/signal/speed_limit_table",
+            "@rail/signal/speed_limit/immediate",
+            "@rail/signal/speed_limit/turn_direction"
         ],
         "moreFields": [
-            "@rail/signal/catenary_mast",
-            "@rail/signal/speed_limit/immediate",
-            "@rail/signal/speed_limit/turn_direction",
-            "@rail/signal/speed_limit_distant/shortened",
-            "@rail/signal/speed_limit_distant/turn_direction"
-        ],
-        "matchScore": 4
+            "@rail/signal/catenary_mast"
+        ]
     },
-    "@rail/signal/speed_limit_distant/rychlostnik_predvestnik": {
-        "icon": "iD-ormcz-signal-speed-limit-stack",
+    "@rail/signal/speed_limit_distant/predvestnik": {
+        "icon": "iD-ormcz-signal-speed-predvestnik-n-unknown",
         "iconStack": [
             {
                 "key": "railway:signal:speed_limit_distant:tilting",
@@ -1731,37 +1793,6 @@
                 "variants": {
                     "CZ-D1:predvestnik_n": "predvestnik-n"
                 }
-            },
-            {
-                "key": "railway:signal:speed_limit:tilting",
-                "variants": {
-                    "CZ-D1:rychlostnik_ns": "rychlostnik-ns"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit:lateral_loading",
-                "variants": {
-                    "CZ-D1:rychlostnik_3": "rychlostnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit:special",
-                "variants": {
-                    "CZ-D1:rychlostnik_r": "rychlostnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit:fast",
-                "variants": {
-                    "CZ-D1:rychlostnik_n_s_pruhy": "rychlostnik-n-s-pruhy",
-                    "CZ-D1:horni_rychlostnik_n": "rychlostnik-n"
-                }
-            },
-            {
-                "key": "railway:signal:speed_limit:main",
-                "variants": {
-                    "CZ-D1:rychlostnik_n": "rychlostnik-n"
-                }
             }
         ],
         "geometry": [
@@ -1772,21 +1803,20 @@
             "railway": "signal",
             "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
         },
-        "addTags": {},
+        "addTags": {
+            "railway": "signal",
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+        },
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/speed_limit_table"
-        ],
-        "moreFields": [
-            "@rail/signal/catenary_mast",
-            "@rail/signal/speed_limit/immediate",
-            "@rail/signal/speed_limit/turn_direction",
+            "@rail/signal/speed_limit_table",
             "@rail/signal/speed_limit_distant/shortened",
             "@rail/signal/speed_limit_distant/turn_direction"
         ],
-        "searchable": false,
-        "matchScore": 3
+        "moreFields": [
+            "@rail/signal/catenary_mast"
+        ]
     },
     "@rail/signal/station/cislo_dopravny": {
         "icon": "iD-ormcz-signal-station-number",

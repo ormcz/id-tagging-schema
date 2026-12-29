@@ -16853,17 +16853,17 @@
         {
             "key": "railway:signal:speed_limit:turn_direction",
             "value": "left",
-            "description": "🄵🅅 Turn Direction: Left"
+            "description": "🄵🅅 Turn Direction (Speed Limit): Left"
         },
         {
             "key": "railway:signal:speed_limit:turn_direction",
             "value": "right",
-            "description": "🄵🅅 Turn Direction: Right"
+            "description": "🄵🅅 Turn Direction (Speed Limit): Right"
         },
         {
             "key": "railway:signal:speed_limit:turn_direction",
             "value": "through",
-            "description": "🄵🅅 Turn Direction: Through"
+            "description": "🄵🅅 Turn Direction (Speed Limit): Through"
         },
         {
             "key": "railway:signal:speed_limit_distant:shortened",
@@ -16873,17 +16873,17 @@
         {
             "key": "railway:signal:speed_limit_distant:turn_direction",
             "value": "left",
-            "description": "🄵🅅 Turn Direction: Left"
+            "description": "🄵🅅 Turn Direction (Distant): Left"
         },
         {
             "key": "railway:signal:speed_limit_distant:turn_direction",
             "value": "right",
-            "description": "🄵🅅 Turn Direction: Right"
+            "description": "🄵🅅 Turn Direction (Distant): Right"
         },
         {
             "key": "railway:signal:speed_limit_distant:turn_direction",
             "value": "through",
-            "description": "🄵🅅 Turn Direction: Through"
+            "description": "🄵🅅 Turn Direction (Distant): Through"
         },
         {
             "key": "railway:signal:station:caption",

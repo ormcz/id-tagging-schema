@@ -1,7 +1,7 @@
 {
     "key": "railway:signal:speed_limit:turn_direction",
     "type": "semiCombo",
-    "label": "Turn Direction",
+    "label": "Turn Direction (Speed Limit)",
     "strings": {
         "options": {
             "left": "Left",

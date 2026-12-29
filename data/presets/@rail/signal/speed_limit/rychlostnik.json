@@ -1,0 +1,55 @@
+{
+    "icon": "iD-ormcz-signal-speed-rychlostnik-n-unknown",
+    "iconStack": [
+        {
+            "key": "railway:signal:speed_limit:tilting",
+            "variants": { "CZ-D1:rychlostnik_ns": "rychlostnik-ns" }
+        },
+        {
+            "key": "railway:signal:speed_limit:lateral_loading",
+            "variants": { "CZ-D1:rychlostnik_3": "rychlostnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit:special",
+            "variants": { "CZ-D1:rychlostnik_r": "rychlostnik-n" }
+        },
+        {
+            "key": "railway:signal:speed_limit:fast",
+            "variants": {
+                "CZ-D1:rychlostnik_n_s_pruhy": "rychlostnik-n-s-pruhy",
+                "CZ-D1:horni_rychlostnik_n": "rychlostnik-n"
+            }
+        },
+        {
+            "key": "railway:signal:speed_limit:main",
+            "variants": { "CZ-D1:rychlostnik_n": "rychlostnik-n" }
+        }
+    ],
+    "geometry": [
+        "point",
+        "vertex"
+    ],
+    "tags": {
+        "railway": "signal",
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik"
+    },
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik"
+    },
+    "fields": [
+        "@rail/signal/direction",
+        "@rail/signal/position",
+        "@rail/signal/speed_limit_table",
+        "@rail/signal/speed_limit/immediate",
+        "@rail/signal/speed_limit/turn_direction"
+    ],
+    "moreFields": [
+        "@rail/signal/catenary_mast"
+    ],
+    "name": "Rychlostník",
+    "terms": [
+        "rychlostnik",
+        "speed limit sign"
+    ]
+}

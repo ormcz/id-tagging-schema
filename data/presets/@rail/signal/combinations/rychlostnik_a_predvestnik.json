@@ -51,28 +51,31 @@
     ],
     "tags": {
         "railway": "signal",
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik",
         "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
     },
-    "addTags": {},
+    "addTags": {
+        "railway": "signal",
+        "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+        "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+    },
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/speed_limit_table"
-    ],
-    "moreFields": [
-        "@rail/signal/catenary_mast",
+        "@rail/signal/speed_limit_table",
         "@rail/signal/speed_limit/immediate",
         "@rail/signal/speed_limit/turn_direction",
         "@rail/signal/speed_limit_distant/shortened",
         "@rail/signal/speed_limit_distant/turn_direction"
     ],
-    "name": "Rychlostník/Předvěstník",
+    "moreFields": [
+        "@rail/signal/catenary_mast"
+    ],
+    "name": "Rychlostník a předvěstník",
     "terms": [
         "rychlostnik",
         "predvestnik",
         "speed limit sign",
         "speed limit distant sign"
-    ],
-    "searchable": false,
-    "matchScore": 3
+    ]
 }

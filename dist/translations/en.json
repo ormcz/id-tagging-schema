@@ -7407,7 +7407,7 @@
                     }
                 },
                 "@rail/signal/speed_limit_distant/turn_direction": {
-                    "label": "Turn Direction",
+                    "label": "Turn Direction (Distant)",
                     "options": {
                         "left": "Left",
                         "right": "Right",
@@ -7422,7 +7422,7 @@
                     }
                 },
                 "@rail/signal/speed_limit/turn_direction": {
-                    "label": "Turn Direction",
+                    "label": "Turn Direction (Speed Limit)",
                     "options": {
                         "left": "Left",
                         "right": "Right",
@@ -23704,16 +23704,18 @@
                         "station number"
                     ]
                 },
-                "@rail/signal/speed_limit_distant/rychlostnik_predvestnik": {
-                    "name": "Rychlostník/Předvěstník"
+                "@rail/signal/speed_limit_distant/predvestnik": {
+                    "name": "Předvěstník",
+                    "terms": [
+                        "predvestnik",
+                        "speed limit distant sign"
+                    ]
                 },
-                "@rail/signal/speed_limit/rychlostnik_predvestnik": {
-                    "name": "Rychlostník/Předvěstník",
+                "@rail/signal/speed_limit/rychlostnik": {
+                    "name": "Rychlostník",
                     "terms": [
                         "rychlostnik",
-                        "predvestnik",
-                        "speed limit sign",
-                        "speed limit distant sign"
+                        "speed limit sign"
                     ]
                 },
                 "@rail/signal/snowplow/zacnete_praci_pluhu": {
@@ -24036,6 +24038,15 @@
                     "terms": [
                         "distant sign",
                         "cross board"
+                    ]
+                },
+                "@rail/signal/combinations/rychlostnik_a_predvestnik": {
+                    "name": "Rychlostník a předvěstník",
+                    "terms": [
+                        "rychlostnik",
+                        "predvestnik",
+                        "speed limit sign",
+                        "speed limit distant sign"
                     ]
                 },
                 "@rail/ptv2/crossover_sz": {
