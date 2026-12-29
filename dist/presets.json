@@ -521,6 +521,41 @@
         },
         "matchScore": 1.5
     },
+    "@rail/signal/combinations/speed_limit_with_distant": {
+        "icon": "iD-ormcz-signal-speed-limit-base",
+        "geometry": [
+            "point",
+            "vertex"
+        ],
+        "tags": {
+            "railway": "signal",
+            "railway:signal:speed_limit": "CZ-D1:rychlostnik",
+            "railway:signal:speed_limit_distant": "CZ-D1:predvestnik"
+        },
+        "fields": [
+            "@rail/signal/direction",
+            "@rail/signal/position",
+            "@rail/signal/speed_limit/speed",
+            "@rail/signal/speed_limit_distant/speed"
+        ],
+        "moreFields": [
+            "@rail/signal/catenary_mast",
+            "@rail/signal/speed_limit/immediate",
+            "@rail/signal/speed_limit/turn_direction",
+            "@rail/signal/speed_limit/speed_horni_n",
+            "@rail/signal/speed_limit/speed_n_s_pruhy",
+            "@rail/signal/speed_limit/speed_r",
+            "@rail/signal/speed_limit/speed_prechodnost_3",
+            "@rail/signal/speed_limit/speed_ns",
+            "@rail/signal/speed_limit_distant/shortened",
+            "@rail/signal/speed_limit_distant/turn_direction",
+            "@rail/signal/speed_limit_distant/speed_horni_n",
+            "@rail/signal/speed_limit_distant/speed_r",
+            "@rail/signal/speed_limit_distant/speed_prechodnost_3",
+            "@rail/signal/speed_limit_distant/speed_ns"
+        ],
+        "matchScore": 4
+    },
     "@rail/signal/distant/tabulka_s_krizem": {
         "icon": "iD-ormcz-signal-distant-cross",
         "geometry": [
