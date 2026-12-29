@@ -40,12 +40,10 @@
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
+        "@rail/signal/catenary_mast",
         "@rail/signal/speed_limit_table",
         "@rail/signal/speed_limit/immediate",
         "@rail/signal/speed_limit/turn_direction"
-    ],
-    "moreFields": [
-        "@rail/signal/catenary_mast"
     ],
     "name": "Rychlostník",
     "terms": [
