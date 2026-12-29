@@ -27,6 +27,14 @@
     },
     {
         "old": {
+            "railway:signal:speed_limit:type": "immediate"
+        },
+        "replace": {
+            "railway:signal:speed_limit:immediate": "yes"
+        }
+    },
+    {
+        "old": {
             "railway:signal:speed_limit_distant": "CZ-D1:predvestnik_n",
             "railway:signal:speed_limit_distant:speed": "*"
         },

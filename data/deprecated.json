@@ -14,6 +14,10 @@
     "old": { "railway:signal:speed_limit:for": "tilting" }
   },
   {
+    "old": { "railway:signal:speed_limit:type": "immediate" },
+    "replace": { "railway:signal:speed_limit:immediate": "yes" }
+  },
+  {
     "old": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik_n", "railway:signal:speed_limit_distant:speed": "*" },
     "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:main": "CZ-D1:predvestnik_n", "railway:signal:speed_limit_distant:main:speed": "$1" }
   },
