@@ -65,6 +65,7 @@
                 "access",
                 "address",
                 "check",
+                "checkVariant",
                 "colour",
                 "combo",
                 "date",
@@ -250,8 +251,13 @@
             "default": 1,
             "type": "integer"
         },
+        "variantValue": {
+            "description": "Fixed tag value written to `key` when checked, and to `key:form` as 'sign' (checkVariant fields only) - unlike radioVariant, the user doesn't choose a value, they only toggle whether this specific one is present",
+            "type": "string",
+            "minLength": 1
+        },
         "families": {
-            "description": "Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and removed entirely once none do",
+            "description": "Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and kept set once any row ever has",
             "type": "object",
             "additionalProperties": {
                 "type": "object",
@@ -579,6 +585,7 @@
                         "localized",
                         "multiCombo",
                         "check",
+                        "checkVariant",
                         "defaultCheck",
                         "onewayCheck",
                         "combo",

@@ -328,42 +328,25 @@
     },
     "@rail/signal/radio/backup": {
         "key": "railway:signal:radio:backup",
-        "type": "radioVariant",
-        "autoSuggestions": false,
-        "customValues": false,
+        "type": "checkVariant",
+        "variantValue": "CZ-D1:prepnete_kanalovou_skupinu",
         "options": [
-            "CZ-D1:prepnete_kanalovou_skupinu",
-            "CZ-D1:konec_analogove_tratove_radiove_site",
-            "ETCS:gsm-r_network_border",
-            "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci",
-            "CZ-D1:konec_tratove_radiove_site_gsm-r"
+            "undefined",
+            "yes"
         ]
-    },
-    "@rail/signal/radio/backup_caption": {
-        "key": "railway:signal:radio:backup:caption",
-        "type": "text",
-        "prerequisiteTag": {
-            "key": "railway:signal:radio:backup",
-            "value": "ETCS:gsm-r_network_border"
-        }
     },
     "@rail/signal/radio/backup_frequency": {
         "key": "railway:signal:radio:backup:frequency",
         "type": "text",
         "prerequisiteTag": {
-            "key": "railway:signal:radio:backup",
-            "value": "CZ-D1:prepnete_kanalovou_skupinu"
+            "key": "railway:signal:radio:backup"
         }
     },
     "@rail/signal/radio/backup_shape": {
         "key": "railway:signal:radio:backup:shape",
         "type": "radio",
         "prerequisiteTag": {
-            "key": "railway:signal:radio:backup",
-            "values": [
-                "CZ-D1:prepnete_kanalovou_skupinu",
-                "CZ-D1:konec_analogove_tratove_radiove_site"
-            ]
+            "key": "railway:signal:radio:backup"
         },
         "options": [
             "rectangle_horizontal",

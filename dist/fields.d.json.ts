@@ -35,7 +35,7 @@ export interface Field {
   /**
    * Type of field
    */
-  type: ("access" | "address" | "check" | "colour" | "combo" | "date" | "defaultCheck" | "directionalCombo" | "email" | "identifier" | "incline" | "inclineDown" | "integer" | "lanes" | "localized" | "manyCombo" | "multiCombo" | "networkCombo" | "number" | "onewayCheck" | "radio" | "radioVariant" | "restrictions" | "roadheight" | "roadspeed" | "schedule" | "semiCombo" | "speedLimitTable" | "structureRadio" | "tel" | "text" | "textarea" | "typeCombo" | "url" | "wikidata" | "wikipedia")
+  type: ("access" | "address" | "check" | "checkVariant" | "colour" | "combo" | "date" | "defaultCheck" | "directionalCombo" | "email" | "identifier" | "incline" | "inclineDown" | "integer" | "lanes" | "localized" | "manyCombo" | "multiCombo" | "networkCombo" | "number" | "onewayCheck" | "radio" | "radioVariant" | "restrictions" | "roadheight" | "roadspeed" | "schedule" | "semiCombo" | "speedLimitTable" | "structureRadio" | "tel" | "text" | "textarea" | "typeCombo" | "url" | "wikidata" | "wikipedia")
   /**
    * English label for the field caption. A field can reference the label of another by using that field's identifier contained in brackets (e.g. {field}), in which case also the field's terms will be referenced from that field.
    */
@@ -133,7 +133,11 @@ export interface Field {
    */
   increment?: number
   /**
-   * Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and removed entirely once none do
+   * Fixed tag value written to `key` when checked, and to `key:form` as 'sign' (checkVariant fields only) - unlike radioVariant, the user doesn't choose a value, they only toggle whether this specific one is present
+   */
+  variantValue?: string
+  /**
+   * Map of column name ('speedLimit'/'distant', for speedLimitTable fields) to the top-level family tag key/value that column writes - 'key' is set to 'value' whenever any row has a value in that column, and kept set once any row ever has
    */
   families?: {
     [k: string]: {

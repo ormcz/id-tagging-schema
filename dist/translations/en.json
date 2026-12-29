@@ -7470,18 +7470,11 @@
                     }
                 },
                 "@rail/signal/radio/backup": {
-                    "label": "Backup Radio Sign",
+                    "label": "Backup Radio Sign (Switch Channel Group)",
                     "options": {
-                        "CZ-D1:prepnete_kanalovou_skupinu": "Switch Channel Group",
-                        "CZ-D1:konec_analogove_tratove_radiove_site": "End of Analog Network",
-                        "ETCS:gsm-r_network_border": "Start of GSM-R Network",
-                        "CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci": "Prepare GSM-R for Registration",
-                        "CZ-D1:konec_tratove_radiove_site_gsm-r": "End of GSM-R Network"
+                        "undefined": "No",
+                        "yes": "Yes"
                     }
-                },
-                "@rail/signal/radio/backup_caption": {
-                    "label": "Backup Caption",
-                    "placeholder": "CZ"
                 },
                 "@rail/signal/radio/backup_frequency": {
                     "label": "Backup Channel Group Number",

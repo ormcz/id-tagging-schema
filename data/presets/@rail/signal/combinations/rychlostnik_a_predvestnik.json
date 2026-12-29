@@ -62,12 +62,12 @@
     "fields": [
         "@rail/signal/direction",
         "@rail/signal/position",
-        "@rail/signal/catenary_mast",
         "@rail/signal/speed_limit_table",
         "@rail/signal/speed_limit/immediate",
         "@rail/signal/speed_limit/turn_direction",
         "@rail/signal/speed_limit_distant/shortened",
-        "@rail/signal/speed_limit_distant/turn_direction"
+        "@rail/signal/speed_limit_distant/turn_direction",
+        "@rail/signal/catenary_mast"
     ],
     "name": "Rychlostník a předvěstník",
     "terms": [

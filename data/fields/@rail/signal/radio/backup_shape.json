@@ -9,10 +9,6 @@
         }
     },
     "prerequisiteTag": {
-        "key": "railway:signal:radio:backup",
-        "values": [
-            "CZ-D1:prepnete_kanalovou_skupinu",
-            "CZ-D1:konec_analogove_tratove_radiove_site"
-        ]
+        "key": "railway:signal:radio:backup"
     }
 }

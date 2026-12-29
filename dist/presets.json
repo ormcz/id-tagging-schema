@@ -603,12 +603,12 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/catenary_mast",
             "@rail/signal/speed_limit_table",
             "@rail/signal/speed_limit/immediate",
             "@rail/signal/speed_limit/turn_direction",
             "@rail/signal/speed_limit_distant/shortened",
-            "@rail/signal/speed_limit_distant/turn_direction"
+            "@rail/signal/speed_limit_distant/turn_direction",
+            "@rail/signal/catenary_mast"
         ]
     },
     "@rail/signal/distant/tabulka_s_krizem": {
@@ -1428,8 +1428,7 @@
             "@rail/signal/catenary_mast",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape",
-            "@rail/signal/radio/backup_caption"
+            "@rail/signal/radio/backup_shape"
         ],
         "matchScore": 4
     },
@@ -1452,8 +1451,7 @@
             "@rail/signal/catenary_mast",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape",
-            "@rail/signal/radio/backup_caption"
+            "@rail/signal/radio/backup_shape"
         ],
         "matchScore": 4
     },
@@ -1478,8 +1476,7 @@
             "@rail/signal/catenary_mast",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape",
-            "@rail/signal/radio/backup_caption"
+            "@rail/signal/radio/backup_shape"
         ],
         "matchScore": 4
     },
@@ -1502,8 +1499,7 @@
             "@rail/signal/catenary_mast",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape",
-            "@rail/signal/radio/backup_caption"
+            "@rail/signal/radio/backup_shape"
         ],
         "matchScore": 4
     },
@@ -1527,8 +1523,7 @@
             "@rail/signal/catenary_mast",
             "@rail/signal/radio/backup",
             "@rail/signal/radio/backup_frequency",
-            "@rail/signal/radio/backup_shape",
-            "@rail/signal/radio/backup_caption"
+            "@rail/signal/radio/backup_shape"
         ],
         "matchScore": 4
     },
@@ -1751,10 +1746,10 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/catenary_mast",
             "@rail/signal/speed_limit_table",
             "@rail/signal/speed_limit/immediate",
-            "@rail/signal/speed_limit/turn_direction"
+            "@rail/signal/speed_limit/turn_direction",
+            "@rail/signal/catenary_mast"
         ]
     },
     "@rail/signal/speed_limit_distant/predvestnik": {
@@ -1806,10 +1801,10 @@
         "fields": [
             "@rail/signal/direction",
             "@rail/signal/position",
-            "@rail/signal/catenary_mast",
             "@rail/signal/speed_limit_table",
             "@rail/signal/speed_limit_distant/shortened",
-            "@rail/signal/speed_limit_distant/turn_direction"
+            "@rail/signal/speed_limit_distant/turn_direction",
+            "@rail/signal/catenary_mast"
         ]
     },
     "@rail/signal/station/cislo_dopravny": {
