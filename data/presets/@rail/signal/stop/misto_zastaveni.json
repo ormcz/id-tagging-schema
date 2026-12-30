@@ -1,5 +1,17 @@
 {
     "icon": "iD-ormcz-signal-stop-marker-h",
+    "tagIcons": [
+        {
+            "key": "railway:signal:stop:shape",
+            "value": "rectangle_horizontal",
+            "icon": "iD-ormcz-signal-stop-marker-h"
+        },
+        {
+            "key": "railway:signal:stop:shape",
+            "value": "rectangle_vertical",
+            "icon": "iD-ormcz-signal-stop-marker-h-vertical"
+        }
+    ],
     "geometry": [
         "point",
         "vertex"

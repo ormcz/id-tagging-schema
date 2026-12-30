@@ -1336,6 +1336,18 @@
     },
     "@rail/signal/minor/stuj": {
         "icon": "iD-ormcz-signal-minor-disc",
+        "tagIcons": [
+            {
+                "key": "railway:signal:minor:shape",
+                "value": "circle",
+                "icon": "iD-ormcz-signal-minor-disc"
+            },
+            {
+                "key": "railway:signal:minor:shape",
+                "value": "rectangle",
+                "icon": "iD-ormcz-signal-minor-rectangle"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -1355,6 +1367,18 @@
     },
     "@rail/signal/minor_distant/vystraha": {
         "icon": "iD-ormcz-signal-minor-distant-triangle",
+        "tagIcons": [
+            {
+                "key": "railway:signal:minor_distant:shape",
+                "value": "circle",
+                "icon": "iD-ormcz-signal-minor-distant-circle"
+            },
+            {
+                "key": "railway:signal:minor_distant:shape",
+                "value": "triangle",
+                "icon": "iD-ormcz-signal-minor-distant-triangle"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -1519,6 +1543,18 @@
     },
     "@rail/signal/shunting/hranice_obvodu_nakladiste_nebo_vlecky": {
         "icon": "iD-ormcz-signal-shunting-boundary",
+        "tagIcons": [
+            {
+                "key": "railway:signal:shunting:shape",
+                "value": "rectangle_horizontal",
+                "icon": "iD-ormcz-signal-shunting-boundary"
+            },
+            {
+                "key": "railway:signal:shunting:shape",
+                "value": "rectangle_vertical",
+                "icon": "iD-ormcz-signal-shunting-boundary-vertical"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -1837,6 +1873,18 @@
     },
     "@rail/signal/stop/konec_nastupiste": {
         "icon": "iD-ormcz-signal-stop-platform-end",
+        "tagIcons": [
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_horizontal",
+                "icon": "iD-ormcz-signal-stop-platform-end"
+            },
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_vertical",
+                "icon": "iD-ormcz-signal-stop-platform-end-vertical"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -1875,6 +1923,18 @@
     },
     "@rail/signal/stop/misto_zastaveni": {
         "icon": "iD-ormcz-signal-stop-marker-h",
+        "tagIcons": [
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_horizontal",
+                "icon": "iD-ormcz-signal-stop-marker-h"
+            },
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_vertical",
+                "icon": "iD-ormcz-signal-stop-marker-h-vertical"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -1894,6 +1954,18 @@
     },
     "@rail/signal/stop/misto_zastaveni_os": {
         "icon": "iD-ormcz-signal-stop-marker-os",
+        "tagIcons": [
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_horizontal",
+                "icon": "iD-ormcz-signal-stop-marker-os"
+            },
+            {
+                "key": "railway:signal:stop:shape",
+                "value": "rectangle_vertical",
+                "icon": "iD-ormcz-signal-stop-marker-os-vertical"
+            }
+        ],
         "geometry": [
             "point",
             "vertex"

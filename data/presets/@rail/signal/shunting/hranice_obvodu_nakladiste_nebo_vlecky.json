@@ -1,5 +1,17 @@
 {
     "icon": "iD-ormcz-signal-shunting-boundary",
+    "tagIcons": [
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "rectangle_horizontal",
+            "icon": "iD-ormcz-signal-shunting-boundary"
+        },
+        {
+            "key": "railway:signal:shunting:shape",
+            "value": "rectangle_vertical",
+            "icon": "iD-ormcz-signal-shunting-boundary-vertical"
+        }
+    ],
     "geometry": [
         "point",
         "vertex"
@@ -16,8 +28,8 @@
         "@rail/signal/catenary_mast"
     ],
     "terms": [
-        "siding boundary",
-        "loading area boundary"
+        "loading area boundary",
+        "siding boundary"
     ],
     "name": "Hranice obvodu nákladiště nebo vlečky",
     "matchScore": 4

@@ -1,5 +1,17 @@
 {
     "icon": "iD-ormcz-signal-minor-disc",
+    "tagIcons": [
+        {
+            "key": "railway:signal:minor:shape",
+            "value": "circle",
+            "icon": "iD-ormcz-signal-minor-disc"
+        },
+        {
+            "key": "railway:signal:minor:shape",
+            "value": "rectangle",
+            "icon": "iD-ormcz-signal-minor-rectangle"
+        }
+    ],
     "geometry": [
         "point",
         "vertex"
@@ -16,8 +28,8 @@
         "@rail/signal/catenary_mast"
     ],
     "terms": [
-        "stop",
-        "halt"
+        "halt",
+        "stop"
     ],
     "name": "Návěst stůj",
     "matchScore": 4

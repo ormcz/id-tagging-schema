@@ -7483,8 +7483,8 @@
                 "@rail/signal/radio/backup_shape": {
                     "label": "Backup Shape",
                     "options": {
-                        "rectangle_horizontal": "Horizontal Rectangle",
-                        "rectangle_vertical": "Vertical Rectangle"
+                        "rectangle_horizontal": "Horizontal",
+                        "rectangle_vertical": "Vertical"
                     }
                 },
                 "@rail/signal/radio/frequency": {
@@ -7494,8 +7494,8 @@
                 "@rail/signal/radio/shape": {
                     "label": "Shape",
                     "options": {
-                        "rectangle_horizontal": "Horizontal Rectangle",
-                        "rectangle_vertical": "Vertical Rectangle"
+                        "rectangle_horizontal": "Horizontal",
+                        "rectangle_vertical": "Vertical"
                     }
                 },
                 "@rail/signal/minor_distant/shape": {
@@ -23727,8 +23727,8 @@
                 "@rail/signal/shunting/hranice_obvodu_nakladiste_nebo_vlecky": {
                     "name": "Hranice obvodu nákladiště nebo vlečky",
                     "terms": [
-                        "siding boundary",
-                        "loading area boundary"
+                        "loading area boundary",
+                        "siding boundary"
                     ]
                 },
                 "@rail/signal/shunting/oznacnik": {
@@ -23796,15 +23796,15 @@
                 "@rail/signal/minor_distant/vystraha": {
                     "name": "Návěst výstraha",
                     "terms": [
-                        "warning",
-                        "caution"
+                        "caution",
+                        "warning"
                     ]
                 },
                 "@rail/signal/minor/stuj": {
                     "name": "Návěst stůj",
                     "terms": [
-                        "stop",
-                        "halt"
+                        "halt",
+                        "stop"
                     ]
                 },
                 "@rail/signal/helper_engine/konec_prace_postrku": {
