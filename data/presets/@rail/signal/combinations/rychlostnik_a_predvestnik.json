@@ -14,7 +14,7 @@
             "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
         },
         {
-            "key": "railway:signal:speed_limit_distant:fast",
+            "key": "railway:signal:speed_limit_distant:cant_deficiency",
             "variants": { "CZ-D1:horni_predvestnik_n": "predvestnik-n" }
         },
         {
@@ -34,7 +34,7 @@
             "variants": { "CZ-D1:rychlostnik_r": "rychlostnik-n" }
         },
         {
-            "key": "railway:signal:speed_limit:fast",
+            "key": "railway:signal:speed_limit:cant_deficiency",
             "variants": {
                 "CZ-D1:rychlostnik_n_s_pruhy": "rychlostnik-n-s-pruhy",
                 "CZ-D1:horni_rychlostnik_n": "rychlostnik-n"

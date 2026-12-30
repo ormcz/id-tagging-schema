@@ -682,7 +682,7 @@
             "type": "object",
             "properties": {
                 "subtype": {
-                    "description": "The subtype suffix for this column's family key, e.g. 'main', 'fast', 'special', 'lateral_loading', 'tilting'",
+                    "description": "The subtype suffix for this column's family key, e.g. 'main', 'cant_deficiency', 'special', 'lateral_loading', 'tilting'",
                     "type": "string",
                     "minLength": 1
                 },

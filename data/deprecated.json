@@ -31,15 +31,15 @@
   },
   {
     "old": { "railway:signal:speed_limit_distant": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:speed": "*" },
-    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:fast": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:fast:speed": "$1" }
+    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:cant_deficiency": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:cant_deficiency:speed": "$1" }
   },
   {
     "old": { "railway:signal:speed_limit_distant": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:form": "sign" },
-    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:fast": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:cant_deficiency": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit_distant": "CZ-D1:horni_predvestnik_n" },
-    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:fast": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik", "railway:signal:speed_limit_distant:cant_deficiency": "CZ-D1:horni_predvestnik_n", "railway:signal:speed_limit_distant:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit_distant": "CZ-D1:predvestnik_ns", "railway:signal:speed_limit_distant:speed": "*" },
@@ -91,27 +91,27 @@
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:speed": "*" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:fast:speed": "$1" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:cant_deficiency:speed": "$1" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:form": "sign" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:horni_rychlostnik_n" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:horni_rychlostnik_n", "railway:signal:speed_limit:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:speed": "*" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:fast:speed": "$1" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:cant_deficiency:speed": "$1" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:form": "sign" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:rychlostnik_n_s_pruhy" },
-    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:fast": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:fast:form": "sign" }
+    "replace": { "railway:signal:speed_limit": "CZ-D1:rychlostnik", "railway:signal:speed_limit:cant_deficiency": "CZ-D1:rychlostnik_n_s_pruhy", "railway:signal:speed_limit:cant_deficiency:form": "sign" }
   },
   {
     "old": { "railway:signal:speed_limit": "CZ-D1:rychlostnik_ns", "railway:signal:speed_limit:speed": "*" },

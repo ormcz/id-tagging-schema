@@ -50,18 +50,18 @@
         {
             "label": "N s pruhy",
             "speedLimit": {
-                "subtype": "fast",
+                "subtype": "cant_deficiency",
                 "variantValue": "CZ-D1:rychlostnik_n_s_pruhy"
             }
         },
         {
             "label": "Horní N",
             "speedLimit": {
-                "subtype": "fast",
+                "subtype": "cant_deficiency",
                 "variantValue": "CZ-D1:horni_rychlostnik_n"
             },
             "distant": {
-                "subtype": "fast",
+                "subtype": "cant_deficiency",
                 "variantValue": "CZ-D1:horni_predvestnik_n"
             }
         },

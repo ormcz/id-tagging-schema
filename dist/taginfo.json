@@ -28162,6 +28162,11 @@
             "description": "🄳 (deprecated tag)"
         },
         {
+            "key": "railway:signal:speed_limit:type",
+            "value": "immediate",
+            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit:immediate=yes"
+        },
+        {
             "key": "railway:signal:speed_limit_distant",
             "value": "CZ-D1:predvestnik_n",
             "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit_distant=CZ-D1:predvestnik + railway:signal:speed_limit_distant:main=CZ-D1:predvestnik_n + railway:signal:speed_limit_distant:main:form=sign"
@@ -28169,7 +28174,7 @@
         {
             "key": "railway:signal:speed_limit_distant",
             "value": "CZ-D1:horni_predvestnik_n",
-            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit_distant=CZ-D1:predvestnik + railway:signal:speed_limit_distant:fast=CZ-D1:horni_predvestnik_n + railway:signal:speed_limit_distant:fast:form=sign"
+            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit_distant=CZ-D1:predvestnik + railway:signal:speed_limit_distant:cant_deficiency=CZ-D1:horni_predvestnik_n + railway:signal:speed_limit_distant:cant_deficiency:form=sign"
         },
         {
             "key": "railway:signal:speed_limit_distant",
@@ -28194,12 +28199,12 @@
         {
             "key": "railway:signal:speed_limit",
             "value": "CZ-D1:horni_rychlostnik_n",
-            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit=CZ-D1:rychlostnik + railway:signal:speed_limit:fast=CZ-D1:horni_rychlostnik_n + railway:signal:speed_limit:fast:form=sign"
+            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit=CZ-D1:rychlostnik + railway:signal:speed_limit:cant_deficiency=CZ-D1:horni_rychlostnik_n + railway:signal:speed_limit:cant_deficiency:form=sign"
         },
         {
             "key": "railway:signal:speed_limit",
             "value": "CZ-D1:rychlostnik_n_s_pruhy",
-            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit=CZ-D1:rychlostnik + railway:signal:speed_limit:fast=CZ-D1:rychlostnik_n_s_pruhy + railway:signal:speed_limit:fast:form=sign"
+            "description": "🄳 (deprecated tag) ➜ railway:signal:speed_limit=CZ-D1:rychlostnik + railway:signal:speed_limit:cant_deficiency=CZ-D1:rychlostnik_n_s_pruhy + railway:signal:speed_limit:cant_deficiency:form=sign"
         },
         {
             "key": "railway:signal:speed_limit",

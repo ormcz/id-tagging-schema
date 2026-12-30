@@ -14,7 +14,7 @@
             "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
         },
         {
-            "key": "railway:signal:speed_limit_distant:fast",
+            "key": "railway:signal:speed_limit_distant:cant_deficiency",
             "variants": { "CZ-D1:horni_predvestnik_n": "predvestnik-n" }
         },
         {
