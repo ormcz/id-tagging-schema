@@ -7,11 +7,11 @@
         },
         {
             "key": "railway:signal:speed_limit_distant:lateral_loading",
-            "variants": { "CZ-D1:predvestnik_3": "predvestnik-n" }
+            "variants": { "CZ-D1:predvestnik_3": "predvestnik-3" }
         },
         {
             "key": "railway:signal:speed_limit_distant:special",
-            "variants": { "CZ-D1:predvestnik_r": "predvestnik-n" }
+            "variants": { "CZ-D1:predvestnik_r": "predvestnik-r" }
         },
         {
             "key": "railway:signal:speed_limit_distant:cant_deficiency",

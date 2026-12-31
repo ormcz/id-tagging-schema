@@ -533,13 +533,13 @@
             {
                 "key": "railway:signal:speed_limit_distant:lateral_loading",
                 "variants": {
-                    "CZ-D1:predvestnik_3": "predvestnik-n"
+                    "CZ-D1:predvestnik_3": "predvestnik-3"
                 }
             },
             {
                 "key": "railway:signal:speed_limit_distant:special",
                 "variants": {
-                    "CZ-D1:predvestnik_r": "predvestnik-n"
+                    "CZ-D1:predvestnik_r": "predvestnik-r"
                 }
             },
             {
@@ -563,13 +563,13 @@
             {
                 "key": "railway:signal:speed_limit:lateral_loading",
                 "variants": {
-                    "CZ-D1:rychlostnik_3": "rychlostnik-n"
+                    "CZ-D1:rychlostnik_3": "rychlostnik-3"
                 }
             },
             {
                 "key": "railway:signal:speed_limit:special",
                 "variants": {
-                    "CZ-D1:rychlostnik_r": "rychlostnik-n"
+                    "CZ-D1:rychlostnik_r": "rychlostnik-r"
                 }
             },
             {
@@ -1734,13 +1734,13 @@
             {
                 "key": "railway:signal:speed_limit:lateral_loading",
                 "variants": {
-                    "CZ-D1:rychlostnik_3": "rychlostnik-n"
+                    "CZ-D1:rychlostnik_3": "rychlostnik-3"
                 }
             },
             {
                 "key": "railway:signal:speed_limit:special",
                 "variants": {
-                    "CZ-D1:rychlostnik_r": "rychlostnik-n"
+                    "CZ-D1:rychlostnik_r": "rychlostnik-r"
                 }
             },
             {
@@ -1790,13 +1790,13 @@
             {
                 "key": "railway:signal:speed_limit_distant:lateral_loading",
                 "variants": {
-                    "CZ-D1:predvestnik_3": "predvestnik-n"
+                    "CZ-D1:predvestnik_3": "predvestnik-3"
                 }
             },
             {
                 "key": "railway:signal:speed_limit_distant:special",
                 "variants": {
-                    "CZ-D1:predvestnik_r": "predvestnik-n"
+                    "CZ-D1:predvestnik_r": "predvestnik-r"
                 }
             },
             {
